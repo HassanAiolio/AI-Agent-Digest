@@ -159,6 +159,11 @@
 "title": "Security updates for Monday",
 "url": "https://lwn.net/Articles/1102946/"
 },
+"03ff79cb3d49a2b20e5054dfd377b45bc525cbb5": {
+"date": "2026-11-29",
+"title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+"url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/"
+},
 "04166be7021276fc8235210247b5e54685242f5a": {
 "date": "2026-11-20",
 "title": "Towards Scale-Up Networking: Challenges and Open Questions",
@@ -233,11 +238,6 @@
 "date": "2026-09-24",
 "title": "From PyTorch to the NPU: LLM-Agent-Driven Model Conversion Across Heterogeneous Inference Runtimes",
 "url": "https://arxiv.org/abs/2609.27249v1"
-},
-"05d12a4093c5f6fa9d64eed1810f9a79f3f5e00c": {
-"date": "2026-08-30",
-"title": "Compact PCB Vise Uses Up That Leftover Filament",
-"url": "https://hackaday.com/2026/08/29/compact-pcb-vise-uses-up-that-leftover-filament/"
 },
 "064d969f6938ec7be6aa0236a6042f38281d64ac": {
 "date": "2026-11-26",
@@ -408,11 +408,6 @@
 "date": "2026-11-23",
 "title": "Building a Single-Chip USB GPU",
 "url": "https://hackaday.com/2026/11/22/building-a-single-chip-usb-gpu/"
-},
-"09e13148e28e6367ac61217337420d6052336fa3": {
-"date": "2026-08-30",
-"title": "YimMenu/YimMenuV2",
-"url": "https://github.com/YimMenu/YimMenuV2"
 },
 "0a0913beaeebba39cee3695b3a1a89881227342e": {
 "date": "2026-10-08",
@@ -773,6 +768,11 @@
 "date": "2026-09-25",
 "title": "Concurrent Split Learning Through Stable Client Clustering",
 "url": "https://arxiv.org/abs/2609.29395v1"
+},
+"11cb449265caaa8f6a05a8811b16005767c53118": {
+"date": "2026-11-29",
+"title": "Happy Hacksgiving!*",
+"url": "https://hackaday.com/2026/11/28/happy-hacksgiving/"
 },
 "11e031c24270b09ebfe7b19701b1552ca909e9db": {
 "date": "2026-11-11",
@@ -1184,6 +1184,11 @@
 "title": "Security updates for Wednesday",
 "url": "https://lwn.net/Articles/1108354/"
 },
+"1acc5960389eacb58406fcde390af91503b0618b": {
+"date": "2026-11-29",
+"title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+"url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/"
+},
 "1ad840f582c7ef60e0a99ed36d772977f40bda6b": {
 "date": "2026-09-14",
 "title": "Swordfish90/cool-retro-term",
@@ -1193,11 +1198,6 @@
 "date": "2026-10-23",
 "title": "KeePassXC 2.8.0 released",
 "url": "https://lwn.net/Articles/1102270/"
-},
-"1b0a2cde24b7c914193040a880fdef0946bb31f7": {
-"date": "2026-08-30",
-"title": "Osmantic/ODS",
-"url": "https://github.com/Osmantic/ODS"
 },
 "1b3d435bd7e51ce10b0ce9ff0aee2a4d6e251da4": {
 "date": "2026-11-12",
@@ -1238,6 +1238,11 @@
 "date": "2026-09-17",
 "title": "RayOrch: Programming and Executing Lineage-Controlled Multi-Grain Dataflows for Foundation-Model Data Preparation",
 "url": "https://arxiv.org/abs/2609.18703v1"
+},
+"1c00d79fb6e16b4fafc3ca6ad74a8394b9b1eddc": {
+"date": "2026-11-29",
+"title": "FARTing Packets Over the Mountains with LinHT SDR",
+"url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/"
 },
 "1c0ff372f36844c565fb37c4de0e3eeda70052d3": {
 "date": "2026-11-02",
@@ -1428,11 +1433,6 @@
 "date": "2026-09-16",
 "title": "Model: ukisai/Swift-Qwen3.8-27b",
 "url": "https://huggingface.co/ukisai/Swift-Qwen3.8-27b"
-},
-"215407b6980a70a951c9b5062472a9c67060a48a": {
-"date": "2026-08-30",
-"title": "Laser Your Way to Smoother FDM 3D Prints",
-"url": "https://hackaday.com/2026/08/29/laser-your-way-to-smoother-fdm-3d-prints/"
 },
 "2164a3d31daa40a617977220b03f2375cc6fecea": {
 "date": "2026-11-25",
@@ -2143,6 +2143,11 @@
 "date": "2026-09-15",
 "title": "Distributed Systems Classics (2017)",
 "url": "https://nvartolomei.com/dist-sys-classics/"
+},
+"3240553648123010f9917a2650df2eff5af828df": {
+"date": "2026-11-29",
+"title": "Building an Interferometer with a Single Laser Diode",
+"url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/"
 },
 "325b320f0fe94d49a06d01ce91c3c9459f2f45ff": {
 "date": "2026-09-01",
@@ -3889,11 +3894,6 @@
 "title": "A decade of Rustls",
 "url": "https://lwn.net/Articles/1093391/"
 },
-"661a0e44abc91fffb0cd9eec7cb15ff7080219a5": {
-"date": "2026-08-30",
-"title": "Fat Tire Brakes Get Wireless Upgrade",
-"url": "https://hackaday.com/2026/08/29/fat-tire-brakes-get-wireless-upgrade/"
-},
 "66476aee6e923ff73bbd19348b040b33e4ca06a6": {
 "date": "2026-09-04",
 "title": "A Thoroughly Modern Minimalist Transceiver",
@@ -3964,6 +3964,11 @@
 "title": "Eight stable kernels for Wednesday",
 "url": "https://lwn.net/Articles/1092151/"
 },
+"67c4c2c314398b4a4cccbe76c2ee36bd6cae1525": {
+"date": "2026-11-29",
+"title": "Model: unsloth/Inkling-2-Mini-GGUF",
+"url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+},
 "67ebfe922122c3d1231ca5f1ceaccf75bd65070d": {
 "date": "2026-09-26",
 "title": "actions/runner-images",
@@ -4008,11 +4013,6 @@
 "date": "2026-11-19",
 "title": "BurntSushi/ripgrep",
 "url": "https://github.com/BurntSushi/ripgrep"
-},
-"687f29af064957bb027dd27c13cb46ca5dafc762": {
-"date": "2026-08-30",
-"title": "Model: BreezeBlue/Breeze-TTS-2",
-"url": "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
 },
 "688095cc71b07f2f3e67ac42a486810875360321": {
 "date": "2026-09-19",
@@ -4638,11 +4638,6 @@
 "date": "2026-10-10",
 "title": "Model: Qwen/Qwen-Image-2.1-Turbo",
 "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo"
-},
-"794a1823fe97b296c912e3056c17a340a78a4d26": {
-"date": "2026-08-30",
-"title": "FalkorDB/FalkorDB",
-"url": "https://github.com/FalkorDB/FalkorDB"
 },
 "796560d8e2e013b67a77c618f748b7a34dcd0411": {
 "date": "2026-11-12",
@@ -5489,6 +5484,11 @@
 "title": "Can image generation help visual reasoning? An empirical study",
 "url": "https://arxiv.org/abs/2611.34935v1"
 },
+"90fb08915ec8cac1a9fef6a50cdfe07b23ff3ecf": {
+"date": "2026-11-29",
+"title": "Exploring the Nuts and Bolts of Pinball Machines",
+"url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/"
+},
 "9112c94f891093bfaf9f58bf1bc2a4bc79cd1d2f": {
 "date": "2026-10-15",
 "title": "One Task, Many Interfaces: Simple Cross-Interface Consistency Training Improves LLM Agent Robustness",
@@ -5828,11 +5828,6 @@
 "date": "2026-09-03",
 "title": "Type-Directed, Secure-by-Construction Enclave Partitioning for LLVM",
 "url": "https://arxiv.org/abs/2609.02048v1"
-},
-"9b2727cbce1548ab25c75ae14099bd04b8409c4d": {
-"date": "2026-08-30",
-"title": "Debian votes to allow \"responsible use of generative AI\"",
-"url": "https://lwn.net/Articles/1091231/"
 },
 "9b289b91b29f0d26e20b24da676ca08f54ba23ac": {
 "date": "2026-09-06",
@@ -6198,6 +6193,11 @@
 "date": "2026-09-21",
 "title": "Model: Comfy-Org/Qwen-Image-2.1",
 "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
+},
+"a47ff2eccf687aa7ed2629767a05e3bf74430d6d": {
+"date": "2026-11-29",
+"title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+"url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
 },
 "a4b721d4ac5ea965cacc49584130d850c4173ce9": {
 "date": "2026-09-25",
@@ -6914,11 +6914,6 @@
 "title": "OpenSUSE Leap 16.1",
 "url": "https://lwn.net/Articles/1105131/"
 },
-"b623f511f68e768e9e430732e4226b720e4e3fad": {
-"date": "2026-08-30",
-"title": "Neroued/ninfer",
-"url": "https://github.com/Neroued/ninfer"
-},
 "b63c85d8bb32b687f9fff144acba5d4518048316": {
 "date": "2026-10-03",
 "title": "Electronic Busy Board is Fun for Kids and Hackers",
@@ -6933,11 +6928,6 @@
 "date": "2026-09-05",
 "title": "Model: ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF",
 "url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF"
-},
-"b690590a7944c31961a055f02356b9c19d1155fc": {
-"date": "2026-08-30",
-"title": "Wikipedia on a Cheap Yellow Display",
-"url": "https://hackaday.com/2026/08/29/wikipedia-on-a-cheap-yellow-display/"
 },
 "b6a7ad93b98e63595b902052cf1d95da53f07ad6": {
 "date": "2026-10-21",
@@ -7498,11 +7488,6 @@
 "date": "2026-09-04",
 "title": "SENTINEL-RL: Offloading Topological Reasoning from LLM Agents in the Security Operations Center",
 "url": "https://arxiv.org/abs/2609.04159v1"
-},
-"c5be7c0ed5077789f5677b284f6054c5d8190190": {
-"date": "2026-08-30",
-"title": "Ryabitsev: Creepy crawlies",
-"url": "https://lwn.net/Articles/1091203/"
 },
 "c5d6dc952b2ed83ab847a7705c22cc1361c26422": {
 "date": "2026-11-09",
@@ -8248,11 +8233,6 @@
 "date": "2026-09-15",
 "title": "[$] Lessons learned as the Debian Project Leader",
 "url": "https://lwn.net/Articles/1093381/"
-},
-"d6f0a31ab1984a2a41698780fb9c523b56519835": {
-"date": "2026-08-30",
-"title": "SatDump/SatDump",
-"url": "https://github.com/SatDump/SatDump"
 },
 "d747ecb5894f9458a8ee3f1d68a09cff0fc7ccc5": {
 "date": "2026-11-02",
@@ -9119,11 +9099,6 @@
 "title": "Flux: Optimal Scheduling of Optical Circuit Switches for LLM Training",
 "url": "https://arxiv.org/abs/2609.25949v1"
 },
-"ed85b1d860be02fa5e8fab7b1265cc102db35ec7": {
-"date": "2026-08-30",
-"title": "Upcoming: Educational Codeforces Round 194 (Rated for Div. 2)",
-"url": "https://codeforces.com/contests/2260"
-},
 "edb12038cb023cb57637b6921dbb05c3b34b66cf": {
 "date": "2026-09-17",
 "title": "OrcaSlicer/OrcaSlicer",
@@ -9658,11 +9633,6 @@
 "date": "2026-11-11",
 "title": "Gemini 4 Carbon is now available",
 "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-},
-"fc81d743c9602d50293d93b937079ddd109f0f93": {
-"date": "2026-08-30",
-"title": "THU-MAIC/OpenMAIC",
-"url": "https://github.com/THU-MAIC/OpenMAIC"
 },
 "fc9c269d4b1c368d9f9f3bce415568cc26b8a36a": {
 "date": "2026-10-23",

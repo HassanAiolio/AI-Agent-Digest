@@ -1,0 +1,353 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:48:05+00:00",
+  "stats": {
+    "fetched": 125,
+    "new_after_dedupe": 39,
+    "published": 8,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 5,
+      "supported": 4,
+      "dropped": 0,
+      "unverifiable": 0,
+      "summaries_reverted": 1,
+      "rate": 0.8
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your inbox just got a malware scare, a retro dev board, and a Pi that finally writes its own code.",
+    "stories": [
+      {
+        "kicker": "AI Security",
+        "headline": "Malware hides in popular LLM files",
+        "body": "**Hidden threat discovered:** GGUF model files on Hugging Face carried malware that hit roughly 2,400 users before being flagged.",
+        "why": "Engineers need to vet model downloads or risk compromising their pipelines.",
+        "ids": [
+          "a47ff2eccf687aa7ed2629767a05e3bf74430d6d"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "Retro ESP32 turns desk into a gadget",
+        "body": "**Nostalgia meets IoT:** Hackaday showcases a new ESP32 DevKit styled like an old‑school desk toy, yet it runs modern microcontroller code.",
+        "why": "It’s a fun way to prototype without sacrificing performance.",
+        "ids": [
+          "03ff79cb3d49a2b20e5054dfd377b45bc525cbb5"
+        ]
+      },
+      {
+        "kicker": "AI on Edge",
+        "headline": "Local Copilot runs on Raspberry Pi 5",
+        "body": "**Coding AI goes offline:** A step‑by‑step guide gets Copilot‑style assistance running locally on a Pi 5 with an AI accelerator add‑on.",
+        "why": "You can get AI code suggestions without sending your code to the cloud.",
+        "ids": [
+          "1acc5960389eacb58406fcde390af91503b0618b"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Interferometer:** DIY laser setup measures sub‑nanometer shifts.",
+        "id": "3240553648123010f9917a2650df2eff5af828df"
+      },
+      {
+        "text": "**Pinball:** Classic machines broken down for modern emulation.",
+        "id": "90fb08915ec8cac1a9fef6a50cdfe07b23ff3ecf"
+      },
+      {
+        "text": "**Inkling‑2:** Model hits nearly 4 M downloads on HF.",
+        "id": "67c4c2c314398b4a4cccbe76c2ee36bd6cae1525"
+      },
+      {
+        "text": "**FARTing Packets:** Quake runs over SDR radio hack.",
+        "id": "1c00d79fb6e16b4fafc3ca6ad74a8394b9b1eddc"
+      },
+      {
+        "text": "**Hacksgiving:** Community celebrates with gratitude posts.",
+        "id": "11cb449265caaa8f6a05a8811b16005767c53118"
+      }
+    ],
+    "number": {
+      "value": "2400",
+      "label": "victims affected by hidden malware",
+      "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d"
+    },
+    "sign_off": "Stay sharp, and watch your models.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "bd7d83d6d2eb531fac5633ad71417f9e1e74faf3",
+      "title": "Kotlin Heroes: Practice 15",
+      "url": "https://codeforces.com/contests/2286",
+      "source": "Codeforces",
+      "starts": "2026-12-01T14:30:00+00:00",
+      "detail": "ICPC contest, 168.0h, starts Tue 01 Dec 14:30 UTC"
+    },
+    {
+      "id": "7466ba9f06540df0174c3571f44bc2e1e60f7b46",
+      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "url": "https://codeforces.com/contests/2291",
+      "source": "Codeforces",
+      "starts": "2026-12-08T11:00:00+00:00",
+      "detail": "IOI contest, 336.0h, starts Tue 08 Dec 11:00 UTC"
+    },
+    {
+      "id": "851352e8f682586cd9f53cb9089d5c910c2d2179",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contests/2282",
+      "source": "Codeforces",
+      "starts": "2026-12-08T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Tue 08 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-29T06:00:01+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "03ff79cb3d49a2b20e5054dfd377b45bc525cbb5",
+      "summary": "A new ESP32 DevKit board is marketed as a retro‑style desk gadget, blending classic aesthetics with modern microcontroller capabilities.",
+      "detail": "The kit includes the ESP32‑S2 chip, USB‑C power, and optional expansion headers, allowing hobbyists to prototype while keeping a nostalgic look. The design is open‑source, with KiCAD files available for customization.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/phosphor-board-3d.webp",
+      "related": {}
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-11-28T11:57:04+00:00",
+      "points": 308,
+      "score": 4.0,
+      "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+      "summary": "Hidden malware was discovered in GGUF LLM model files on Hugging Face, affecting an estimated 2,400 users.",
+      "detail": "The malicious payload was embedded in the model binaries and executed when the models were loaded, bypassing typical security scans. Researchers traced the distribution to popular model repositories, highlighting supply‑chain risks in AI model sharing.",
+      "key_points": [
+        "2400 victims"
+      ],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+      "related": {}
+    },
+    {
+      "title": "Building an Interferometer with a Single Laser Diode",
+      "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-29T09:00:02+00:00",
+      "points": null,
+      "score": 1.5,
+      "id": "3240553648123010f9917a2650df2eff5af828df",
+      "summary": "A DIY interferometer built from a single laser diode demonstrates sub‑nanometer displacement measurement using optical interference.",
+      "detail": "The design uses a beam splitter and a photodiode detector to compare reference and measurement paths, achieving resolution comparable to commercial units. It serves as a low‑cost platform for precision metrology experiments.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/single_diode_interferometer.png",
+      "related": {}
+    },
+    {
+      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-29T03:00:34+00:00",
+      "points": null,
+      "score": 1.5,
+      "id": "1acc5960389eacb58406fcde390af91503b0618b",
+      "summary": "A step‑by‑step guide shows how to run a local Copilot‑style coding AI on a Raspberry Pi 5 with an official AI accelerator add‑on.",
+      "detail": "The tutorial configures the Pi’s hardware accelerator, installs a quantized language model, and demonstrates code completion without internet connectivity, offering an offline alternative to cloud‑based assistants.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg",
+      "related": {}
+    },
+    {
+      "title": "Exploring the Nuts and Bolts of Pinball Machines",
+      "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-29T00:00:06+00:00",
+      "points": null,
+      "score": 1.5,
+      "id": "90fb08915ec8cac1a9fef6a50cdfe07b23ff3ecf",
+      "summary": "An article breaks down the mechanical and electronic components of classic pinball machines and how they can be emulated on modern computers.",
+      "detail": "It covers solenoid actuation, score logic, and the role of the flipper matrix, providing a foundation for developers interested in accurate pinball simulation or hardware restoration.",
+      "key_points": [],
+      "tag": "Analysis",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/pinball.png",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-11-28T11:57:04+00:00",
+          "points": 308,
+          "score": 4.0,
+          "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+          "summary": "Hidden malware was discovered in GGUF LLM model files on Hugging Face, affecting an estimated 2,400 users.",
+          "detail": "The malicious payload was embedded in the model binaries and executed when the models were loaded, bypassing typical security scans. Researchers traced the distribution to popular model repositories, highlighting supply‑chain risks in AI model sharing.",
+          "key_points": [
+            "2400 victims"
+          ],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+          "related": {}
+        },
+        {
+          "title": "Model: unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-11-20T13:09:48.000Z",
+          "points": 1704,
+          "score": 1.5,
+          "id": "67c4c2c314398b4a4cccbe76c2ee36bd6cae1525",
+          "summary": "image-text-to-text · 3,926,671 downloads · 1704 likes",
+          "detail": "Inkling‑2‑Mini is a compact multimodal model optimized for GGUF format, making it suitable for edge devices. Its popularity reflects growing interest in lightweight vision‑language models that can run locally without cloud services.",
+          "key_points": [
+            "3,926,671 downloads",
+            "1,704 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+          "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T06:00:01+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "03ff79cb3d49a2b20e5054dfd377b45bc525cbb5",
+          "summary": "A new ESP32 DevKit board is marketed as a retro‑style desk gadget, blending classic aesthetics with modern microcontroller capabilities.",
+          "detail": "The kit includes the ESP32‑S2 chip, USB‑C power, and optional expansion headers, allowing hobbyists to prototype while keeping a nostalgic look. The design is open‑source, with KiCAD files available for customization.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/phosphor-board-3d.webp",
+          "related": {}
+        },
+        {
+          "title": "Building an Interferometer with a Single Laser Diode",
+          "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T09:00:02+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "3240553648123010f9917a2650df2eff5af828df",
+          "summary": "A DIY interferometer built from a single laser diode demonstrates sub‑nanometer displacement measurement using optical interference.",
+          "detail": "The design uses a beam splitter and a photodiode detector to compare reference and measurement paths, achieving resolution comparable to commercial units. It serves as a low‑cost platform for precision metrology experiments.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/single_diode_interferometer.png",
+          "related": {}
+        },
+        {
+          "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+          "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T03:00:34+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "1acc5960389eacb58406fcde390af91503b0618b",
+          "summary": "A step‑by‑step guide shows how to run a local Copilot‑style coding AI on a Raspberry Pi 5 with an official AI accelerator add‑on.",
+          "detail": "The tutorial configures the Pi’s hardware accelerator, installs a quantized language model, and demonstrates code completion without internet connectivity, offering an offline alternative to cloud‑based assistants.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg",
+          "related": {}
+        },
+        {
+          "title": "Exploring the Nuts and Bolts of Pinball Machines",
+          "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T00:00:06+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "90fb08915ec8cac1a9fef6a50cdfe07b23ff3ecf",
+          "summary": "An article breaks down the mechanical and electronic components of classic pinball machines and how they can be emulated on modern computers.",
+          "detail": "It covers solenoid actuation, score logic, and the role of the flipper matrix, providing a foundation for developers interested in accurate pinball simulation or hardware restoration.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/pinball.png",
+          "related": {}
+        },
+        {
+          "title": "FARTing Packets Over the Mountains with LinHT SDR",
+          "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-28T21:00:51+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "1c00d79fb6e16b4fafc3ca6ad74a8394b9b1eddc",
+          "summary": "A hobbyist demonstrated playing Quake on the LinHT handheld Linux SDR, repurposing the radio for game traffic despite its lack of Wi‑Fi support.",
+          "detail": "The LinHT device, originally designed for software‑defined radio experiments, was reconfigured to transmit and receive game packets over the air. This showcases the flexibility of SDR platforms for unconventional networking tasks and highlights the community's DIY spirit.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg",
+          "related": {}
+        },
+        {
+          "title": "Happy Hacksgiving!*",
+          "url": "https://hackaday.com/2026/11/28/happy-hacksgiving/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-28T15:00:52+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "11cb449265caaa8f6a05a8811b16005767c53118",
+          "summary": "The Hackaday community celebrated its annual \"Hacksgiving\" event, reflecting on collective achievements and gratitude.",
+          "detail": "Organizers used the occasion to highlight notable projects from the past year and encourage continued collaboration. The post serves as a reminder of the community-driven nature of the platform and its role in fostering open‑source hardware innovation.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2025/09/CRT.jpg",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "week": "2026-W48",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "title": "Model Tweaks, Security Patches, and Verification Wins",
+  "intro": "This week the AI world fine‑tuned models and built new audit tools, while embedded Linux got a flurry of security patches and developers explored hardware hacks. CS research kept the rigor alive with formal proofs and GPU insights.",
+  "themes": [
+    {
+      "headline": "LLM Editing & Evaluation Boom",
+      "body": "**Lead‑in:** Researchers are both repairing and scrutinizing large models. A Claude‑style LLM restored accuracy lost to 4‑bit quantization, while gradient edits boosted a 0.8B model’s math performance three‑fold. Meanwhile the Routeability Audit Protocol benchmarked 66 LLMs across four tests, exposing limited gains on coarse scores.",
+      "items": [
+        {
+          "id": "2164a3d31daa40a617977220b03f2375cc6fecea",
+          "title": "Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?",
+          "url": "https://arxiv.org/abs/2611.33031v1",
+          "date": "2026-11-25",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        },
+        {
+          "id": "dde555db64a1c1fb8d8b2f8aa034ee44b8b232c6",
+          "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
+          "url": "https://arxiv.org/abs/2611.33133v1",
+          "date": "2026-11-25",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        },
+        {
+          "id": "064d969f6938ec7be6aa0236a6042f38281d64ac",
+          "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
+          "url": "https://arxiv.org/abs/2611.34825v1",
+          "date": "2026-11-26",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        }
+      ]
+    },
+    {
+      "headline": "Embedded Linux Security Surge",
+      "body": "**Lead‑in:** Linux kernel 7.4‑rc4 arrived alongside a cascade of distro updates. Friday and Thursday patches refreshed kernels, nginx, and even Ruby, while a reverted taint‑on‑driver‑bind patch highlighted real‑world workflow friction. ESP32 projects kept the hardware community busy, from retro‑style dev kits to remote‑access LEDs.",
+      "items": [
+        {
+          "id": "2343356475621e9f6641cc70fc0d86c9840db3d9",
+          "title": "Kernel prepatch 7.4-rc4",
+          "url": "https://lwn.net/Articles/1108900/",
+          "date": "2026-11-23",
+          "source": "lwn",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "c67db8797d97abcf527308afab159abf65348848",
+          "title": "Security updates for Friday",
+          "url": "https://lwn.net/Articles/1110189/",
+          "date": "2026-11-28",
+          "source": "lwn",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "6defd67066e1061f932d8e42f1193849e996db40",
+          "title": "Security updates for Thursday",
+          "url": "https://lwn.net/Articles/1109990/",
+          "date": "2026-11-27",
+          "source": "lwn",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "b83399b02c7045e9ad0fa18e6f05977f05123c3a",
+          "title": "[$] Tainting (or not) on manual driver binding",
+          "url": "https://lwn.net/Articles/1103714/",
+          "date": "2026-11-26",
+          "source": "lwn",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "03ff79cb3d49a2b20e5054dfd377b45bc525cbb5",
+          "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+          "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+          "date": "2026-11-29",
+          "source": "hackaday",
+          "section": "Embedded & systems"
+        }
+      ]
+    },
+    {
+      "headline": "Formal Verification & GPU Analytics",
+      "body": "**Lead‑in:** CS research doubled down on correctness. A machine‑checked proof verified type soundness for nontransitive information flow, while SentryWard tackled formal verification of warp‑specialized GPU kernels. An LLM‑assisted study showed compiler artifacts boost GPU roofline intensity estimates from ~10% to over 30% accuracy.",
+      "items": [
+        {
+          "id": "ab374f53b7501bdbc9399b76fbeed4ae57b26673",
+          "title": "Verifying Type Soundness for Nontransitive Information Flow Security",
+          "url": "https://arxiv.org/abs/2611.32123v1",
+          "date": "2026-11-25",
+          "source": "arXiv cs.PL",
+          "section": "CS research"
+        },
+        {
+          "id": "3693a194732680031b8d3b387dfececec0482739",
+          "title": "SentryWard: Formal Verification of Warp-Specialized GPU Kernels",
+          "url": "https://arxiv.org/abs/2611.33817v1",
+          "date": "2026-11-26",
+          "source": "arXiv cs.PL",
+          "section": "CS research"
+        },
+        {
+          "id": "8cd298b0622be8c62752732e8754478276bf77c5",
+          "title": "Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts",
+          "url": "https://arxiv.org/abs/2611.32975v1",
+          "date": "2026-11-25",
+          "source": "arXiv cs.DC",
+          "section": "CS research"
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "32",
+      "label": "Exact‑match points gained by CO‑GRAFT RL analysis",
+      "item": {
+        "id": "1b73d0470bd363d29b0cdbd57a84ea99f5f55a8a",
+        "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
+        "url": "https://arxiv.org/abs/2611.31185v1",
+        "date": "2026-11-24",
+        "source": "arXiv cs.IR",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "66",
+      "label": "LLMs evaluated in the Routeability Benchmark",
+      "item": {
+        "id": "064d969f6938ec7be6aa0236a6042f38281d64ac",
+        "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
+        "url": "https://arxiv.org/abs/2611.34825v1",
+        "date": "2026-11-26",
+        "source": "arXiv cs.LG",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "124",
+      "label": "Documented App Store rejection patterns in compliance playbook",
+      "item": {
+        "id": "d664b5a459f3111ea24a468a6fe0270ddde134b1",
+        "title": "mjmirza/app-store-compliance",
+        "url": "https://github.com/mjmirza/app-store-compliance",
+        "date": "2026-11-23",
+        "source": "GitHub trending",
+        "section": "Trending repos"
+      }
+    }
+  ],
+  "watch": "Next week watch for new quantization‑aware training tricks and any follow‑up patches to the Linux driver‑taint policy.",
+  "item_count": 122
+}

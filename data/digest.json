@@ -1,81 +1,81 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T10:43:51+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:48:05+00:00",
   "stats": {
-    "fetched": 131,
-    "new_after_dedupe": 49,
-    "published": 9,
+    "fetched": 125,
+    "new_after_dedupe": 39,
+    "published": 8,
     "failed_sources": [],
     "summarizer": "groq",
     "faithfulness": {
-      "checked": 11,
-      "supported": 11,
+      "checked": 5,
+      "supported": 4,
       "dropped": 0,
       "unverifiable": 0,
-      "summaries_reverted": 0,
-      "rate": 1.0
+      "summaries_reverted": 1,
+      "rate": 0.8
     },
     "brief": "llm"
   },
   "brief": {
-    "greeting": "Good morning. ESP32 now has a traffic light for staying online, and nobody needed a traffic cop.",
+    "greeting": "Good morning. Your inbox just got a malware scare, a retro dev board, and a Pi that finally writes its own code.",
     "stories": [
       {
-        "kicker": "Open models",
-        "headline": "Baidu drops ERNIE‑5.5‑Flash preview",
-        "body": "**New text generator lands:** Baidu posted ERNIE‑5.5‑Flash‑Preview on Hugging Face, already pulled 2,609 downloads and 394 likes. It’s a flash‑fast, 2‑stage transformer for quick prompts.",
-        "why": "If you prototype LLM pipelines, this model gives you a ready‑made, lightweight baseline.",
+        "kicker": "AI Security",
+        "headline": "Malware hides in popular LLM files",
+        "body": "**Hidden threat discovered:** GGUF model files on Hugging Face carried malware that hit roughly 2,400 users before being flagged.",
+        "why": "Engineers need to vet model downloads or risk compromising their pipelines.",
         "ids": [
-          "9d5ba7119b154d0cd2beb14e8dbd8557d064005d"
+          "a47ff2eccf687aa7ed2629767a05e3bf74430d6d"
         ]
       },
       {
-        "kicker": "Open models",
-        "headline": "Kandinsky‑ImageSR‑2.0 ups image quality",
-        "body": "**Upscaling gets a boost:** Kandinskylab released ImageSR‑2.0 on Hugging Face, an image‑to‑image upscaler that has been downloaded 582 times and earned 213 likes. It sharpens details without hallucinating new content.",
-        "why": "For vision research, it offers a plug‑and‑play super‑resolution head you can benchmark instantly.",
+        "kicker": "Embedded",
+        "headline": "Retro ESP32 turns desk into a gadget",
+        "body": "**Nostalgia meets IoT:** Hackaday showcases a new ESP32 DevKit styled like an old‑school desk toy, yet it runs modern microcontroller code.",
+        "why": "It’s a fun way to prototype without sacrificing performance.",
         "ids": [
-          "3edc0087da837b706733a486ccbf5ddeb594fc88"
+          "03ff79cb3d49a2b20e5054dfd377b45bc525cbb5"
         ]
       },
       {
-        "kicker": "Security",
-        "headline": "Friday patches hit major Linux distros",
-        "body": "**Critical fixes roll out:** LWN reports Friday security updates across AlmaLinux, Debian, Fedora and others, covering kernels, MariaDB, nginx and other core packages. The patches close known remote‑code‑execution vectors.",
-        "why": "Keeping your dev boxes patched avoids surprise break‑ins during on‑call rotations.",
+        "kicker": "AI on Edge",
+        "headline": "Local Copilot runs on Raspberry Pi 5",
+        "body": "**Coding AI goes offline:** A step‑by‑step guide gets Copilot‑style assistance running locally on a Pi 5 with an AI accelerator add‑on.",
+        "why": "You can get AI code suggestions without sending your code to the cloud.",
         "ids": [
-          "c67db8797d97abcf527308afab159abf65348848"
+          "1acc5960389eacb58406fcde390af91503b0618b"
         ]
       }
     ],
     "quick_hits": [
       {
-        "text": "**Embedded:** ESP32 Remote Access Done Light keeps low‑RAM devices online.",
-        "id": "ec24f2efb6989631c5b98c09668c18406f1479fd"
+        "text": "**Interferometer:** DIY laser setup measures sub‑nanometer shifts.",
+        "id": "3240553648123010f9917a2650df2eff5af828df"
       },
       {
-        "text": "**Podcast:** Hackaday 396 dives into robot hands and watch guts.",
-        "id": "17fdf8d3abb799a656bf7c3d2ddacf2b479db5b5"
+        "text": "**Pinball:** Classic machines broken down for modern emulation.",
+        "id": "90fb08915ec8cac1a9fef6a50cdfe07b23ff3ecf"
       },
       {
-        "text": "**Nixie:** Polymatt builds a functional Nixie tube in two weeks.",
-        "id": "79cb4501c5673fa1af05c4bf5002301423d374c2"
+        "text": "**Inkling‑2:** Model hits nearly 4 M downloads on HF.",
+        "id": "67c4c2c314398b4a4cccbe76c2ee36bd6cae1525"
       },
       {
-        "text": "**Controller:** PS3 Boomerang concept now testable by hobbyists.",
-        "id": "dbd1dec84628cb6da50a4bdd55899ef01b890574"
+        "text": "**FARTing Packets:** Quake runs over SDR radio hack.",
+        "id": "1c00d79fb6e16b4fafc3ca6ad74a8394b9b1eddc"
       },
       {
-        "text": "**Analysis:** Hackaday revisits the 2021 Texas power crisis.",
-        "id": "431854a25addfd351d903765a95916d06628a17e"
+        "text": "**Hacksgiving:** Community celebrates with gratitude posts.",
+        "id": "11cb449265caaa8f6a05a8811b16005767c53118"
       }
     ],
     "number": {
-      "value": "2,609",
-      "label": "downloads of Baidu's ERNIE‑5.5‑Flash preview",
-      "id": "9d5ba7119b154d0cd2beb14e8dbd8557d064005d"
+      "value": "2400",
+      "label": "victims affected by hidden malware",
+      "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d"
     },
-    "sign_off": "That’s your two‑minute tech sprint. Catch you tomorrow",
+    "sign_off": "Stay sharp, and watch your models.",
     "generated": "llm"
   },
   "upcoming": [
@@ -86,97 +86,110 @@
       "source": "Codeforces",
       "starts": "2026-12-01T14:30:00+00:00",
       "detail": "ICPC contest, 168.0h, starts Tue 01 Dec 14:30 UTC"
+    },
+    {
+      "id": "7466ba9f06540df0174c3571f44bc2e1e60f7b46",
+      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "url": "https://codeforces.com/contests/2291",
+      "source": "Codeforces",
+      "starts": "2026-12-08T11:00:00+00:00",
+      "detail": "IOI contest, 336.0h, starts Tue 08 Dec 11:00 UTC"
+    },
+    {
+      "id": "851352e8f682586cd9f53cb9089d5c910c2d2179",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contests/2282",
+      "source": "Codeforces",
+      "starts": "2026-12-08T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Tue 08 Dec 14:35 UTC"
     }
   ],
   "highlights": [
     {
-      "title": "ESP32 Remote Access Done Light",
-      "url": "https://hackaday.com/2026/11/27/esp32-remote-access-done-light/",
+      "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
       "source": "hackaday",
       "section": "embedded",
-      "published": "2026-11-28T00:00:09+00:00",
+      "published": "2026-11-29T06:00:01+00:00",
       "points": null,
       "score": 4.5,
-      "id": "ec24f2efb6989631c5b98c09668c18406f1479fd",
-      "summary": "Pinscope’s team built ESP32 Remote Access Done Light to keep an ESP32 securely connected to a server despite limited RAM.",
-      "detail": "The project solves a common embedded‑system issue by offloading heavy networking tasks, enabling reliable remote access for low‑resource devices. Source code and schematics are shared on Hackaday.",
+      "id": "03ff79cb3d49a2b20e5054dfd377b45bc525cbb5",
+      "summary": "A new ESP32 DevKit board is marketed as a retro‑style desk gadget, blending classic aesthetics with modern microcontroller capabilities.",
+      "detail": "The kit includes the ESP32‑S2 chip, USB‑C power, and optional expansion headers, allowing hobbyists to prototype while keeping a nostalgic look. The design is open‑source, with KiCAD files available for customization.",
       "key_points": [],
-      "tag": "News",
+      "tag": "Release",
       "highlight": true,
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/ESP32-remote-access-in-9.4-KB-of-RAM_-logs-crashes-and-OTA-updates-_-Pinscope-2-15-screenshot-e1795678010431.png",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/phosphor-board-3d.webp",
       "related": {}
     },
     {
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1110189/",
-      "source": "lwn",
-      "section": "embedded",
-      "published": "2026-11-27T14:22:47+00:00",
-      "points": null,
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-11-28T11:57:04+00:00",
+      "points": 308,
       "score": 4.0,
-      "id": "c67db8797d97abcf527308afab159abf65348848",
-      "summary": "Friday security updates were issued for many Linux distributions, covering kernels, MariaDB, nginx, and other critical packages across AlmaLinux, Debian, Fedora, and more.",
-      "detail": "The updates address vulnerabilities in core system components and popular services, requiring administrators to apply patches promptly. Each distro’s advisory lists specific CVE identifiers and version bumps.",
-      "key_points": [],
+      "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+      "summary": "Hidden malware was discovered in GGUF LLM model files on Hugging Face, affecting an estimated 2,400 users.",
+      "detail": "The malicious payload was embedded in the model binaries and executed when the models were loaded, bypassing typical security scans. Researchers traced the distribution to popular model repositories, highlighting supply‑chain risks in AI model sharing.",
+      "key_points": [
+        "2400 victims"
+      ],
       "tag": "News",
       "highlight": true,
-      "image": "",
+      "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
       "related": {}
     },
     {
-      "title": "A Detailed Breakdown of the 2021 Texas Power Crisis",
-      "url": "https://hackaday.com/2026/11/27/a-detailed-breakdown-of-the-2021-texas-power-crisis/",
+      "title": "Building an Interferometer with a Single Laser Diode",
+      "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
       "source": "hackaday",
       "section": "embedded",
-      "published": "2026-11-28T03:00:46+00:00",
+      "published": "2026-11-29T09:00:02+00:00",
       "points": null,
       "score": 1.5,
-      "id": "431854a25addfd351d903765a95916d06628a17e",
-      "summary": "Hackaday published a detailed breakdown of the February 2021 Texas power crisis, examining the grid’s emergency measures and failures.",
-      "detail": "The analysis outlines how the grid operator exhausted all available safeguards, the sequence of rolling blackouts, and the long‑term lessons for grid resilience. It includes data visualizations of demand versus supply.",
+      "id": "3240553648123010f9917a2650df2eff5af828df",
+      "summary": "A DIY interferometer built from a single laser diode demonstrates sub‑nanometer displacement measurement using optical interference.",
+      "detail": "The design uses a beam splitter and a photodiode detector to compare reference and measurement paths, achieving resolution comparable to commercial units. It serves as a low‑cost platform for precision metrology experiments.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/single_diode_interferometer.png",
+      "related": {}
+    },
+    {
+      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-29T03:00:34+00:00",
+      "points": null,
+      "score": 1.5,
+      "id": "1acc5960389eacb58406fcde390af91503b0618b",
+      "summary": "A step‑by‑step guide shows how to run a local Copilot‑style coding AI on a Raspberry Pi 5 with an official AI accelerator add‑on.",
+      "detail": "The tutorial configures the Pi’s hardware accelerator, installs a quantized language model, and demonstrates code completion without internet connectivity, offering an offline alternative to cloud‑based assistants.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg",
+      "related": {}
+    },
+    {
+      "title": "Exploring the Nuts and Bolts of Pinball Machines",
+      "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-29T00:00:06+00:00",
+      "points": null,
+      "score": 1.5,
+      "id": "90fb08915ec8cac1a9fef6a50cdfe07b23ff3ecf",
+      "summary": "An article breaks down the mechanical and electronic components of classic pinball machines and how they can be emulated on modern computers.",
+      "detail": "It covers solenoid actuation, score logic, and the role of the flipper matrix, providing a foundation for developers interested in accurate pinball simulation or hardware restoration.",
       "key_points": [],
       "tag": "Analysis",
       "highlight": true,
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/texas_2021_blackout_ercot_grid_the_electric_brit_youtube.jpg",
-      "related": {}
-    },
-    {
-      "title": "Hackaday Podcast Episode 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
-      "url": "https://hackaday.com/2026/11/27/hackaday-podcast-episode-396-robot-hands-the-inner-life-of-mechanical-watches-and-the-truth-about-3d-scanning/",
-      "source": "hackaday",
-      "section": "embedded",
-      "published": "2026-11-27T17:00:05+00:00",
-      "points": null,
-      "score": 1.5,
-      "id": "17fdf8d3abb799a656bf7c3d2ddacf2b479db5b5",
-      "summary": "Hackaday Podcast Episode 396 covers robot hands, mechanical watch internals, and 3D scanning misconceptions.",
-      "detail": "The episode features editors Elliot and Al Williams discussing recent hardware projects, including a new robotic hand prototype, a deep dive into the mechanics of vintage watches, and a critical look at common 3D scanning myths.",
-      "key_points": [],
-      "tag": "News",
-      "highlight": true,
-      "image": "https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg",
-      "related": {
-        "title": "Building a Robotic Hand on a Budget",
-        "url": "https://hackaday.com/2026/11/21/building-a-robotic-hand-on-a-budget/",
-        "date": "2026-11-22",
-        "id": "5fc2913f5d6362070fa0e35332f540b314814d95"
-      }
-    },
-    {
-      "title": "How to Make a Nixie Tube",
-      "url": "https://hackaday.com/2026/11/27/how-to-make-a-nixie-tube/",
-      "source": "hackaday",
-      "section": "embedded",
-      "published": "2026-11-27T21:00:20+00:00",
-      "points": null,
-      "score": 1.5,
-      "id": "79cb4501c5673fa1af05c4bf5002301423d374c2",
-      "summary": "Polymatt built a functional Nixie tube over two weeks, documenting the process.",
-      "detail": "The maker recreated the classic neon-filled display by fabricating the glass envelope, assembling the cathode elements, and sealing the tube, providing a step‑by‑step guide for hobbyists interested in retro electronics.",
-      "key_points": [],
-      "tag": "News",
-      "highlight": true,
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/diy_nixie_tube_polymatt_youtube.jpg",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/pinball.png",
       "related": {}
     }
   ],
@@ -187,62 +200,42 @@
       "tier": 1,
       "items": [
         {
-          "title": "Model: baidu/ERNIE-5.5-Flash-Preview",
-          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-          "source": "HF trending",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "source": "Hacker News",
           "section": "ai-ml",
-          "published": "2026-11-23T09:00:29.000Z",
-          "points": 394,
-          "score": 1.5,
-          "id": "9d5ba7119b154d0cd2beb14e8dbd8557d064005d",
-          "summary": "Baidu released ERNIE-5.5-Flash-Preview on Hugging Face, a text‑generation model with 2,609 downloads and 394 likes.",
-          "detail": "The model is listed under the text‑generation category and is trending on the platform, indicating community interest. It joins Baidu's series of large language models aimed at fast inference.",
+          "published": "2026-11-28T11:57:04+00:00",
+          "points": 308,
+          "score": 4.0,
+          "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+          "summary": "Hidden malware was discovered in GGUF LLM model files on Hugging Face, affecting an estimated 2,400 users.",
+          "detail": "The malicious payload was embedded in the model binaries and executed when the models were loaded, bypassing typical security scans. Researchers traced the distribution to popular model repositories, highlighting supply‑chain risks in AI model sharing.",
           "key_points": [
-            "2,609 downloads",
-            "394 likes"
+            "2400 victims"
           ],
-          "tag": "Release",
-          "highlight": false,
-          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/ERNIE-5.5-Flash-Preview.png",
+          "tag": "News",
+          "highlight": true,
+          "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
           "related": {}
         },
         {
-          "title": "Model: kandinskylab/Kandinsky-ImageSR-2.0",
-          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "title": "Model: unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
           "source": "HF trending",
           "section": "ai-ml",
-          "published": "2026-11-24T08:51:19.000Z",
-          "points": 213,
+          "published": "2026-11-20T13:09:48.000Z",
+          "points": 1704,
           "score": 1.5,
-          "id": "3edc0087da837b706733a486ccbf5ddeb594fc88",
-          "summary": "Kandinskylab introduced Kandinsky-ImageSR-2.0 on Hugging Face, an image‑to‑image upscaling model with 582 downloads and 213 likes.",
-          "detail": "The model targets super‑resolution tasks and is part of the Kandinsky family of generative tools. Its popularity reflects demand for high‑quality image enhancement in creative workflows.",
+          "id": "67c4c2c314398b4a4cccbe76c2ee36bd6cae1525",
+          "summary": "image-text-to-text · 3,926,671 downloads · 1704 likes",
+          "detail": "Inkling‑2‑Mini is a compact multimodal model optimized for GGUF format, making it suitable for edge devices. Its popularity reflects growing interest in lightweight vision‑language models that can run locally without cloud services.",
           "key_points": [
-            "582 downloads",
-            "213 likes"
+            "3,926,671 downloads",
+            "1,704 likes"
           ],
-          "tag": "Release",
+          "tag": "Repo",
           "highlight": false,
-          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kandinskylab/Kandinsky-ImageSR-2.0.png",
-          "related": {}
-        },
-        {
-          "title": "Model: sand-ai/MAGI-2-preview",
-          "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
-          "source": "HF trending",
-          "section": "ai-ml",
-          "published": "2026-08-03T12:34:20.000Z",
-          "points": 377,
-          "score": 1.5,
-          "id": "232f2b9e65cb69dc61071f12061cff38d7f393dc",
-          "summary": "sand‑ai released MAGI-2-preview, an image‑text‑to‑video model on Hugging Face that has earned 377 likes.",
-          "detail": "MAGI-2-preview generates short video clips from combined visual and textual prompts, extending the capabilities of multimodal generation. It is currently in preview status, inviting community feedback.",
-          "key_points": [
-            "377 likes"
-          ],
-          "tag": "Release",
-          "highlight": false,
-          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2-preview.png",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Inkling-2-Mini-GGUF.png",
           "related": {}
         }
       ]
@@ -253,110 +246,105 @@
       "tier": 2,
       "items": [
         {
-          "title": "ESP32 Remote Access Done Light",
-          "url": "https://hackaday.com/2026/11/27/esp32-remote-access-done-light/",
+          "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
+          "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
           "source": "hackaday",
           "section": "embedded",
-          "published": "2026-11-28T00:00:09+00:00",
+          "published": "2026-11-29T06:00:01+00:00",
           "points": null,
           "score": 4.5,
-          "id": "ec24f2efb6989631c5b98c09668c18406f1479fd",
-          "summary": "Pinscope’s team built ESP32 Remote Access Done Light to keep an ESP32 securely connected to a server despite limited RAM.",
-          "detail": "The project solves a common embedded‑system issue by offloading heavy networking tasks, enabling reliable remote access for low‑resource devices. Source code and schematics are shared on Hackaday.",
+          "id": "03ff79cb3d49a2b20e5054dfd377b45bc525cbb5",
+          "summary": "A new ESP32 DevKit board is marketed as a retro‑style desk gadget, blending classic aesthetics with modern microcontroller capabilities.",
+          "detail": "The kit includes the ESP32‑S2 chip, USB‑C power, and optional expansion headers, allowing hobbyists to prototype while keeping a nostalgic look. The design is open‑source, with KiCAD files available for customization.",
           "key_points": [],
-          "tag": "News",
+          "tag": "Release",
           "highlight": true,
-          "image": "https://hackaday.com/wp-content/uploads/2026/11/ESP32-remote-access-in-9.4-KB-of-RAM_-logs-crashes-and-OTA-updates-_-Pinscope-2-15-screenshot-e1795678010431.png",
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/phosphor-board-3d.webp",
           "related": {}
         },
         {
-          "title": "Security updates for Friday",
-          "url": "https://lwn.net/Articles/1110189/",
-          "source": "lwn",
-          "section": "embedded",
-          "published": "2026-11-27T14:22:47+00:00",
-          "points": null,
-          "score": 4.0,
-          "id": "c67db8797d97abcf527308afab159abf65348848",
-          "summary": "Friday security updates were issued for many Linux distributions, covering kernels, MariaDB, nginx, and other critical packages across AlmaLinux, Debian, Fedora, and more.",
-          "detail": "The updates address vulnerabilities in core system components and popular services, requiring administrators to apply patches promptly. Each distro’s advisory lists specific CVE identifiers and version bumps.",
-          "key_points": [],
-          "tag": "News",
-          "highlight": true,
-          "image": "",
-          "related": {}
-        },
-        {
-          "title": "A Detailed Breakdown of the 2021 Texas Power Crisis",
-          "url": "https://hackaday.com/2026/11/27/a-detailed-breakdown-of-the-2021-texas-power-crisis/",
+          "title": "Building an Interferometer with a Single Laser Diode",
+          "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
           "source": "hackaday",
           "section": "embedded",
-          "published": "2026-11-28T03:00:46+00:00",
+          "published": "2026-11-29T09:00:02+00:00",
           "points": null,
           "score": 1.5,
-          "id": "431854a25addfd351d903765a95916d06628a17e",
-          "summary": "Hackaday published a detailed breakdown of the February 2021 Texas power crisis, examining the grid’s emergency measures and failures.",
-          "detail": "The analysis outlines how the grid operator exhausted all available safeguards, the sequence of rolling blackouts, and the long‑term lessons for grid resilience. It includes data visualizations of demand versus supply.",
+          "id": "3240553648123010f9917a2650df2eff5af828df",
+          "summary": "A DIY interferometer built from a single laser diode demonstrates sub‑nanometer displacement measurement using optical interference.",
+          "detail": "The design uses a beam splitter and a photodiode detector to compare reference and measurement paths, achieving resolution comparable to commercial units. It serves as a low‑cost platform for precision metrology experiments.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/single_diode_interferometer.png",
+          "related": {}
+        },
+        {
+          "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
+          "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T03:00:34+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "1acc5960389eacb58406fcde390af91503b0618b",
+          "summary": "A step‑by‑step guide shows how to run a local Copilot‑style coding AI on a Raspberry Pi 5 with an official AI accelerator add‑on.",
+          "detail": "The tutorial configures the Pi’s hardware accelerator, installs a quantized language model, and demonstrates code completion without internet connectivity, offering an offline alternative to cloud‑based assistants.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg",
+          "related": {}
+        },
+        {
+          "title": "Exploring the Nuts and Bolts of Pinball Machines",
+          "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T00:00:06+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "90fb08915ec8cac1a9fef6a50cdfe07b23ff3ecf",
+          "summary": "An article breaks down the mechanical and electronic components of classic pinball machines and how they can be emulated on modern computers.",
+          "detail": "It covers solenoid actuation, score logic, and the role of the flipper matrix, providing a foundation for developers interested in accurate pinball simulation or hardware restoration.",
           "key_points": [],
           "tag": "Analysis",
           "highlight": true,
-          "image": "https://hackaday.com/wp-content/uploads/2026/11/texas_2021_blackout_ercot_grid_the_electric_brit_youtube.jpg",
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/pinball.png",
           "related": {}
         },
         {
-          "title": "Hackaday Podcast Episode 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
-          "url": "https://hackaday.com/2026/11/27/hackaday-podcast-episode-396-robot-hands-the-inner-life-of-mechanical-watches-and-the-truth-about-3d-scanning/",
+          "title": "FARTing Packets Over the Mountains with LinHT SDR",
+          "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
           "source": "hackaday",
           "section": "embedded",
-          "published": "2026-11-27T17:00:05+00:00",
+          "published": "2026-11-28T21:00:51+00:00",
           "points": null,
           "score": 1.5,
-          "id": "17fdf8d3abb799a656bf7c3d2ddacf2b479db5b5",
-          "summary": "Hackaday Podcast Episode 396 covers robot hands, mechanical watch internals, and 3D scanning misconceptions.",
-          "detail": "The episode features editors Elliot and Al Williams discussing recent hardware projects, including a new robotic hand prototype, a deep dive into the mechanics of vintage watches, and a critical look at common 3D scanning myths.",
-          "key_points": [],
-          "tag": "News",
-          "highlight": true,
-          "image": "https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg",
-          "related": {
-            "title": "Building a Robotic Hand on a Budget",
-            "url": "https://hackaday.com/2026/11/21/building-a-robotic-hand-on-a-budget/",
-            "date": "2026-11-22",
-            "id": "5fc2913f5d6362070fa0e35332f540b314814d95"
-          }
-        },
-        {
-          "title": "How to Make a Nixie Tube",
-          "url": "https://hackaday.com/2026/11/27/how-to-make-a-nixie-tube/",
-          "source": "hackaday",
-          "section": "embedded",
-          "published": "2026-11-27T21:00:20+00:00",
-          "points": null,
-          "score": 1.5,
-          "id": "79cb4501c5673fa1af05c4bf5002301423d374c2",
-          "summary": "Polymatt built a functional Nixie tube over two weeks, documenting the process.",
-          "detail": "The maker recreated the classic neon-filled display by fabricating the glass envelope, assembling the cathode elements, and sealing the tube, providing a step‑by‑step guide for hobbyists interested in retro electronics.",
-          "key_points": [],
-          "tag": "News",
-          "highlight": true,
-          "image": "https://hackaday.com/wp-content/uploads/2026/11/diy_nixie_tube_polymatt_youtube.jpg",
-          "related": {}
-        },
-        {
-          "title": "PS3 Boomerang Controller Concept Flies Back Into Your Hands",
-          "url": "https://hackaday.com/2026/11/27/ps3-boomerang-controller-concept-flies-back-into-your-hands/",
-          "source": "hackaday",
-          "section": "embedded",
-          "published": "2026-11-27T19:30:15+00:00",
-          "points": null,
-          "score": 1.5,
-          "id": "dbd1dec84628cb6da50a4bdd55899ef01b890574",
-          "summary": "A concept for a PS3 Boomerang controller has been prototyped and is now available for hands‑on testing.",
-          "detail": "Inspired by the 2005 E3 reveal, the new controller mimics the original's shape and button layout while integrating modern USB connectivity, allowing enthusiasts to experience the nostalgic design with current hardware.",
+          "id": "1c00d79fb6e16b4fafc3ca6ad74a8394b9b1eddc",
+          "summary": "A hobbyist demonstrated playing Quake on the LinHT handheld Linux SDR, repurposing the radio for game traffic despite its lack of Wi‑Fi support.",
+          "detail": "The LinHT device, originally designed for software‑defined radio experiments, was reconfigured to transmit and receive game packets over the air. This showcases the flexibility of SDR platforms for unconventional networking tasks and highlights the community's DIY spirit.",
           "key_points": [],
           "tag": "News",
           "highlight": false,
-          "image": "https://hackaday.com/wp-content/uploads/2026/11/PS3-boomerang1.jpg",
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg",
+          "related": {}
+        },
+        {
+          "title": "Happy Hacksgiving!*",
+          "url": "https://hackaday.com/2026/11/28/happy-hacksgiving/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-28T15:00:52+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "11cb449265caaa8f6a05a8811b16005767c53118",
+          "summary": "The Hackaday community celebrated its annual \"Hacksgiving\" event, reflecting on collective achievements and gratitude.",
+          "detail": "Organizers used the occasion to highlight notable projects from the past year and encourage continued collaboration. The post serves as a reminder of the community-driven nature of the platform and its role in fostering open‑source hardware innovation.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2025/09/CRT.jpg",
           "related": {}
         }
       ]
