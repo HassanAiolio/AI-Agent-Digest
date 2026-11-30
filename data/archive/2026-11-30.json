@@ -1,0 +1,385 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:02:17+00:00",
+  "stats": {
+    "fetched": 137,
+    "new_after_dedupe": 52,
+    "published": 9,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 8,
+      "supported": 8,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your alarm clock just got a glow‑up while Linux squashed more bugs than a summer picnic.",
+    "stories": [
+      {
+        "kicker": "Embedded",
+        "headline": "ESP32 alarm clock 2.0 adds brightness control",
+        "body": "**New firmware, brighter mornings:** Version 2.0 of Mike Gassman's ESP32 alarm clock adds fine‑grained LED brightness and extra sound options. The hardware stays the same, so you can flash it yourself.",
+        "why": "More control means fewer missed alarms and less eye strain.",
+        "ids": [
+          "772830475fb93830911cc192f0603d08c2b7148f"
+        ]
+      },
+      {
+        "kicker": "Kernel",
+        "headline": "Linux 7.4‑rc5 prepatch lands",
+        "body": "**Patch bundle, tiny fixes:** The 7.4‑rc5 prepatch arrives with a slew of error‑path corrections, ready for testing. It doesn’t add features, just steadies the ship.",
+        "why": "Stability patches keep your builds from blowing up on edge cases.",
+        "ids": [
+          "5d3045387fcea686f2d884ac0491d05953a2ef17"
+        ]
+      },
+      {
+        "kicker": "AI",
+        "headline": "Edge AI gains traction on HuggingFace",
+        "body": "**Blog post, edge focus:** HuggingFace’s “Edge AI in wonderland” walks through recent tricks for squeezing models onto microcontrollers. It highlights quantization and runtime tricks that cut latency.",
+        "why": "Deploying smarter models locally trims cloud costs and latency.",
+        "ids": [
+          "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Repo update:** KytyPS5 adds shader fixes and Windows builds.",
+        "id": "82827c08f4d3821606076323282236fd3162762e"
+      },
+      {
+        "text": "**3D parts:** STL files now cover common auto repairs.",
+        "id": "cd06ad9097e434cd33bce5adc7fd828810e0097b"
+      },
+      {
+        "text": "**Human charge:** Safety guide warns about implanted ports.",
+        "id": "7596ae38ca720b28cb62e77b37f98699b33c1b5c"
+      },
+      {
+        "text": "**Hair EEG:** Conductive strands turn hair into electrodes.",
+        "id": "d496d3e9e3015f11576ec350272f17dbbc1c86c7"
+      }
+    ],
+    "number": {
+      "value": "27,883",
+      "label": "downloads of Inkling‑2‑Mini model",
+      "id": "7a4d6496697658fe58271e1dae6b47849e30300f"
+    },
+    "sign_off": "Catch you tomorrow, and keep those circuits humming.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "bd7d83d6d2eb531fac5633ad71417f9e1e74faf3",
+      "title": "Kotlin Heroes: Practice 15",
+      "url": "https://codeforces.com/contests/2286",
+      "source": "Codeforces",
+      "starts": "2026-12-01T14:30:00+00:00",
+      "detail": "ICPC contest, 168.0h, starts Tue 01 Dec 14:30 UTC"
+    },
+    {
+      "id": "7466ba9f06540df0174c3571f44bc2e1e60f7b46",
+      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "url": "https://codeforces.com/contests/2291",
+      "source": "Codeforces",
+      "starts": "2026-12-08T11:00:00+00:00",
+      "detail": "IOI contest, 336.0h, starts Tue 08 Dec 11:00 UTC"
+    },
+    {
+      "id": "851352e8f682586cd9f53cb9089d5c910c2d2179",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contests/2282",
+      "source": "Codeforces",
+      "starts": "2026-12-08T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Tue 08 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+      "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-30T03:00:39+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "772830475fb93830911cc192f0603d08c2b7148f",
+      "summary": "Mike Gassman released version 2.0 of his ESP32‑powered alarm clock, improving brightness control and sound options.",
+      "detail": "The redesign adds configurable LED intensity and a quieter speaker module, addressing user feedback about the original prototype’s harsh alerts.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/2086151793988155039-e1795676494595.jpg",
+      "related": {}
+    },
+    {
+      "title": "Kernel prepatch 7.4-rc5",
+      "url": "https://lwn.net/Articles/1110302/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-11-29T23:44:31+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "5d3045387fcea686f2d884ac0491d05953a2ef17",
+      "summary": "The Linux 7.4‑rc5 kernel prepatch is available for testing, containing numerous small error‑path fixes.",
+      "detail": "This prepatch continues the usual release‑candidate cycle, focusing on stability improvements rather than new features, and invites community testing before the final 7.4 release.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "huggingface blog",
+      "section": "ai-ml",
+      "published": "2026-11-30T11:16:32+00:00",
+      "points": null,
+      "score": 2.5,
+      "id": "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4",
+      "summary": "A HuggingFace blog post titled “Edge AI in wonderland” discusses recent developments in deploying AI models on edge devices.",
+      "detail": "The article explores use‑cases, hardware constraints, and optimization techniques for running inference locally, comparing several frameworks and highlighting trade‑offs between latency and model size.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+      "related": {
+        "title": "Where scientists draw the line on AI agents",
+        "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+        "date": "2026-11-26",
+        "id": "37b5c9ba932667510c47b67a8eaf7e479db38e02"
+      }
+    },
+    {
+      "title": "Jetsku/KytyPS5",
+      "url": "https://github.com/Jetsku/KytyPS5",
+      "source": "GitHub trending · c++",
+      "section": "repos",
+      "published": null,
+      "points": 649,
+      "score": 2.0,
+      "id": "82827c08f4d3821606076323282236fd3162762e",
+      "summary": "The Jetsku/KytyPS5 repository adds merged shader and renderer fixes to the experimental KytyPS5 U59 build and provides a cleaned main history with Windows releases.",
+      "detail": "The update resolves several graphics glitches on modern GPUs and streamlines the build process for Windows developers. The sanitized commit history improves code readability, making it easier for contributors to track changes and submit patches.",
+      "key_points": [
+        "U59 version",
+        "Windows releases"
+      ],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/0700e9c60cbc77518d6be430161ad195163c49ae30c23797952a9aba52c31a70/Jetsku/KytyPS5",
+      "related": {}
+    },
+    {
+      "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
+      "url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-11-29T15:00:49+00:00",
+      "points": null,
+      "score": 1.5,
+      "id": "cd06ad9097e434cd33bce5adc7fd828810e0097b",
+      "summary": "3DCarParts.org now hosts STL files that can be used to print replacement auto parts.",
+      "detail": "The repository includes models for common components such as brackets and clips, enabling DIY repairs with desktop 3‑D printers and reducing reliance on OEM parts.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-15-48-33-3D-Printed-Car-Parts-Library-—-Order-or-Free-Download-3DCarParts.org_.png",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-11-30T11:16:32+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4",
+          "summary": "A HuggingFace blog post titled “Edge AI in wonderland” discusses recent developments in deploying AI models on edge devices.",
+          "detail": "The article explores use‑cases, hardware constraints, and optimization techniques for running inference locally, comparing several frameworks and highlighting trade‑offs between latency and model size.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+          "related": {
+            "title": "Where scientists draw the line on AI agents",
+            "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+            "date": "2026-11-26",
+            "id": "37b5c9ba932667510c47b67a8eaf7e479db38e02"
+          }
+        },
+        {
+          "title": "Model: orcarouter/Inkling-2-Mini-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-11-23T05:14:32.000Z",
+          "points": 428,
+          "score": 1.5,
+          "id": "7a4d6496697658fe58271e1dae6b47849e30300f",
+          "summary": "The orcarouter/Inkling-2-Mini-abliterated-GGUF model has been downloaded 27,883 times and received 428 likes on HuggingFace.",
+          "detail": "It is a text‑generation model packaged in GGUF format, targeting low‑resource environments. The popularity suggests strong community interest for lightweight generation tasks.",
+          "key_points": [
+            "27,883 downloads",
+            "428 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/orcarouter/Inkling-2-Mini-abliterated-GGUF.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+          "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-30T03:00:39+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "772830475fb93830911cc192f0603d08c2b7148f",
+          "summary": "Mike Gassman released version 2.0 of his ESP32‑powered alarm clock, improving brightness control and sound options.",
+          "detail": "The redesign adds configurable LED intensity and a quieter speaker module, addressing user feedback about the original prototype’s harsh alerts.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/2086151793988155039-e1795676494595.jpg",
+          "related": {}
+        },
+        {
+          "title": "Kernel prepatch 7.4-rc5",
+          "url": "https://lwn.net/Articles/1110302/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-11-29T23:44:31+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "5d3045387fcea686f2d884ac0491d05953a2ef17",
+          "summary": "The Linux 7.4‑rc5 kernel prepatch is available for testing, containing numerous small error‑path fixes.",
+          "detail": "This prepatch continues the usual release‑candidate cycle, focusing on stability improvements rather than new features, and invites community testing before the final 7.4 release.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
+          "url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T15:00:49+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "cd06ad9097e434cd33bce5adc7fd828810e0097b",
+          "summary": "3DCarParts.org now hosts STL files that can be used to print replacement auto parts.",
+          "detail": "The repository includes models for common components such as brackets and clips, enabling DIY repairs with desktop 3‑D printers and reducing reliance on OEM parts.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-15-48-33-3D-Printed-Car-Parts-Library-—-Order-or-Free-Download-3DCarParts.org_.png",
+          "related": {}
+        },
+        {
+          "title": "Hackaday Links: November 29, 2026",
+          "url": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-30T00:00:36+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "e72f86688f1749495aecf6f0ebe33940839baae2",
+          "summary": "Hackaday’s Links roundup for November 29 2026 revisits the 2022 DART mission that tested asteroid trajectory deflection.",
+          "detail": "The collection links to analyses of the mission’s impact data, subsequent research on planetary defense, and related news articles published this week.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
+          "related": {}
+        },
+        {
+          "title": "How to Safely Add a Charge Port to Your Human",
+          "url": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-29T21:00:04+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "7596ae38ca720b28cb62e77b37f98699b33c1b5c",
+          "summary": "Hackaday explains safety concerns when adding a charge port to a human, noting the rapid growth of implanted electronics and the move away from nuclear‑battery pacemakers.",
+          "detail": "The article outlines potential electrical, biological, and regulatory challenges, compares existing implant power solutions, and suggests design guidelines to mitigate tissue damage and infection risk. It also references emerging standards for bio‑compatible connectors.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/sciadv.aee9688-f1-1.jpg",
+          "related": {}
+        },
+        {
+          "title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
+          "url": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-11-30T09:00:27+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "d496d3e9e3015f11576ec350272f17dbbc1c86c7",
+          "summary": "Hackaday reports a method to improve non‑invasive EEGs by using hair as conductive electrodes, addressing the skull's insulating effect.",
+          "detail": "The technique coats hair strands with conductive material, creating a dense electrode array that lowers impedance without scalp preparation. Early tests show clearer signal amplitudes compared to traditional dry electrodes, though long‑term comfort and durability remain under study.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/11/eeg_hair_shweta_et_al_science_advances_2026.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "Jetsku/KytyPS5",
+          "url": "https://github.com/Jetsku/KytyPS5",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 649,
+          "score": 2.0,
+          "id": "82827c08f4d3821606076323282236fd3162762e",
+          "summary": "The Jetsku/KytyPS5 repository adds merged shader and renderer fixes to the experimental KytyPS5 U59 build and provides a cleaned main history with Windows releases.",
+          "detail": "The update resolves several graphics glitches on modern GPUs and streamlines the build process for Windows developers. The sanitized commit history improves code readability, making it easier for contributors to track changes and submit patches.",
+          "key_points": [
+            "U59 version",
+            "Windows releases"
+          ],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/0700e9c60cbc77518d6be430161ad195163c49ae30c23797952a9aba52c31a70/Jetsku/KytyPS5",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}

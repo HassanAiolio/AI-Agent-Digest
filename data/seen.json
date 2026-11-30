@@ -1564,11 +1564,6 @@
 "title": "airbytehq/airbyte",
 "url": "https://github.com/airbytehq/airbyte"
 },
-"248e143457d80d04cf09195013105c2a9b6264f2": {
-"date": "2026-08-31",
-"title": "Dissecting a Lethal Universal Travel Adapter",
-"url": "https://hackaday.com/2026/08/30/dissecting-a-lethal-universal-travel-adapter/"
-},
 "24ab2f6838765324fab64b461a783d94cf803352": {
 "date": "2026-11-16",
 "title": "Model: unsloth/Qwen3.8-27B-GGUF",
@@ -2053,6 +2048,11 @@
 "date": "2026-11-17",
 "title": "BurntSushi/jiff",
 "url": "https://github.com/BurntSushi/jiff"
+},
+"3032eb2f1af83c2c5ef0dd7573583e78ab2936f4": {
+"date": "2026-11-30",
+"title": "Edge AI in wonderland",
+"url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
 },
 "303cb5748c2afcad8893eaa4f9bee181c4dc1a40": {
 "date": "2026-09-18",
@@ -3174,11 +3174,6 @@
 "title": "fmtlib/fmt",
 "url": "https://github.com/fmtlib/fmt"
 },
-"51f3e0bbdc76188eaf2a6e95518201174d140e74": {
-"date": "2026-08-31",
-"title": "checkstyle/checkstyle",
-"url": "https://github.com/checkstyle/checkstyle"
-},
 "520b4877da5174133190b85287d778f4f5b16efe": {
 "date": "2026-09-10",
 "title": "Tencent/teamai-cli",
@@ -3248,11 +3243,6 @@
 "date": "2026-11-19",
 "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
 "url": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/"
-},
-"53f3b7089400b6f21935b3ce9235ac95744288a7": {
-"date": "2026-08-31",
-"title": "A Flip Disc Display That Does It Slow And Steady",
-"url": "https://hackaday.com/2026/08/31/a-flip-disc-display-that-does-it-slow-and-steady/"
 },
 "543492d805466c096d980ef10b182b06f88bfec5": {
 "date": "2026-09-14",
@@ -3378,11 +3368,6 @@
 "date": "2026-09-22",
 "title": "[$] Testing compat_linux on NetBSD with the Linux Test Project",
 "url": "https://lwn.net/Articles/1094310/"
-},
-"58021e8b5c6794bc5fe0be9a4d1886cca4613855": {
-"date": "2026-08-31",
-"title": "Lakr233/vphone-cli",
-"url": "https://github.com/Lakr233/vphone-cli"
 },
 "582370b0fc6576f15561c73c5c879108105ec577": {
 "date": "2026-09-11",
@@ -3529,11 +3514,6 @@
 "title": "VectifyAI/OpenKB",
 "url": "https://github.com/VectifyAI/OpenKB"
 },
-"5c3f7ac448c4994b0366e27dd7ea372f68fa20d1": {
-"date": "2026-08-31",
-"title": "LLM Moats Quickly Evaporating",
-"url": "https://hackaday.com/2026/08/30/llm-moats-quickly-evaporating/"
-},
 "5c5fe1625dc418ebc3c08f6548dda4ff0cdcba02": {
 "date": "2026-09-12",
 "title": "0xShug0/audio.cpp",
@@ -3563,6 +3543,11 @@
 "date": "2026-10-23",
 "title": "Ensemble forecasting with IBM Granite time-series models",
 "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1"
+},
+"5d3045387fcea686f2d884ac0491d05953a2ef17": {
+"date": "2026-11-30",
+"title": "Kernel prepatch 7.4-rc5",
+"url": "https://lwn.net/Articles/1110302/"
 },
 "5d57f383168504b5cdeeacfa0ba257217e3e3485": {
 "date": "2026-10-28",
@@ -4319,11 +4304,6 @@
 "title": "How workers are unlocking new ways of working",
 "url": "https://openai.com/index/unlocking-new-ways-of-working"
 },
-"717f9c09857080dccbeb7f06c88003ad05d912bb": {
-"date": "2026-08-31",
-"title": "Get Your Monitor Transmitting VHF with a Browser Tool",
-"url": "https://hackaday.com/2026/08/30/get-your-monitor-transmitting-vhf-with-a-browser-tool/"
-},
 "719682cd7e7b5761f08476935b8df330db7b0934": {
 "date": "2026-11-10",
 "title": "Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks",
@@ -4494,6 +4474,11 @@
 "title": "ACTIVE: A Dynamic Pareto-Frontier-Based Unified Index for Dual-Vector Query",
 "url": "https://arxiv.org/abs/2610.35751v1"
 },
+"7596ae38ca720b28cb62e77b37f98699b33c1b5c": {
+"date": "2026-11-30",
+"title": "How to Safely Add a Charge Port to Your Human",
+"url": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/"
+},
 "75c142c98465654346bddb2a721e4c3ffcb8f5e6": {
 "date": "2026-09-11",
 "title": "Model: nex-agi/Nex-N2.5-Pro",
@@ -4548,6 +4533,11 @@
 "date": "2026-11-05",
 "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
 "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop"
+},
+"772830475fb93830911cc192f0603d08c2b7148f": {
+"date": "2026-11-30",
+"title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+"url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/"
 },
 "7773ad411618332005517d93e1b78b74a5be6540": {
 "date": "2026-09-26",
@@ -4679,6 +4669,11 @@
 "title": "Playco cut manual fixes 50% prototyping games with GPT-6 Astra",
 "url": "https://openai.com/index/playco-game-prototyping-with-astra"
 },
+"7a4d6496697658fe58271e1dae6b47849e30300f": {
+"date": "2026-11-30",
+"title": "Model: orcarouter/Inkling-2-Mini-abliterated-GGUF",
+"url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF"
+},
 "7a5fec0b961daf67bd471a528abd6d22b88ec2eb": {
 "date": "2026-10-29",
 "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
@@ -4688,11 +4683,6 @@
 "date": "2026-10-16",
 "title": "ReFlow: Replay-Driven Decoupling for Efficient RL Post-Training",
 "url": "https://arxiv.org/abs/2610.21640v1"
-},
-"7a93a6b4598f4246f6e830967258bada43a0fa66": {
-"date": "2026-08-31",
-"title": "How to build a diffusion language model",
-"url": "https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model/"
 },
 "7abe34959799f1341af7451237b6d5e73d1c3bf5": {
 "date": "2026-10-06",
@@ -4788,11 +4778,6 @@
 "date": "2026-10-15",
 "title": "How Block is building AI-powered security with OpenAI technology",
 "url": "https://openai.com/index/block-ai-powered-security"
-},
-"7d39bdfc71151e3651a6771c30cc11482bc018a6": {
-"date": "2026-08-31",
-"title": "majd/ipatool",
-"url": "https://github.com/majd/ipatool"
 },
 "7d8321c30b48b6e40a60524e22c876373e781db7": {
 "date": "2026-10-07",
@@ -4939,11 +4924,6 @@
 "title": "alphaXiv/OpenResearch",
 "url": "https://github.com/alphaXiv/OpenResearch"
 },
-"81341c8308ebf89685e8772200cd6567403fd8f7": {
-"date": "2026-08-31",
-"title": "agent0ai/agent-zero",
-"url": "https://github.com/agent0ai/agent-zero"
-},
 "814b7d5ac5057c544a4303959f6a15cfa1d3f3bb": {
 "date": "2026-11-10",
 "title": "Model: Viggle/Viggle-Remake",
@@ -5008,6 +4988,11 @@
 "date": "2026-09-08",
 "title": "Model: openbmb/MiniCPM5-2B",
 "url": "https://huggingface.co/openbmb/MiniCPM5-2B"
+},
+"82827c08f4d3821606076323282236fd3162762e": {
+"date": "2026-11-30",
+"title": "Jetsku/KytyPS5",
+"url": "https://github.com/Jetsku/KytyPS5"
 },
 "82a590028c82e53696c781f26f2850fad3a18c92": {
 "date": "2026-10-10",
@@ -6584,11 +6569,6 @@
 "title": "JetStream: Generating Verified Query Accelerators for Existing Database Systems",
 "url": "https://arxiv.org/abs/2610.20527v1"
 },
-"ae5ef46de034148eacaec43e8a34f2948e73e623": {
-"date": "2026-08-31",
-"title": "librespot-org/librespot",
-"url": "https://github.com/librespot-org/librespot"
-},
 "ae7973e4c5616e3118635c9a86c790714503f46f": {
 "date": "2026-10-31",
 "title": "[$] Removing binder.c",
@@ -7143,11 +7123,6 @@
 "date": "2026-09-17",
 "title": "Infinite-Parameter LLMs: Generating and Adapting Weights from Live Data",
 "url": "https://arxiv.org/abs/2609.18842v1"
-},
-"bc577d6a417038ac1ea58bda12f8d1059adf7051": {
-"date": "2026-08-31",
-"title": "Model: FastVideo/FastVideo-FastH3-4-step-Preview-v1-VSA-DataFree",
-"url": "https://huggingface.co/FastVideo/FastVideo-FastH3-4-step-Preview-v1-VSA-DataFree"
 },
 "bc6cc3cd87974718096d70ee906be44a5224ad9e": {
 "date": "2026-11-20",
@@ -7809,6 +7784,11 @@
 "title": "Cheap FPGA Board Becomes Retro-Style Computer",
 "url": "https://hackaday.com/2026/11/01/cheap-fpga-board-becomes-retro-style-computer/"
 },
+"cd06ad9097e434cd33bce5adc7fd828810e0097b": {
+"date": "2026-11-30",
+"title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
+"url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/"
+},
 "cd336dfb4d1113de17c23afd660c2ebd3050b203": {
 "date": "2026-09-11",
 "title": "SpecGuard: Inference-Time Backdoor Detection For Free",
@@ -8134,6 +8114,11 @@
 "title": "3D Printed Cubes Provide Passive Cooling",
 "url": "https://hackaday.com/2026/09/04/3d-printed-cubes-provide-passive-cooling/"
 },
+"d496d3e9e3015f11576ec350272f17dbbc1c86c7": {
+"date": "2026-11-30",
+"title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
+"url": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/"
+},
 "d4a970ac4cbb0eeaa3e8bf78699af1c9ca368dac": {
 "date": "2026-10-24",
 "title": "Model: Comfy-Org/MOSS-Image",
@@ -8143,11 +8128,6 @@
 "date": "2026-09-02",
 "title": "Model: google/timesfm-3.0-pytorch",
 "url": "https://huggingface.co/google/timesfm-3.0-pytorch"
-},
-"d4ba0e907ce5ba3e11546451c9a03b2d1ff86f8c": {
-"date": "2026-08-31",
-"title": "Kernel prepatch 7.3-rc1",
-"url": "https://lwn.net/Articles/1091421/"
 },
 "d4dd3fe93d03c59dc6b7680e65901b96191d39c3": {
 "date": "2026-10-15",
@@ -8829,6 +8809,11 @@
 "title": "EngineAgent: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities",
 "url": "https://arxiv.org/abs/2611.14356v1"
 },
+"e72f86688f1749495aecf6f0ebe33940839baae2": {
+"date": "2026-11-30",
+"title": "Hackaday Links: November 29, 2026",
+"url": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/"
+},
 "e7354365dbd852464c173a32f955ddfe153ad67a": {
 "date": "2026-11-21",
 "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -9264,11 +9249,6 @@
 "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
 "url": "https://www.anthropic.com/news/singapore-office-opening"
 },
-"f334ce99adcd4605852146ef4a15c9cc013893db": {
-"date": "2026-08-31",
-"title": "rommapp/romm",
-"url": "https://github.com/rommapp/romm"
-},
 "f33d1256eee47635a343b215bb5514adb9f94b57": {
 "date": "2026-11-02",
 "title": "1jehuang/jcode",
@@ -9433,11 +9413,6 @@
 "date": "2026-09-24",
 "title": "Security updates for Wednesday",
 "url": "https://lwn.net/Articles/1096191/"
-},
-"f72cfec24ece534fa808fb115507406844c6bb90": {
-"date": "2026-08-31",
-"title": "Hackaday Links: August 30, 2026",
-"url": "https://hackaday.com/2026/08/30/hackaday-links-august-30-2026/"
 },
 "f750c368f5424b29a50b7408a373b92c06f28427": {
 "date": "2026-09-11",
