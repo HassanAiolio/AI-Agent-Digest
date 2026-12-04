@@ -1,0 +1,662 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T03:27:45+00:00",
+  "stats": {
+    "fetched": 219,
+    "new_after_dedupe": 133,
+    "published": 23,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 21,
+      "supported": 20,
+      "dropped": 1,
+      "unverifiable": 2,
+      "summaries_reverted": 0,
+      "rate": 0.9524
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. While you were sleeping, researchers taught a model to reason without even looking up a single fact.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "Ontology‑RAG cracks HotpotQA without LLM calls",
+        "body": "**Zero‑call reasoning:** Ontology‑RAG builds a 12‑definition subject‑document ontology and reaches 88.9% gold‑chain connectivity on HotpotQA, all without a single offline LLM query.",
+        "why": "It shows you can get strong multi‑hop QA performance without costly inference loops.",
+        "ids": [
+          "fdecb83abc4b06b7a6fa6aafe8b2b25a9f787999"
+        ]
+      },
+      {
+        "kicker": "Language models",
+        "headline": "VAI‑1.3 powers Vietnamese AI with 80 B tokens",
+        "body": "**Frontier‑scale fine‑tuning:** Built on Nemotron 3 120B, VAI‑1.3 consumes over 80 billion Vietnamese tokens through continual pre‑training and multi‑stage fine‑tuning.",
+        "why": "Local language models become viable alternatives to closed‑source giants for regional developers.",
+        "ids": [
+          "0f03aa377bdb77bb631dc3a523711004e5758b38"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "NixOS 26.11 adds 8,486 new packages",
+        "body": "**Package explosion:** The latest NixOS release ships 8,486 fresh packages on top of 23,965 updates, keeping the distro on the bleeding edge of the Linux ecosystem.",
+        "why": "More packages mean you can prototype with the newest tools without leaving your declarative environment.",
+        "ids": [
+          "e49e702dc7efde6f1a5b63e1defd10caea544ac7"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Multimodal:** MiniMax‑M4 announced as an open‑weight Mixture‑of‑Experts model.",
+        "id": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a"
+      },
+      {
+        "text": "**3D vision:** Molmo 3 adds depth grounding to an open vision‑language model.",
+        "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b"
+      },
+      {
+        "text": "**Alignment:** OpenAI details static, training‑time, and adversarial checks for model safety.",
+        "id": "ec02305e0a9f653f902d59c1f46764504f499b78"
+      },
+      {
+        "text": "**Security:** Intuit and OpenAI launch NightFalcon to automate workflow investigations.",
+        "id": "cf4c73d79350a6dbd65bee887621c5e88a7f5bb1"
+      },
+      {
+        "text": "**CMS:** Publii’s new version offers live previews and multi‑site editing for static sites.",
+        "id": "bfcd2b5daef2619afe5e635dfae3875e3fb18bd7"
+      }
+    ],
+    "number": {
+      "value": "88.9%",
+      "label": "Gold‑chain connectivity on HotpotQA",
+      "id": "fdecb83abc4b06b7a6fa6aafe8b2b25a9f787999"
+    },
+    "sign_off": "Catch you tomorrow, and keep those compilers warm.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "79b391c2a4414420551def5f14517829e1bf5d3f",
+      "title": "Codeforces Round 1139 (Div. 2)",
+      "url": "https://codeforces.com/contests/2294",
+      "source": "Codeforces",
+      "starts": "2026-12-05T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 05 Dec 14:35 UTC"
+    },
+    {
+      "id": "7466ba9f06540df0174c3571f44bc2e1e60f7b46",
+      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "url": "https://codeforces.com/contests/2291",
+      "source": "Codeforces",
+      "starts": "2026-12-08T11:00:00+00:00",
+      "detail": "IOI contest, 336.0h, starts Tue 08 Dec 11:00 UTC"
+    },
+    {
+      "id": "851352e8f682586cd9f53cb9089d5c910c2d2179",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contests/2282",
+      "source": "Codeforces",
+      "starts": "2026-12-08T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Tue 08 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+      "url": "https://arxiv.org/abs/2612.05414v1",
+      "source": "arXiv cs.IR",
+      "section": "ai-ml",
+      "published": "2026-12-03T10:18:10+00:00",
+      "points": null,
+      "score": 9.5,
+      "id": "fdecb83abc4b06b7a6fa6aafe8b2b25a9f787999",
+      "summary": "Ontology-RAG achieves up to 88.9% gold‑chain connectivity on HotpotQA with zero offline LLM calls using a 12‑definition subject‑document ontology.",
+      "detail": "The architecture builds a normalized ontology from raw repositories, enabling two retrieval modes. Light Mode runs a fixed VirtualSet expression across the corpus, avoiding any query‑time LLM calls. This improves cross‑document bridge coverage compared to flat retrieval or OpenIE Graph‑RAG.",
+      "key_points": [
+        "12-definition subject-document ontology",
+        "Gold-chain 88.9% HotpotQA",
+        "Zero offline LLM calls"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "url": "https://arxiv.org/abs/2612.05507v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-03T11:28:02+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "0f03aa377bdb77bb631dc3a523711004e5758b38",
+      "summary": "VAI-1.3 is a Vietnamese LLM derived from Nemotron 3 120B, trained on more than 80 billion Vietnamese tokens through continual pretraining and multi‑stage fine‑tuning.",
+      "detail": "The pipeline adds a Vietnamese data ecosystem, uses CPT to preserve reasoning abilities, and applies supervised fine‑tuning at 8K and 128K token contexts followed by reinforcement learning with verifiable rewards. Alignment is performed via on‑policy distillation using GRPO.",
+      "key_points": [
+        "Based on Nemotron 3 120B",
+        "80B Vietnamese tokens",
+        "VAI-1.3"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+      "url": "https://arxiv.org/abs/2612.05434v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-03T10:30:28+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "adb7d1824f1eb555c8ac5559a431b5995d1bc4b3",
+      "summary": "Weights2Fix lets an LLM edit segmentation network weights without gradients, restoring 73% of 131 corrupted models and beating rule‑based repairs.",
+      "detail": "The framework logs each edit in a sandbox for auditability and can incorporate normalization recalibration as a tool. It outperformed training‑free quantisation and pruning on most of the eleven infrastructure and land‑cover datasets evaluated.",
+      "key_points": [
+        "Restored 73% of 131 networks",
+        "Best in 19/30 cases",
+        "No gradients required"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-03T15:52:34+00:00",
+      "points": 433,
+      "score": 6.0,
+      "id": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+      "summary": "MiniMax-M4 is an open‑weight, natively multimodal Mixture‑of‑Experts model announced on Hacker News.",
+      "detail": "The post highlights that the model is released with full weights, supporting multimodal inputs without requiring external adapters. It is positioned as a baseline for future multimodal research.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/c8c5b50a4b6822368fd68d6a5dcbe78e2ef976992213e88649fe6f776582d22e/MiniMax-AI/MiniMax-M4",
+      "related": {}
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "huggingface blog",
+      "section": "ai-ml",
+      "published": "2026-12-03T15:55:32+00:00",
+      "points": null,
+      "score": 5.5,
+      "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b",
+      "summary": "Molmo 3 is an open vision‑language model that adds 3D understanding and grounding, described in a Hugging Face blog post.",
+      "detail": "The blog notes that Molmo 3 extends prior Molmo versions by integrating 3D scene representations, enabling tasks like object pose estimation and spatial reasoning while remaining fully open‑weight.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+          "url": "https://arxiv.org/abs/2612.05414v1",
+          "source": "arXiv cs.IR",
+          "section": "ai-ml",
+          "published": "2026-12-03T10:18:10+00:00",
+          "points": null,
+          "score": 9.5,
+          "id": "fdecb83abc4b06b7a6fa6aafe8b2b25a9f787999",
+          "summary": "Ontology-RAG achieves up to 88.9% gold‑chain connectivity on HotpotQA with zero offline LLM calls using a 12‑definition subject‑document ontology.",
+          "detail": "The architecture builds a normalized ontology from raw repositories, enabling two retrieval modes. Light Mode runs a fixed VirtualSet expression across the corpus, avoiding any query‑time LLM calls. This improves cross‑document bridge coverage compared to flat retrieval or OpenIE Graph‑RAG.",
+          "key_points": [
+            "12-definition subject-document ontology",
+            "Gold-chain 88.9% HotpotQA",
+            "Zero offline LLM calls"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+          "url": "https://arxiv.org/abs/2612.05507v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-03T11:28:02+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "0f03aa377bdb77bb631dc3a523711004e5758b38",
+          "summary": "VAI-1.3 is a Vietnamese LLM derived from Nemotron 3 120B, trained on more than 80 billion Vietnamese tokens through continual pretraining and multi‑stage fine‑tuning.",
+          "detail": "The pipeline adds a Vietnamese data ecosystem, uses CPT to preserve reasoning abilities, and applies supervised fine‑tuning at 8K and 128K token contexts followed by reinforcement learning with verifiable rewards. Alignment is performed via on‑policy distillation using GRPO.",
+          "key_points": [
+            "Based on Nemotron 3 120B",
+            "80B Vietnamese tokens",
+            "VAI-1.3"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+          "url": "https://arxiv.org/abs/2612.05434v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-03T10:30:28+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "adb7d1824f1eb555c8ac5559a431b5995d1bc4b3",
+          "summary": "Weights2Fix lets an LLM edit segmentation network weights without gradients, restoring 73% of 131 corrupted models and beating rule‑based repairs.",
+          "detail": "The framework logs each edit in a sandbox for auditability and can incorporate normalization recalibration as a tool. It outperformed training‑free quantisation and pruning on most of the eleven infrastructure and land‑cover datasets evaluated.",
+          "key_points": [
+            "Restored 73% of 131 networks",
+            "Best in 19/30 cases",
+            "No gradients required"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-03T15:52:34+00:00",
+          "points": 433,
+          "score": 6.0,
+          "id": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+          "summary": "MiniMax-M4 is an open‑weight, natively multimodal Mixture‑of‑Experts model announced on Hacker News.",
+          "detail": "The post highlights that the model is released with full weights, supporting multimodal inputs without requiring external adapters. It is positioned as a baseline for future multimodal research.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/c8c5b50a4b6822368fd68d6a5dcbe78e2ef976992213e88649fe6f776582d22e/MiniMax-AI/MiniMax-M4",
+          "related": {}
+        },
+        {
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-03T15:55:32+00:00",
+          "points": null,
+          "score": 5.5,
+          "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b",
+          "summary": "Molmo 3 is an open vision‑language model that adds 3D understanding and grounding, described in a Hugging Face blog post.",
+          "detail": "The blog notes that Molmo 3 extends prior Molmo versions by integrating 3D scene representations, enabling tasks like object pose estimation and spatial reasoning while remaining fully open‑weight.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+          "related": {}
+        },
+        {
+          "title": "How far behind are open-weight models?",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-03T16:22:57+00:00",
+          "points": 554,
+          "score": 4.0,
+          "id": "e320273d07e810e569a02aab79845e3c1d9a3a37",
+          "summary": "A Hacker News discussion examines how far behind open‑weight models are compared to closed‑source alternatives.",
+          "detail": "Comments compare benchmark scores, licensing constraints, and community support, noting that open‑weight models have narrowed gaps in some tasks but still lag in large‑scale pretraining resources.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+          "related": {}
+        },
+        {
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-03T12:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "ec02305e0a9f653f902d59c1f46764504f499b78",
+          "summary": "OpenAI outlines its alignment measurement using static evaluations, training‑time monitoring, and adversarial audits, describing what each reveals and their limitations.",
+          "detail": "Static evals provide snapshot judgments of model behavior, while continuous monitoring catches drift during training and deployment. Adversarial auditing probes worst‑case scenarios. The blog notes each method’s blind spots, emphasizing the need for layered assessment.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-03T14:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "cf4c73d79350a6dbd65bee887621c5e88a7f5bb1",
+          "summary": "Intuit and OpenAI launched NightFalcon, a system that blends Intuit’s business context with OpenAI’s cybersecurity capabilities to automate investigations and guide remediation.",
+          "detail": "NightFalcon ingests transaction data and internal policies, then uses language models to surface anomalies and suggest corrective actions. It is positioned for complex workflow automation rather than generic threat detection, aiming to reduce analyst workload.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "source": "Anthropic",
+          "section": "ai-ml",
+          "published": null,
+          "points": null,
+          "score": 3.0,
+          "id": "5c2ffaef248a2a1173489bcdec1d70bd513296e3",
+          "summary": "Anthropic issued a joint statement announcing a transition plan toward post‑quantum cryptography.",
+          "detail": "The statement outlines collaboration with industry partners to assess algorithm readiness and update internal systems. It emphasizes timelines without specifying exact rollout dates, reflecting early‑stage planning.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+          "related": {
+            "title": "[$] Asymmetric cryptography is feeling the squeeze",
+            "url": "https://lwn.net/Articles/1110270/",
+            "date": "2026-12-01",
+            "id": "4c617f51af2755b4c124c96ba30aedff3df17afb"
+          }
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-03T08:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "66a22631f3539625c7f41725cee3e94a8cb8ef53",
+          "summary": "Pillsbury’s Chief AI Officer Oz Benamram explains how the firm plans to use AI to let lawyers retrieve prior work while retaining human legal judgment.",
+          "detail": "The approach involves indexing the firm’s collective legal knowledge and providing AI‑generated summaries, but final decisions remain with attorneys. Benamram stresses safeguards to prevent over‑reliance on automated suggestions.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Security updates for Thursday",
+          "url": "https://lwn.net/Articles/1111407/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-03T13:52:30+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "3d99930d5217593920ea911ff08ac8b4c643ee74",
+          "summary": "AlmaLinux, Debian, Fedora, Mageia, and Oracle published Thursday security updates covering a wide range of packages including kernel, emacs, and nodejs.",
+          "detail": "Updates address vulnerabilities across system libraries, development tools, and user applications. Each distribution lists its own package set, reflecting coordinated but independent patch cycles.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "NixOS 26.11 released",
+          "url": "https://lwn.net/Articles/1111447/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-03T23:50:04+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "e49e702dc7efde6f1a5b63e1defd10caea544ac7",
+          "summary": "NixOS 26.11 was released, adding 8,486 new packages to the existing 23,965 updated ones.",
+          "detail": "The release also brings major component upgrades such as GNOME 51 and GCC 16, expanding the ecosystem for developers and users. It continues NixOS’s rapid quarterly cadence.",
+          "key_points": [
+            "Version 26.11",
+            "8,486 new packages",
+            "23,965 updated packages"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] Publii: a headless CMS for static web sites",
+          "url": "https://lwn.net/Articles/1109473/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-03T14:06:59+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "bfcd2b5daef2619afe5e635dfae3875e3fb18bd7",
+          "summary": "Publii released a new version adding live site previews, an improved WordPress importer, and multi‑site editing, letting non‑technical users manage static sites without a public CMS.",
+          "detail": "The desktop, cross‑platform app acts as a headless CMS, generating static files that avoid the security issues of traditional CMS platforms. By keeping the publishing workflow local, it combines the simplicity of WYSIWYG editors with the safety of static‑site generators. The update targets users who prefer WordPress‑style editing but need the security of static outputs.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "A Robot Dog For The Rest Of Us",
+          "url": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-03T21:07:18+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "ae91d85697a1e3b6d46ab2653353eed923faffe3",
+          "summary": "We’ve all seen those robot dogs from the well-known robotics company, the mildly creepy ones that exude surveillance state vibes. But how many of us have built one for ourselves? …read more",
+          "detail": "We’ve all seen those robot dogs from the well-known robotics company, the mildly creepy ones that exude surveillance state vibes. But how many of us have built one for ourselves? …read more",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/robodog-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Linux Fu: The Wayland Submission",
+          "url": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-03T18:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "6b79c8762b0552b856a8a498608466a1e122ec13",
+          "summary": "X11 was a brilliant design, though it certainly lacked in some areas that were less important when it was born. However, a funny thing happened. People, for the most part, …read more",
+          "detail": "X11 was a brilliant design, though it certainly lacked in some areas that were less important when it was born. However, a funny thing happened. People, for the most part, …read more",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2020/05/LinuxFu.jpg",
+          "related": {}
+        },
+        {
+          "title": "Mainline Linux on a Mac Plus",
+          "url": "https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-04T03:00:36+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "dba512e50a69e5e35193bc3cc28bf3b7352acbaf",
+          "summary": "The first Linux kernels targeted the Intel 386 platform, and while that particular CPU is no longer supported, it’s likely that many of you are using its distant descendant on …read more",
+          "detail": "The first Linux kernels targeted the Intel 386 platform, and while that particular CPU is no longer supported, it’s likely that many of you are using its distant descendant on …read more",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/nugget-featured.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "Keep, Measure, Erase: What a Quantum Loop Does with Its History",
+          "url": "https://arxiv.org/abs/2612.04774v1",
+          "source": "arXiv cs.PL",
+          "section": "cs-research",
+          "published": "2026-12-03T00:51:17+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "8a2efe1718f73b79a2ab3e3a8ce1b4fee06c1c6d",
+          "summary": "Quantum loops have a reputation for paradox. We study the single fact that we find common among the proposed formulations of quantum loops, namely that the history of a quantum loop, the record of how many times its body…",
+          "detail": "Quantum loops have a reputation for paradox. We study the single fact that we find common among the proposed formulations of quantum loops, namely that the history of a quantum loop, the record of how many times its body ran, is itself quantum information. We survey what happens when we leave this history implicit, keep it, or measure it. We develop our ideas in a small quantum language from the $Π$ family and its extensions. We first leave the history implicit by adding the coherent unitary loop to the base language, denoted by the direct-sum trace in the category of finite-dimensional Hilber…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
+          "url": "https://arxiv.org/abs/2612.05260v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-03T08:46:19+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "cac50cfe3547f35a297cf56fc918e764f463d481",
+          "summary": "Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dominates the cost of semantic queries, existing systems employ various query optimizati…",
+          "detail": "Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dominates the cost of semantic queries, existing systems employ various query optimization strategies to reduce this cost. Optimizing queries in isolation, however, overlooks redundant LLM calls across related queries that repeatedly access incrementally changing data. Exploiting this redundancy poses three challenges: determining which prior results can be reused, efficiently evaluating the rows those results leave undecided, and deciding when to refresh stored r…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Applications",
+            "url": "https://arxiv.org/abs/2611.26221v1",
+            "date": "2026-11-20",
+            "id": "209f641b03f2ac332f55c2da78c69c1f85444248"
+          }
+        },
+        {
+          "title": "Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization",
+          "url": "https://arxiv.org/abs/2612.04651v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-02T21:33:20+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "fabeadc05980b16f0884695990c2a5d99f621829",
+          "summary": "LLM‑assisted migration from single‑node relational databases to distributed SQL can cause serialization aborts under optimistic, serializable isolation, so the authors define eight architecture patterns that wrap probabilistic translation in deterministic verification.",
+          "detail": "The paper treats the mismatch between lock‑based read‑committed code and the target's concurrency control as a primary migration risk and integrates the patterns into a cutover reference architecture governed by service level objectives. Empirical evaluation uses a single‑hot‑row read‑modify‑write microbenchmark to measure abort rates.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Discovering Functional Clusters in Relational Databases with Probabilistic Compatibility",
+          "url": "https://arxiv.org/abs/2612.04857v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-03T02:36:14+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "4e44879823bdcfe5fab9ddd5f916d8cae0ed011a",
+          "summary": "MODA introduces a two‑phase framework—probabilistic table‑to‑cluster formation and cluster‑to‑tree organization—to discover functional clusters in large relational schemas while accounting for compatibility across roles.",
+          "detail": "Unlike prior methods that cluster solely by similarity, MODA models functional compatibility, allowing tables that serve the same function but have different roles to be grouped together. The resulting hierarchy aids understanding of complex database structures.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Extending GPU Databases with Semantic Queries over Multimodal Data",
+          "url": "https://arxiv.org/abs/2612.05153v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-03T07:29:27+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "79c6922c0caa4f8c0dc63e7ca79659fd6611cb4b",
+          "summary": "GSQ is the first engine that runs both relational and AI semantic operators on the same GPU, delivering semantic query performance up to two orders of magnitude faster than existing CPU‑based engines.",
+          "detail": "GSQ places non‑generative proxy models on the GPU when possible, reducing data movement and latency. It supports text, image, and audio workloads, showing consistent speedups across modalities while keeping the query execution pipeline unified on the accelerator.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "FlashM2L: A Parity-Ordered FP64 Tensor-Core Multipole-to-Local Operator That Runs the Black-Box FMM Above the FP64 Vector Peak",
+          "url": "https://arxiv.org/abs/2612.05388v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-03T10:05:20+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "176c5c11946ebe6e54eaf1520be8ebe7cc11259b",
+          "summary": "FlashM2L reorders M2L terms by source parity, cutting DRAM traffic 5‑14× and achieving 1.05‑1.31× the FP64 vector peak on Hopper GPUs, up to 1.32× with HBM.",
+          "detail": "The operator uses a parity‑ordered tiling strategy that fits register and shared‑memory budgets, enabling a slab‑reuse model that selects term order before execution. In a full bbFMM benchmark, swapping in FlashM2L speeds up the overall evaluation.",
+          "key_points": [
+            "5-14× DRAM traffic reduction",
+            "1.05-1.31× vector peak",
+            "1.32× with HBM"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Tenon: A Unified Programming Framework for Retargetable PIM Compilation",
+            "url": "https://arxiv.org/abs/2611.25636v1",
+            "date": "2026-11-20",
+            "id": "66037adeb7fc82e1c1c173a29b700354df291fa9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "Imbad0202/academic-research-skills",
+          "url": "https://github.com/Imbad0202/academic-research-skills",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 59572,
+          "score": 2.0,
+          "id": "3ffc776f8596e65fcb3d1200331d75d0fa563ff4",
+          "summary": "The academic-research-skills repository provides a Claude‑compatible workflow for research, writing, reviewing, revising, and finalizing papers in Python.",
+          "detail": "The repo contains scripts and templates that automate the typical stages of academic writing, integrating Claude's code generation capabilities to streamline the process for researchers.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/fb5f1b8d4697389c6b86410e571174c6a15a4dac4f23badd58f89708767b16ab/Imbad0202/academic-research-skills",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
