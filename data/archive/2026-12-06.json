@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T10:42:05+00:00",
+  "stats": {
+    "fetched": 123,
+    "new_after_dedupe": 80,
+    "published": 17,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 14,
+      "supported": 13,
+      "dropped": 1,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 0.9286
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. OpenAI dropped a filesystem toolbox while most of us were still debugging bootloaders.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "OpenAI ships MCP filesystem utilities",
+        "body": "**Toolbox for MCP filesystems:** OpenAI released mcpfs, a set of command‑line tools to list, copy, and verify MCP storage. It targets developers who need quick access to legacy media.",
+        "why": "Helps you script data migrations without writing custom parsers.",
+        "ids": [
+          "fde640dfb22ccd825675443b572f51228a47b1aa"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "Post‑quantum secure boot lands on ESP32, Pico 2",
+        "body": "**Quantum‑ready bootloader:** A community project added a post‑quantum secure boot implementation for ESP32 and Raspberry Pico 2, swapping classic RSA for lattice‑based signatures. It fits on the tiny flash budgets of those chips.",
+        "why": "Future‑proofs your IoT devices against emerging crypto attacks.",
+        "ids": [
+          "97932e8d3a49a1e98aa975faedb931df17e74858"
+        ]
+      },
+      {
+        "kicker": "AI & ML",
+        "headline": "Qwen4‑35B‑A3B‑FP8 hits 63K downloads",
+        "body": "**Fast‑float model surge:** The Qwen4‑35B‑A3B‑FP8 model on Hugging Face topped 62,978 downloads and earned 528 likes, showing strong demand for 8‑bit inference at scale.",
+        "why": "Signals that low‑precision large models are becoming production‑ready.",
+        "ids": [
+          "97303a965cd6cb8a05e1b7421daae4903fb5bb53"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Secrets platform:** Infisical opens source secret management for AI agents.",
+        "id": "d41cb98c070c8b1b54ada06bb03efafb5d863fed"
+      },
+      {
+        "text": "**Instagram hacks:** Claude‑based skills automate posts with 26 hook formulas.",
+        "id": "bd825e63a2d92a6d41c6a1fab32883048d8dff47"
+      },
+      {
+        "text": "**One‑click AI:** Strata installs large models on consumer GPUs across OSes.",
+        "id": "bca476fd34631d9d662cd56662a8baa94313727b"
+      },
+      {
+        "text": "**Linux networking fix:** Memory bug patched, CDN edge servers run faster.",
+        "id": "a511b9d5688f23a3feecc94dd7542bf7f742871c"
+      },
+      {
+        "text": "**Design assets:** awesome‑design‑md curates DESIGN.md for UI generation.",
+        "id": "b92762e4602f8c3878ebae517d59d327fb3a0c3c"
+      }
+    ],
+    "number": {
+      "value": "62,978",
+      "label": "downloads of Qwen4‑35B‑A3B‑FP8 model",
+      "id": "97303a965cd6cb8a05e1b7421daae4903fb5bb53"
+    },
+    "sign_off": "Catch you tomorrow, same time, same code.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "7466ba9f06540df0174c3571f44bc2e1e60f7b46",
+      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "url": "https://codeforces.com/contests/2291",
+      "source": "Codeforces",
+      "starts": "2026-12-08T11:00:00+00:00",
+      "detail": "IOI contest, 336.0h, starts Tue 08 Dec 11:00 UTC"
+    },
+    {
+      "id": "851352e8f682586cd9f53cb9089d5c910c2d2179",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contests/2282",
+      "source": "Codeforces",
+      "starts": "2026-12-08T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Tue 08 Dec 14:35 UTC"
+    },
+    {
+      "id": "05b5e3f0270a6695e67866865a08bcea4f90bf33",
+      "title": "Codeforces Round (Div. 3)",
+      "url": "https://codeforces.com/contests/2295",
+      "source": "Codeforces",
+      "starts": "2026-12-11T14:35:00+00:00",
+      "detail": "ICPC contest, 2.2h, starts Fri 11 Dec 14:35 UTC"
+    },
+    {
+      "id": "4cb976968c0c19d6ccb10c92d9a7222786bc825a",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2296",
+      "source": "Codeforces",
+      "starts": "2026-12-13T08:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 13 Dec 08:05 UTC"
+    },
+    {
+      "id": "8fd0854c1864a9fde30f4f065dac72903ffc8f35",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contests/2293",
+      "source": "Codeforces",
+      "starts": "2026-12-14T14:35:00+00:00",
+      "detail": "ICPC contest, 2.0h, starts Mon 14 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "section": "cs-research",
+      "published": "2026-12-05T13:06:08+00:00",
+      "points": 129,
+      "score": 4.0,
+      "id": "fde640dfb22ccd825675443b572f51228a47b1aa",
+      "summary": "OpenAI released mcpfs, a set of tools for managing MCP filesystems.",
+      "detail": "The mcpfs utilities provide basic file operations for the MCP filesystem format, facilitating integration with OpenAI's internal data pipelines. The tools are open‑source and hosted on a public repository.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/4c2e0ab7d158e23f0978c998dd28939ba775809b6b45a46292252856e8f2beea/openai/mcpfs",
+      "related": {}
+    },
+    {
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "Hacker News",
+      "section": "embedded",
+      "published": "2026-12-05T12:50:49+00:00",
+      "points": 88,
+      "score": 4.0,
+      "id": "97932e8d3a49a1e98aa975faedb931df17e74858",
+      "summary": "A Show HN project provides a post‑quantum secure boot implementation for ESP32 and Raspberry Pico 2 microcontrollers.",
+      "detail": "The bootloader replaces traditional RSA/ECDSA signatures with lattice‑based schemes compatible with NIST PQC candidates. It integrates with existing SDKs and can be flashed via standard tools, offering a practical path for IoT devices to resist future quantum attacks.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/7cbe751dadce3f3ee117cee1c925d98aa8a85594afb4539332ef1109036518e3/microtun/microtun-boot",
+      "related": {}
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "openai blog",
+      "section": "ai-ml",
+      "published": "2026-12-05T09:00:00+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+      "summary": "OpenAI and Anthropic warn that some widely used cryptography is vulnerable and recommend accelerating adoption of NIST post‑quantum standards, which remain secure.",
+      "detail": "The joint statement highlights specific algorithmic weaknesses observed in current internet protocols, but does not name a particular cipher. Both companies cite the upcoming NIST PQC round‑3 selections as ready for deployment. They urge developers and vendors to update libraries before quantum‑capable attacks become feasible.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "related": {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "date": "2026-12-04",
+        "id": "5c2ffaef248a2a1173489bcdec1d70bd513296e3"
+      }
+    },
+    {
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 32244,
+      "score": 2.0,
+      "id": "d41cb98c070c8b1b54ada06bb03efafb5d863fed",
+      "summary": "Infisical is an open‑source platform for managing secrets, certificates, access controls, and AI agents.",
+      "detail": "The project offers a web UI and API for securely storing and retrieving sensitive data, supporting integration with CI/CD pipelines and AI workloads. It is actively maintained and available on GitHub.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5",
+      "related": {}
+    },
+    {
+      "title": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "source": "GitHub trending · python",
+      "section": "repos",
+      "published": null,
+      "points": 12300,
+      "score": 2.0,
+      "id": "bd825e63a2d92a6d41c6a1fab32883048d8dff47",
+      "summary": "Thirteen Claude skills automate Instagram tasks, including 26 hook formulas, a caption linter, and a humanizer; the repo is free under an MIT license.",
+      "detail": "The skill set covers Reel generation, viral content research, and caption quality checks, aiming to streamline content creation. All components run locally via Claude without external services. The repository is openly licensed for commercial and personal use.",
+      "key_points": [
+        "26 hook formulas",
+        "MIT license"
+      ],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/48e7d0fd17510019e770d5fe76fcab94742b02336b68c59b1bfe08035545c38d/Jakeschincariol/instagram-agent-skill",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-05T09:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51",
+          "summary": "OpenAI and Anthropic warn that some widely used cryptography is vulnerable and recommend accelerating adoption of NIST post‑quantum standards, which remain secure.",
+          "detail": "The joint statement highlights specific algorithmic weaknesses observed in current internet protocols, but does not name a particular cipher. Both companies cite the upcoming NIST PQC round‑3 selections as ready for deployment. They urge developers and vendors to update libraries before quantum‑capable attacks become feasible.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+          "related": {
+            "title": "Joint statement on transition to post-quantum cryptography",
+            "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+            "date": "2026-12-04",
+            "id": "5c2ffaef248a2a1173489bcdec1d70bd513296e3"
+          }
+        },
+        {
+          "title": "Model: Qwen/Qwen4-35B-A3B-FP8",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-03T02:46:44.000Z",
+          "points": 528,
+          "score": 1.5,
+          "id": "97303a965cd6cb8a05e1b7421daae4903fb5bb53",
+          "summary": "The Qwen4-35B-A3B-FP8 model on Hugging Face has been downloaded 62,978 times and received 528 likes.",
+          "detail": "This image‑text‑to‑text model runs in FP8 precision, offering reduced memory usage compared with full‑precision variants. It targets tasks like visual captioning and multimodal reasoning. The popularity reflects growing interest in low‑precision inference for large language‑vision models.",
+          "key_points": [
+            "62,978 downloads",
+            "528 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B-FP8.png",
+          "related": {}
+        },
+        {
+          "title": "Model: baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-11-25T03:40:42.000Z",
+          "points": 2386,
+          "score": 1.5,
+          "id": "2f6c5d38d7db5fcd1d4c538bc5578abbc61a9dd6",
+          "summary": "Baidu's Unlimited-SVG model on Hugging Face has 25,432 downloads and 2,386 likes.",
+          "detail": "Unlimited-SVG is an image‑text‑to‑text model designed to generate scalable vector graphics from textual prompts. It supports a wide range of styles and can be fine‑tuned for specific design tasks. The high like count suggests strong community approval for its SVG generation quality.",
+          "key_points": [
+            "25,432 downloads",
+            "2,386 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+          "related": {}
+        },
+        {
+          "title": "Model: google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-09-27T03:08:55.000Z",
+          "points": 605,
+          "score": 1.5,
+          "id": "d34514a482ec7bd357eb0294ada8202dce6732ec",
+          "summary": "Google's cellgemma-e4b model on Hugging Face has 14,517 downloads and 605 likes.",
+          "detail": "cellgemma-e4b is a text‑generation model optimized for cellular biology language tasks, such as gene annotation and literature summarization. Its moderate adoption indicates niche interest among bio‑informatics researchers seeking domain‑specific language models.",
+          "key_points": [
+            "14,517 downloads",
+            "605 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/cellgemma-e4b.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+          "url": "https://github.com/microtun/microtun-boot",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-05T12:50:49+00:00",
+          "points": 88,
+          "score": 4.0,
+          "id": "97932e8d3a49a1e98aa975faedb931df17e74858",
+          "summary": "A Show HN project provides a post‑quantum secure boot implementation for ESP32 and Raspberry Pico 2 microcontrollers.",
+          "detail": "The bootloader replaces traditional RSA/ECDSA signatures with lattice‑based schemes compatible with NIST PQC candidates. It integrates with existing SDKs and can be flashed via standard tools, offering a practical path for IoT devices to resist future quantum attacks.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/7cbe751dadce3f3ee117cee1c925d98aa8a85594afb4539332ef1109036518e3/microtun/microtun-boot",
+          "related": {}
+        },
+        {
+          "title": "Don’t Forget the Test Points",
+          "url": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-05T15:00:27+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "254f8d95ab3e310fb53517de04148c58094fbdf6",
+          "summary": "The Hackaday article advises adding test points to hardware designs, showing how a test harness dramatically reduced debugging time.",
+          "detail": "The author recounts spending an hour troubleshooting before attaching a test harness, after which the issue was isolated quickly. Test points enable non‑intrusive probing with oscilloscopes or logic analyzers, improving reliability in both prototyping and production stages.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2024/04/PCBdesign.jpg",
+          "related": {}
+        },
+        {
+          "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+          "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-06T06:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "a511b9d5688f23a3feecc94dd7542bf7f742871c",
+          "summary": "A memory bug in the Linux networking stack was identified and fixed, improving edge server performance for CDN77.",
+          "detail": "The bug caused degraded throughput on CDN edge nodes, prompting complaints from customers. The fix modifies kernel memory handling to reduce latency. This change is expected to restore expected delivery speeds without requiring hardware upgrades.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg",
+          "related": {}
+        },
+        {
+          "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+          "url": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-06T03:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "cfc87be707b532980926b186dbba790f52c759c4",
+          "summary": "An RC plane was successfully flown using an old smartphone mainboard as the flight controller.",
+          "detail": "The project repurposes a legacy smartphone board, integrating it with a standard RC airframe. It demonstrates that consumer electronics can serve as low-cost avionics, though performance is limited by the board's processing power and sensor suite.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg",
+          "related": {}
+        },
+        {
+          "title": "Freaking Metal Bending Lasers",
+          "url": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-06T09:00:39+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "6a91e44e21242ffaa9f04b579d14ad3c3375d7ee",
+          "summary": "A metal-bending laser system was built to replace thermal warping in welding projects.",
+          "detail": "The device uses high‑power laser beams to precisely heat and bend metal, offering a non‑contact alternative to traditional welding. It aims to reduce distortion and improve repeatability for hobbyist fabricators.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/Bending-Metal-with-Light-__-Laser-Forming-13-41-screenshot.png",
+          "related": {}
+        },
+        {
+          "title": "Homemade Turbopump Keeps Itself from Melting",
+          "url": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-05T21:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "7ed3e3dcea77044236aff222ba44ae1298f7bf34",
+          "summary": "A homemade rocket turbopump was designed with a self‑cooling mechanism to prevent melting.",
+          "detail": "The turbopump incorporates internal coolant channels that circulate fluid to dissipate heat generated during operation. This approach addresses a common failure mode in amateur rocketry where pump components overheat.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/turbopump.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-05T13:06:08+00:00",
+          "points": 129,
+          "score": 4.0,
+          "id": "fde640dfb22ccd825675443b572f51228a47b1aa",
+          "summary": "OpenAI released mcpfs, a set of tools for managing MCP filesystems.",
+          "detail": "The mcpfs utilities provide basic file operations for the MCP filesystem format, facilitating integration with OpenAI's internal data pipelines. The tools are open‑source and hosted on a public repository.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/4c2e0ab7d158e23f0978c998dd28939ba775809b6b45a46292252856e8f2beea/openai/mcpfs",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 32244,
+          "score": 2.0,
+          "id": "d41cb98c070c8b1b54ada06bb03efafb5d863fed",
+          "summary": "Infisical is an open‑source platform for managing secrets, certificates, access controls, and AI agents.",
+          "detail": "The project offers a web UI and API for securely storing and retrieving sensitive data, supporting integration with CI/CD pipelines and AI workloads. It is actively maintained and available on GitHub.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5",
+          "related": {}
+        },
+        {
+          "title": "Jakeschincariol/instagram-agent-skill",
+          "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 12300,
+          "score": 2.0,
+          "id": "bd825e63a2d92a6d41c6a1fab32883048d8dff47",
+          "summary": "Thirteen Claude skills automate Instagram tasks, including 26 hook formulas, a caption linter, and a humanizer; the repo is free under an MIT license.",
+          "detail": "The skill set covers Reel generation, viral content research, and caption quality checks, aiming to streamline content creation. All components run locally via Claude without external services. The repository is openly licensed for commercial and personal use.",
+          "key_points": [
+            "26 hook formulas",
+            "MIT license"
+          ],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/48e7d0fd17510019e770d5fe76fcab94742b02336b68c59b1bfe08035545c38d/Jakeschincariol/instagram-agent-skill",
+          "related": {}
+        },
+        {
+          "title": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 52507,
+          "score": 2.0,
+          "id": "bca476fd34631d9d662cd56662a8baa94313727b",
+          "summary": "Strata offers a one‑click installer that runs large AI models on consumer‑grade Windows, Linux, and macOS machines, supporting Intel, AMD, Nvidia, and Apple GPUs.",
+          "detail": "The tool abstracts hardware differences, allowing developers to deploy models without manual driver configuration. It targets developers who need quick prototyping on existing hardware rather than cloud resources.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/beebdf29b3c5108a6846b3cb2aaca7b12bcc4c74065ed0791d34612da378b6f8/Niko1221/Strata",
+          "related": {}
+        },
+        {
+          "title": "ValveSoftware/source-sdk-2013",
+          "url": "https://github.com/ValveSoftware/source-sdk-2013",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 10212,
+          "score": 2.0,
+          "id": "ac66dfcfbb333e1851999d087e7f8aa28b20af25",
+          "summary": "Valve released the 2013 edition of the Source SDK, the development kit for its Source engine.",
+          "detail": "The SDK includes sample code, tools, and documentation for creating mods and games using the Source engine architecture. It remains a reference for legacy Source‑based projects.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/ec8f5fe7bd76d4d16e648d11e3e0083303df4755f088dd8dd19a141d27c6e1bc/ValveSoftware/source-sdk-2013",
+          "related": {}
+        },
+        {
+          "title": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 135329,
+          "score": 2.0,
+          "id": "b92762e4602f8c3878ebae517d59d327fb3a0c3c",
+          "summary": "awesome-design-md curates DESIGN.md files from major brand design systems, enabling coding agents to generate matching UI components when added to a project.",
+          "detail": "The collection aggregates design specifications such as color palettes, typography, and component guidelines. By dropping a file into a repository, AI‑assisted tools can produce UI code that aligns with the chosen brand style.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/d28f7a8a54cf2d1028cec447358af0432a68ede1dc9751d37cb59daf43706e95/VoltAgent/awesome-design-md",
+          "related": {}
+        },
+        {
+          "title": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 21035,
+          "score": 2.0,
+          "id": "5b71294a71c6eeff6872f4a3793b9b2c2fbe8177",
+          "summary": "openworker is a Python repository hosted on GitHub.",
+          "detail": "The project’s purpose and contents are not described in the provided excerpt, but its presence on GitHub suggests it is intended for Python developers to incorporate into their workflows.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/22ed81ba3677767d78c9382338607ad75f62d16805c9b9875342f31f798d907a/andrewyng/openworker",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}

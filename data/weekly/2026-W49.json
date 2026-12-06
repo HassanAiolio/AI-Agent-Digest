@@ -1,0 +1,169 @@
+{
+  "week": "2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "title": "Scaling, Speed, and Secure Edge",
+  "intro": "This week’s AI breakthroughs pushed model size and efficiency to new extremes, while embedded developers cranked performance out of tiny silicon. Meanwhile, research kept tightening the theory behind consensus and quantum loops.",
+  "themes": [
+    {
+      "headline": "Massive Models, Tiny Devices",
+      "body": "From a 177‑billion‑parameter LLM streaming on phones to a Vietnamese 120B‑scale model, size isn’t the only barrier. OpenEmbed’s multimodal embeddings (0.8‑9B) and MiniMax‑M4’s MoE design show open‑weight scaling, while Millie 2 proves massive context windows can fit on a mobile chip.",
+      "items": [
+        {
+          "id": "363768d399b2e06d8f426631dab3225396f9a85d",
+          "title": "FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning",
+          "url": "https://arxiv.org/abs/2611.41732v1",
+          "date": "2026-12-01",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        },
+        {
+          "id": "0f03aa377bdb77bb631dc3a523711004e5758b38",
+          "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+          "url": "https://arxiv.org/abs/2612.05507v1",
+          "date": "2026-12-04",
+          "source": "arXiv cs.CL",
+          "section": "AI & ML"
+        },
+        {
+          "id": "5e771121ab57574905821c620549b63b56b4be25",
+          "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+          "url": "https://arxiv.org/abs/2612.02432v1",
+          "date": "2026-12-03",
+          "source": "arXiv cs.CV",
+          "section": "AI & ML"
+        },
+        {
+          "id": "386f9e1a00807ab0ccbfc1f804ec039d9ac24c5a",
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "date": "2026-12-04",
+          "source": "Hacker News",
+          "section": "AI & ML"
+        }
+      ]
+    },
+    {
+      "headline": "Training‑Free and Federated Tricks",
+      "body": "Researchers are sidestepping traditional back‑prop. FLAME’s federated mixture‑of‑experts, Weights2Fix’s gradient‑free weight editing, and SpatialPaw’s training‑free spatial agents all demonstrate how to adapt or repair models without heavy retraining, hinting at a future of on‑device learning.",
+      "items": [
+        {
+          "id": "363768d399b2e06d8f426631dab3225396f9a85d",
+          "title": "FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning",
+          "url": "https://arxiv.org/abs/2611.41732v1",
+          "date": "2026-12-01",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        },
+        {
+          "id": "adb7d1824f1eb555c8ac5559a431b5995d1bc4b3",
+          "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+          "url": "https://arxiv.org/abs/2612.05434v1",
+          "date": "2026-12-04",
+          "source": "arXiv cs.AI",
+          "section": "AI & ML"
+        },
+        {
+          "id": "2d8091b37991792689697da9bb3d20aeb4c3db56",
+          "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+          "url": "https://arxiv.org/abs/2612.02447v1",
+          "date": "2026-12-03",
+          "source": "arXiv cs.CV",
+          "section": "AI & ML"
+        }
+      ]
+    },
+    {
+      "headline": "Speed Wins in Embedded",
+      "body": "Speed and size dominate the hardware side. Weavon’s 9.3 MB Rust Pandoc clone runs 15‑50× faster on Apple Silicon, a $10 microcontroller emulates 15 classic consoles, and ESP32 projects add post‑quantum secure boot—showcasing relentless optimization at the edge.",
+      "items": [
+        {
+          "id": "13935a87102cd7639baa08e02b6608e84caf298c",
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "date": "2026-12-05",
+          "source": "Hacker News",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "7b019933a41c37167a961a7db40be3f129b18622",
+          "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
+          "url": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
+          "date": "2026-12-03",
+          "source": "hackaday",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "97932e8d3a49a1e98aa975faedb931df17e74858",
+          "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+          "url": "https://github.com/microtun/microtun-boot",
+          "date": "2026-12-06",
+          "source": "Hacker News",
+          "section": "Embedded & systems"
+        }
+      ]
+    },
+    {
+      "headline": "Consensus and Quantum Theory Tighten",
+      "body": "On the theory front, a new signature‑free Byzantine consensus protocol slashes latency and memory, while quantum loop research isolates a single invariant across formulations, sharpening our understanding of quantum computation’s paradoxes.",
+      "items": [
+        {
+          "id": "4e174c6e383b31a7237b0399bf33ad99de2851f8",
+          "title": "Optimal Signature-Free Consensus Made Simple",
+          "url": "https://arxiv.org/abs/2611.41761v1",
+          "date": "2026-12-01",
+          "source": "arXiv cs.DC",
+          "section": "CS research"
+        },
+        {
+          "id": "8a2efe1718f73b79a2ab3e3a8ce1b4fee06c1c6d",
+          "title": "Keep, Measure, Erase: What a Quantum Loop Does with Its History",
+          "url": "https://arxiv.org/abs/2612.04774v1",
+          "date": "2026-12-04",
+          "source": "arXiv cs.PL",
+          "section": "CS research"
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "177B",
+      "label": "Parameters in Millie 2 LLM streamed on phones",
+      "item": {
+        "id": "24baaa394a8be98c44c128624161b1a46f8719bb",
+        "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+        "url": "https://arxiv.org/abs/2611.41874v1",
+        "date": "2026-12-01",
+        "source": "arXiv cs.CL",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "88.9%",
+      "label": "Gold‑chain connectivity on HotpotQA for Ontology‑RAG",
+      "item": {
+        "id": "fdecb83abc4b06b7a6fa6aafe8b2b25a9f787999",
+        "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+        "url": "https://arxiv.org/abs/2612.05414v1",
+        "date": "2026-12-04",
+        "source": "arXiv cs.IR",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "73%",
+      "label": "Restored corrupted segmentation models by Weights2Fix",
+      "item": {
+        "id": "adb7d1824f1eb555c8ac5559a431b5995d1bc4b3",
+        "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+        "url": "https://arxiv.org/abs/2612.05434v1",
+        "date": "2026-12-04",
+        "source": "arXiv cs.AI",
+        "section": "AI & ML"
+      }
+    }
+  ],
+  "watch": "Next week watch the rollout of post‑quantum boot on more microcontrollers and any follow‑up on federated MoE scaling.",
+  "item_count": 107
+}

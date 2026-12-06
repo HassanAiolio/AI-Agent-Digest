@@ -389,11 +389,6 @@
 "title": "flameshot-org/flameshot",
 "url": "https://github.com/flameshot-org/flameshot"
 },
-"0a825416c05302a3af413552e10df2d80b77c6c1": {
-"date": "2026-09-06",
-"title": "Running Generative AI on an RP2350",
-"url": "https://hackaday.com/2026/09/05/running-generative-ai-on-an-rp2350/"
-},
 "0a8ce7c5470cae5f61da68222b07dfa0b3a8ac5b": {
 "date": "2026-10-19",
 "title": "A Plasma Donut",
@@ -649,11 +644,6 @@
 "title": "X Window System on the ESP32",
 "url": "https://hackaday.com/2026/11/13/x-window-system-on-the-esp32/"
 },
-"107fa284a0c68c92aa3fb20a3fc12d2f1b845bf6": {
-"date": "2026-09-06",
-"title": "Pixel Watch 5 Demonstrates Good Repairability",
-"url": "https://hackaday.com/2026/09/05/pixel-watch-5-demonstrates-good-repairability/"
-},
 "10ba719313a0c83566e4fb1db426c34c44e8815e": {
 "date": "2026-10-31",
 "title": "anthropics/skills",
@@ -708,11 +698,6 @@
 "date": "2026-10-15",
 "title": "isair/jarvis",
 "url": "https://github.com/isair/jarvis"
-},
-"116157f8b64f9ef9b6c1ce92dfb28eea69d72c16": {
-"date": "2026-09-06",
-"title": "BraveOPotato/FckSignups",
-"url": "https://github.com/BraveOPotato/FckSignups"
 },
 "11637a4e67dfcdf4a44a885d0e8061a99b52cb3d": {
 "date": "2026-09-11",
@@ -1514,6 +1499,11 @@
 "title": "Developing Gemini 4 Argon responsibly and safely",
 "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/"
 },
+"254f8d95ab3e310fb53517de04148c58094fbdf6": {
+"date": "2026-12-06",
+"title": "Don’t Forget the Test Points",
+"url": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/"
+},
 "25b1a340935c2f41861cf90d5cfc8cf0ee92e9a8": {
 "date": "2026-11-21",
 "title": "carla-simulator/carla",
@@ -1653,11 +1643,6 @@
 "date": "2026-11-10",
 "title": "dariulone/cyberpunk-vr-port",
 "url": "https://github.com/dariulone/cyberpunk-vr-port"
-},
-"28926b5a56b23cda27b9ea3595cc9406b481fa2c": {
-"date": "2026-09-06",
-"title": "Can AI Now Design PCBs That Just Work?",
-"url": "https://hackaday.com/2026/09/05/can-ai-now-design-pcbs-that-just-work/"
 },
 "28f903351f9c6a9e31b8fca9ca21f8557d572c2d": {
 "date": "2026-10-31",
@@ -1928,6 +1913,11 @@
 "date": "2026-09-13",
 "title": "Flowseal/zapret-discord-youtube",
 "url": "https://github.com/Flowseal/zapret-discord-youtube"
+},
+"2f6c5d38d7db5fcd1d4c538bc5578abbc61a9dd6": {
+"date": "2026-12-06",
+"title": "Model: baidu/Unlimited-SVG",
+"url": "https://huggingface.co/baidu/Unlimited-SVG"
 },
 "2f8052860aa2d6d2ddf9cbf360a4069ebb1547b3": {
 "date": "2026-10-02",
@@ -2994,11 +2984,6 @@
 "title": "expo/skills",
 "url": "https://github.com/expo/skills"
 },
-"5100325d5b01e8fe50b4c43dfce09b4e6e455828": {
-"date": "2026-09-06",
-"title": "There’s Whole Computer Inside This Mouse",
-"url": "https://hackaday.com/2026/09/05/theres-whole-computer-inside-this-mouse/"
-},
 "5136b4775f01edbaa01dfc1248034782b06fa354": {
 "date": "2026-09-29",
 "title": "MicroLLM Lab – Try 7 tiny LLM's in the browser",
@@ -3339,6 +3324,11 @@
 "title": "Security updates for Friday",
 "url": "https://lwn.net/Articles/1098312/"
 },
+"5b71294a71c6eeff6872f4a3793b9b2c2fbe8177": {
+"date": "2026-12-06",
+"title": "andrewyng/openworker",
+"url": "https://github.com/andrewyng/openworker"
+},
 "5b8086e6fc09e60ab2f7d512652c254a9cd2a681": {
 "date": "2026-11-24",
 "title": "Seven stable kernels for Monday",
@@ -3548,11 +3538,6 @@
 "date": "2026-10-07",
 "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
 "url": "https://openai.com/index/atlassian-partnership"
-},
-"61310b6b72e8b8a4baa03848c8e39cedeeee1964": {
-"date": "2026-09-06",
-"title": "If at First You Don’t Succeed…",
-"url": "https://hackaday.com/2026/09/05/if-at-first-you-dont-succeed/"
 },
 "613165e4f5da447303c8e315103e2dc094477faa": {
 "date": "2026-09-22",
@@ -3824,11 +3809,6 @@
 "title": "actions/runner-images",
 "url": "https://github.com/actions/runner-images"
 },
-"6807ae24c99ab3825bf85650df048710f92a331d": {
-"date": "2026-09-06",
-"title": "alibaba/zvec",
-"url": "https://github.com/alibaba/zvec"
-},
 "680b35173b971311b4b8603cf638c317fd3576b6": {
 "date": "2026-11-24",
 "title": "Richpanel helps companies automate 50% of support in 30 days",
@@ -3953,6 +3933,11 @@
 "date": "2026-10-01",
 "title": "Disrupting a coordinated model-distillation campaign",
 "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign"
+},
+"6a91e44e21242ffaa9f04b579d14ad3c3375d7ee": {
+"date": "2026-12-06",
+"title": "Freaking Metal Bending Lasers",
+"url": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/"
 },
 "6ae972136210ca6a55e9aff1b2d155423c6912ab": {
 "date": "2026-11-14",
@@ -4689,6 +4674,11 @@
 "title": "Model: chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
 "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized"
 },
+"7ed3e3dcea77044236aff222ba44ae1298f7bf34": {
+"date": "2026-12-06",
+"title": "Homemade Turbopump Keeps Itself from Melting",
+"url": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/"
+},
 "7ee4dbc478628fcb652d19ff402cd78a147ec791": {
 "date": "2026-12-01",
 "title": "Security updates for Monday",
@@ -4798,6 +4788,11 @@
 "date": "2026-09-18",
 "title": "Sep 17, 2026 Announcements Introducing the Life Sciences Verification Program",
 "url": "https://www.anthropic.com/news/life-sciences-verification-program"
+},
+"819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51": {
+"date": "2026-12-06",
+"title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+"url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
 },
 "81bfbc3556a81e2eeb3562870624225129af15d5": {
 "date": "2026-12-05",
@@ -5509,10 +5504,20 @@
 "title": "Security updates for Tuesday",
 "url": "https://lwn.net/Articles/1105111/"
 },
+"97303a965cd6cb8a05e1b7421daae4903fb5bb53": {
+"date": "2026-12-06",
+"title": "Model: Qwen/Qwen4-35B-A3B-FP8",
+"url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+},
 "9786c92a289dc0ec90f826460c8757ddda7e682c": {
 "date": "2026-09-10",
 "title": "The AI policy window is open. We need to act.",
 "url": "https://openai.com/index/ai-policy-window"
+},
+"97932e8d3a49a1e98aa975faedb931df17e74858": {
+"date": "2026-12-06",
+"title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+"url": "https://github.com/microtun/microtun-boot"
 },
 "979e2d8805e22d6c2e7261ad3153cfb828a76a07": {
 "date": "2026-11-17",
@@ -5659,11 +5664,6 @@
 "title": "FreeCAD/FreeCAD",
 "url": "https://github.com/FreeCAD/FreeCAD"
 },
-"9b289b91b29f0d26e20b24da676ca08f54ba23ac": {
-"date": "2026-09-06",
-"title": "Upcoming: Codeforces Round (Div. 2)",
-"url": "https://codeforces.com/contests/2264"
-},
 "9b2b117bfa8f935d9ed1a24250ffa440256b02fe": {
 "date": "2026-10-20",
 "title": "An Open Micro-Maniplulator Improved",
@@ -5738,11 +5738,6 @@
 "date": "2026-09-29",
 "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution",
 "url": "https://arxiv.org/abs/2609.35760v1"
-},
-"9cf27244675af85a58ad562b9ea8b8d8b57c2505": {
-"date": "2026-09-06",
-"title": "Running Apple ][ Software on a Commodore 64 — Silently",
-"url": "https://hackaday.com/2026/09/05/running-apple-software-on-a-commodore-64-silently/"
 },
 "9cf28fb2e9d31146e8190328651943b75ce3923f": {
 "date": "2026-11-19",
@@ -5878,11 +5873,6 @@
 "date": "2026-10-28",
 "title": "ShayanAbbas1/dbdelve",
 "url": "https://github.com/ShayanAbbas1/dbdelve"
-},
-"a0c9c2482f947ef6ace3eaacdbbe4a6f13bfa08b": {
-"date": "2026-09-06",
-"title": "Model: sentence-transformers/all-MiniLM-L6-v2",
-"url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
 },
 "a0d758f560c1ff05fefeedfb07f0be690bf35d19": {
 "date": "2026-09-23",
@@ -6024,10 +6014,10 @@
 "title": "2026 Hackaday Supercon: All the Speakers!",
 "url": "https://hackaday.com/2026/10/29/2026-hackaday-supercon-all-the-speakers/"
 },
-"a52c8c7978ce760d7d9bafd1ed01590e780b7bc4": {
-"date": "2026-09-06",
-"title": "SpriteOvO/AirPodsDesktop",
-"url": "https://github.com/SpriteOvO/AirPodsDesktop"
+"a511b9d5688f23a3feecc94dd7542bf7f742871c": {
+"date": "2026-12-06",
+"title": "Fixing a Memory Bug in Linux, for Faster Networking",
+"url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/"
 },
 "a54d05658c788a831d0f7261156c67458ec70cde": {
 "date": "2026-11-20",
@@ -6314,6 +6304,11 @@
 "title": "yuan278501381/Tools3000",
 "url": "https://github.com/yuan278501381/Tools3000"
 },
+"ac66dfcfbb333e1851999d087e7f8aa28b20af25": {
+"date": "2026-12-06",
+"title": "ValveSoftware/source-sdk-2013",
+"url": "https://github.com/ValveSoftware/source-sdk-2013"
+},
 "ac945c3c8745af6d9144e602ed1fbb153936aaa3": {
 "date": "2026-09-23",
 "title": "browser-use/video-use",
@@ -6353,11 +6348,6 @@
 "date": "2026-12-04",
 "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
 "url": "https://arxiv.org/abs/2612.05434v1"
-},
-"adbef724cb274560f99367511b2ecdc73c31c6df": {
-"date": "2026-09-06",
-"title": "anomalyco/opencode",
-"url": "https://github.com/anomalyco/opencode"
 },
 "adf06ac7b9b76c16c39651a52cad16a9df754123": {
 "date": "2026-09-11",
@@ -6523,11 +6513,6 @@
 "date": "2026-10-26",
 "title": "521xueweihan/HelloGitHub",
 "url": "https://github.com/521xueweihan/HelloGitHub"
-},
-"b186bf353b3e4fdb9d2ae0eaa32f5c1e107b417d": {
-"date": "2026-09-06",
-"title": "PlotJuggler/PlotJuggler",
-"url": "https://github.com/PlotJuggler/PlotJuggler"
 },
 "b1b56e3e70bd7d63fedcd4e6d4530fac38e87cac": {
 "date": "2026-10-12",
@@ -6794,6 +6779,11 @@
 "title": "ecruells/resident-evil-pc-decomp",
 "url": "https://github.com/ecruells/resident-evil-pc-decomp"
 },
+"b92762e4602f8c3878ebae517d59d327fb3a0c3c": {
+"date": "2026-12-06",
+"title": "VoltAgent/awesome-design-md",
+"url": "https://github.com/VoltAgent/awesome-design-md"
+},
 "b9364b1f5672672514fcf7660def93be91eb3c24": {
 "date": "2026-10-11",
 "title": "Model: ConwayResearch/Underdog-Saluki-27B-1.0",
@@ -6929,6 +6919,11 @@
 "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
 "url": "https://openai.com/index/partnering-with-hacktron"
 },
+"bca476fd34631d9d662cd56662a8baa94313727b": {
+"date": "2026-12-06",
+"title": "Niko1221/Strata",
+"url": "https://github.com/Niko1221/Strata"
+},
 "bd2bb7ca36244ba9ffa2cf85c75df70181e08e53": {
 "date": "2026-12-05",
 "title": "A Better Spice",
@@ -6938,6 +6933,11 @@
 "date": "2026-10-11",
 "title": "BrandonKowalski/slot",
 "url": "https://github.com/BrandonKowalski/slot"
+},
+"bd825e63a2d92a6d41c6a1fab32883048d8dff47": {
+"date": "2026-12-06",
+"title": "Jakeschincariol/instagram-agent-skill",
+"url": "https://github.com/Jakeschincariol/instagram-agent-skill"
 },
 "bd8f8852f831517a443b5603a89a2e54dc600694": {
 "date": "2026-11-09",
@@ -7714,6 +7714,11 @@
 "title": "[Experiment, Analysis, and Benchmark] How well do LLMs comprehend and design relational database schemata?",
 "url": "https://arxiv.org/abs/2611.17044v1"
 },
+"cfc87be707b532980926b186dbba790f52c759c4": {
+"date": "2026-12-06",
+"title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+"url": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/"
+},
 "cfe0b4420dd5ea9eacaf8dffb55fb7bfd229e024": {
 "date": "2026-09-20",
 "title": "Using Azo Photoisomerization to Alter Semiconductor Film Properties",
@@ -7834,6 +7839,11 @@
 "title": "huytieu/COG-second-brain",
 "url": "https://github.com/huytieu/COG-second-brain"
 },
+"d34514a482ec7bd357eb0294ada8202dce6732ec": {
+"date": "2026-12-06",
+"title": "Model: google/cellgemma-e4b",
+"url": "https://huggingface.co/google/cellgemma-e4b"
+},
 "d374e5dcfaabd93943b01830f5edac52bc02c51a": {
 "date": "2026-11-03",
 "title": "beenuar/AiSOC",
@@ -7883,6 +7893,11 @@
 "date": "2026-10-29",
 "title": "t8y2/dbx",
 "url": "https://github.com/t8y2/dbx"
+},
+"d41cb98c070c8b1b54ada06bb03efafb5d863fed": {
+"date": "2026-12-06",
+"title": "Infisical/infisical",
+"url": "https://github.com/Infisical/infisical"
 },
 "d42fb1eb3362412fc304b1479bee77d132c5c2a7": {
 "date": "2026-10-28",
@@ -9079,11 +9094,6 @@
 "title": "Record Types Everywhere",
 "url": "https://arxiv.org/abs/2610.27519v1"
 },
-"f4d4592e12f265d651fe4a41b4d6fb5e51f474b4": {
-"date": "2026-09-06",
-"title": "Model: google-bert/bert-base-uncased",
-"url": "https://huggingface.co/google-bert/bert-base-uncased"
-},
 "f4fd56c51bb3ba09b9c4402dc5e41001771d2afe": {
 "date": "2026-10-05",
 "title": "Conveyor Belt GBoard Brings the Keys to You",
@@ -9369,11 +9379,6 @@
 "title": "Model: autotrust/JEV-35B",
 "url": "https://huggingface.co/autotrust/JEV-35B"
 },
-"fc526c0c8fab1e943a9c4c467c5b3e90ac2e1923": {
-"date": "2026-09-06",
-"title": "WorldFlowAI/everything-claude-code",
-"url": "https://github.com/WorldFlowAI/everything-claude-code"
-},
 "fc6b6a56df7b365074b119338f18f53b82e8e233": {
 "date": "2026-11-11",
 "title": "Gemini 4 Carbon is now available",
@@ -9423,6 +9428,11 @@
 "date": "2026-11-26",
 "title": "wealthfolio/wealthfolio",
 "url": "https://github.com/wealthfolio/wealthfolio"
+},
+"fde640dfb22ccd825675443b572f51228a47b1aa": {
+"date": "2026-12-06",
+"title": "OpenAI mcpfs: MCP Filesystem Tools",
+"url": "https://github.com/openai/mcpfs"
 },
 "fdecb83abc4b06b7a6fa6aafe8b2b25a9f787999": {
 "date": "2026-12-04",
