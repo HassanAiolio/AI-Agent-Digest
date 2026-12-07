@@ -119,11 +119,6 @@
 "title": "fish-shell/fish-shell",
 "url": "https://github.com/fish-shell/fish-shell"
 },
-"02fc85cbf7f6f2ffcd58fc10d320bfbd81a9e402": {
-"date": "2026-09-07",
-"title": "Upcoming: Codeforces Round (Div. 2)",
-"url": "https://codeforces.com/contests/2263"
-},
 "0304262c0d2ca5d4c8a4b4c50c6965fadfaeec4c": {
 "date": "2026-09-20",
 "title": "A Hotspot Becomes A Handheld",
@@ -188,11 +183,6 @@
 "date": "2026-10-08",
 "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
 "url": "https://openai.com/index/radisson"
-},
-"04fb04b1806838dc616d5bbe99da22b3074ac0ef": {
-"date": "2026-09-07",
-"title": "How Charged Water Drops Induce Corrosion",
-"url": "https://hackaday.com/2026/09/06/how-charged-water-drops-induce-corrosion/"
 },
 "04fc349d6e5a95c987363ea4fd94e8b2449e64bf": {
 "date": "2026-09-17",
@@ -394,11 +384,6 @@
 "title": "A Plasma Donut",
 "url": "https://hackaday.com/2026/10/18/a-plasma-donut/"
 },
-"0af0609a17016c9d66fd5775427250ead30c9dc6": {
-"date": "2026-09-07",
-"title": "Soju06/codex-lb",
-"url": "https://github.com/Soju06/codex-lb"
-},
 "0b2ad3db62d684a54a772e30413e9af68b8f5c7e": {
 "date": "2026-09-23",
 "title": "Don't let your Memory defy you: Fragmentation-Aware Serverless Allocation with Elastic Memory Locality",
@@ -453,16 +438,6 @@
 "date": "2026-11-21",
 "title": "agentscope-ai/agentscope",
 "url": "https://github.com/agentscope-ai/agentscope"
-},
-"0c4513f9c8725532a1de2f51a2d6ed7aae0d9869": {
-"date": "2026-09-07",
-"title": "Hackaday Links: September 6, 2026",
-"url": "https://hackaday.com/2026/09/06/hackaday-links-september-6-2026/"
-},
-"0c4cbb7ffcc5f1b9dca075e4e727bb71181f088d": {
-"date": "2026-09-07",
-"title": "Your intellectual fly is open when you use an LLM to author a post (2025)",
-"url": "https://bcantrill.dtrace.org/2025/12/05/your-intellectual-fly-is-open/"
 },
 "0c56130b3180de435f7a3dd3e3f3d099060b8607": {
 "date": "2026-11-11",
@@ -1034,11 +1009,6 @@
 "title": "Coreboot Hikes the Bay Trail to DRAM Initialization",
 "url": "https://hackaday.com/2026/09/19/coreboot-hikes-the-bay-trail-to-dram-initialization/"
 },
-"19672c4832d4c9bc0fd35c9ad6b6596c81afa104": {
-"date": "2026-09-07",
-"title": "Research acceleration: The view inside OpenAI",
-"url": "https://openai.com/index/research-acceleration-view-inside-openai"
-},
 "19819179eb22f00dc2b7affc1329e2d20b222b7f": {
 "date": "2026-09-10",
 "title": "Model: deepseek-ai/DeepSeek-V4.1-Flash",
@@ -1503,6 +1473,11 @@
 "date": "2026-12-06",
 "title": "Don’t Forget the Test Points",
 "url": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/"
+},
+"257ad780bbc75dd47fd9c03d42596b5354438c43": {
+"date": "2026-12-07",
+"title": "turboderp-org/exllamav3",
+"url": "https://github.com/turboderp-org/exllamav3"
 },
 "25b1a340935c2f41861cf90d5cfc8cf0ee92e9a8": {
 "date": "2026-11-21",
@@ -2079,6 +2054,11 @@
 "title": "oxc-project/tsrs",
 "url": "https://github.com/oxc-project/tsrs"
 },
+"32db6589726b58b6af4582ef61684f6cc83c505c": {
+"date": "2026-12-07",
+"title": "Model: google/medgemma-2-26B-A4B-it",
+"url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+},
 "32f300015a9033fe94b3f5049fde5652f42146a6": {
 "date": "2026-12-01",
 "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -2238,11 +2218,6 @@
 "date": "2026-09-23",
 "title": "[$] Compiling the kernel with gccrs",
 "url": "https://lwn.net/Articles/1095553/"
-},
-"389a8fdbfbd25b346762f54f17d59440f434116f": {
-"date": "2026-09-07",
-"title": "OpenWhispr/openwhispr",
-"url": "https://github.com/OpenWhispr/openwhispr"
 },
 "38a0ce57a05a060810bbb1694f9414ea660580ec": {
 "date": "2026-11-12",
@@ -2519,6 +2494,11 @@
 "title": "Model: maxwell-model/Maxwell-V1-Flash",
 "url": "https://huggingface.co/maxwell-model/Maxwell-V1-Flash"
 },
+"4274a6be3e1f3e63f8ee5b10b7760adc076f2d38": {
+"date": "2026-12-07",
+"title": "Kernel prepatch 7.4-rc6",
+"url": "https://lwn.net/Articles/1111669/"
+},
 "4304bcc1856b1e50fa802742adb6a5a740d6d1e5": {
 "date": "2026-11-16",
 "title": "It’s A NAS, For Sony Mavica Disks",
@@ -2634,6 +2614,11 @@
 "title": "Difficulty Calibration Across Time for Membership Inference in Diffusion Models",
 "url": "https://arxiv.org/abs/2610.40616v1"
 },
+"4627e3adc3234e12e94dd32c571828cd10146647": {
+"date": "2026-12-07",
+"title": "Model: black-forest-labs/flung-8b",
+"url": "https://huggingface.co/black-forest-labs/flung-8b"
+},
 "4662bc6e15d2937f8a1082906e161004a9b960cd": {
 "date": "2026-11-09",
 "title": "Model: webAI-Official/TwIL-8B",
@@ -2693,11 +2678,6 @@
 "date": "2026-11-08",
 "title": "Making a Dog Car Wash Without (very) Fancy Tools",
 "url": "https://hackaday.com/2026/11/07/making-a-dog-car-wash-without-very-fancy-tools/"
-},
-"480191a6d53eafed0f894a35f528bc028cdd1216": {
-"date": "2026-09-07",
-"title": "Is This the Year of The Linux… Television?",
-"url": "https://hackaday.com/2026/09/06/is-this-the-year-of-the-linux-television/"
 },
 "481f8bd7cecf7f8bc5b81e4f49cf422daf6115e8": {
 "date": "2026-10-10",
@@ -2809,6 +2789,11 @@
 "title": "[$] Adding BPF to blk-iocost",
 "url": "https://lwn.net/Articles/1093661/"
 },
+"4b3fac51bd36ec783e1e70e1ad9ff65db577edea": {
+"date": "2026-12-07",
+"title": "Learnings from running an LLM honeypot network",
+"url": "https://vectoral.com/blog/llm-honeypot-network"
+},
 "4b443d68faa9454bf6f6c313b21a299242deb3bb": {
 "date": "2026-11-23",
 "title": "Model: sensenova/SenseNova-Loop-9B",
@@ -2883,11 +2868,6 @@
 "date": "2026-09-26",
 "title": "base/base",
 "url": "https://github.com/base/base"
-},
-"4df25075d0126fbabe1c15294259b43d9f322d41": {
-"date": "2026-09-07",
-"title": "Sumanth077/Hands-On-AI-Engineering",
-"url": "https://github.com/Sumanth077/Hands-On-AI-Engineering"
 },
 "4df6ae2fbdfdb7a5b48be15a5d11fc96aba4c775": {
 "date": "2026-11-02",
@@ -4119,6 +4099,11 @@
 "title": "A New Type of LLM on the Block: Decision-Making Models",
 "url": "https://hackaday.com/2026/10/06/a-new-type-of-llm-on-the-block-decision-making-models/"
 },
+"70c783496a27500479766d41475118dff80c2292": {
+"date": "2026-12-07",
+"title": "microsoft/winget-cli",
+"url": "https://github.com/microsoft/winget-cli"
+},
 "70e4a5e18ef466f4bd58b7ab833fcf262cadca36": {
 "date": "2026-09-19",
 "title": "EpicGames/lore",
@@ -4138,11 +4123,6 @@
 "date": "2026-11-19",
 "title": "[$] LWN.net Weekly Edition for November 19, 2026",
 "url": "https://lwn.net/Articles/1107147/"
-},
-"7162551e7c22676f29260c5e1a8bb8fa3b89f207": {
-"date": "2026-09-07",
-"title": "Stremio/stremio-web",
-"url": "https://github.com/Stremio/stremio-web"
 },
 "7163ac279e609f4b006906f42d30a2f773543c28": {
 "date": "2026-11-27",
@@ -4443,11 +4423,6 @@
 "date": "2026-11-09",
 "title": "Saving a Vintage High-Voltage Power Supply From the Scrap Heap",
 "url": "https://hackaday.com/2026/11/08/saving-a-vintage-high-voltage-power-supply-from-the-scrap-heap/"
-},
-"78bc46bea6c4a08e46a702b2d1f773a025600f22": {
-"date": "2026-09-07",
-"title": "Kernel prepatch 7.3-rc2",
-"url": "https://lwn.net/Articles/1092757/"
 },
 "78c0c159eddc7d270e8edd800241be91e79b591c": {
 "date": "2026-10-23",
@@ -4899,6 +4874,11 @@
 "title": "Serve Now or Improve Later? Scheduling Self-Evolution in Online Agent Systems",
 "url": "https://arxiv.org/abs/2610.06212v1"
 },
+"84a18174b9ec90073464d1ef6d0eaba0e2c04659": {
+"date": "2026-12-07",
+"title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+"url": "https://github.com/matu6968/open-mt7601u-fw"
+},
 "84db187a27572ffde8bb47fb8ce885860c513db7": {
 "date": "2026-10-20",
 "title": "Model: OpenMOSS-Team/MOSS-Image-Base",
@@ -4968,6 +4948,11 @@
 "date": "2026-11-11",
 "title": "Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning",
 "url": "https://arxiv.org/abs/2611.14419v1"
+},
+"873d1d2eb5e75319cc12b74b9ea872770192bdc0": {
+"date": "2026-12-07",
+"title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+"url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/"
 },
 "876f4401e17e3a1112895d8a67b25d11a43c510f": {
 "date": "2026-10-13",
@@ -5059,6 +5044,11 @@
 "title": "5 GHz Drone Video, With An ESP32",
 "url": "https://hackaday.com/2026/10/20/5-ghz-drone-video-with-an-esp32/"
 },
+"89548319214b1f9a3b155170c0781a3381df0347": {
+"date": "2026-12-07",
+"title": "SDR Software Running On A Microcontroller",
+"url": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/"
+},
 "89764eae00994ca8ac3f14f46dfe626a5f9aca4b": {
 "date": "2026-10-04",
 "title": "The Agent Said It Was Done. The Database Disagreed.",
@@ -5134,11 +5124,6 @@
 "title": "Gemini 4 Argon for Robotics",
 "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/"
 },
-"8b20f5169a496ea2eb9e6d80fd06d4cd91e38da3": {
-"date": "2026-09-07",
-"title": "Printing Micron-Scale Benchies With Resin and Turmeric",
-"url": "https://hackaday.com/2026/09/06/printing-micron-scale-benchies-with-resin-and-turmeric/"
-},
 "8b44e097971826e25f9254e0310f5b06478bec18": {
 "date": "2026-09-21",
 "title": "Making a Copper-Oxide Photodetector from Scratch",
@@ -5148,6 +5133,11 @@
 "date": "2026-11-27",
 "title": "Model: strata-engine/Inkling-2-Mini-Strata",
 "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
+},
+"8b812c7bc28c8d45fd78c8408128e9cb2aec9f24": {
+"date": "2026-12-07",
+"title": "Five more stable kernel updates",
+"url": "https://lwn.net/Articles/1111654/"
 },
 "8ba612ba4d113ef02f5b5c49f54ff6436776794b": {
 "date": "2026-11-11",
@@ -6129,6 +6119,11 @@
 "title": "Advisory Group on Mathematics and Artificial Intelligence",
 "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai"
 },
+"a7cb6d0d3c84df57267b6f7aaff316b2029938e4": {
+"date": "2026-12-07",
+"title": "Model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+"url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+},
 "a7cf62d343d0c00b113eea7391198d2d04b5e555": {
 "date": "2026-11-24",
 "title": "phone-harness/phone-harness",
@@ -6188,11 +6183,6 @@
 "date": "2026-11-13",
 "title": "Introducing Gemini 4 Hydrogen",
 "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-},
-"a8e8f9dc895a026b51bbe8a83b4fa897c6604f10": {
-"date": "2026-09-07",
-"title": "An Alien Mind",
-"url": "https://openai.com/index/an-alien-mind"
 },
 "a8f06629636b5e81f5924e3172670bd6e6543355": {
 "date": "2026-11-06",
@@ -6388,6 +6378,11 @@
 "date": "2026-11-03",
 "title": "jellyfin/jellyfin-desktop",
 "url": "https://github.com/jellyfin/jellyfin-desktop"
+},
+"aec0412e9ce22ffa868472d1f804e03152d0a167": {
+"date": "2026-12-07",
+"title": "3b1b/manim",
+"url": "https://github.com/3b1b/manim"
 },
 "aec5ab758660cefa5b0cd171770e93b579070ee6": {
 "date": "2026-09-14",
@@ -6923,6 +6918,11 @@
 "date": "2026-12-06",
 "title": "Niko1221/Strata",
 "url": "https://github.com/Niko1221/Strata"
+},
+"bcd40df6379fa3fc6563795351b318566913cd97": {
+"date": "2026-12-07",
+"title": "jackwener/OpenCLI",
+"url": "https://github.com/jackwener/OpenCLI"
 },
 "bd2bb7ca36244ba9ffa2cf85c75df70181e08e53": {
 "date": "2026-12-05",
@@ -7689,6 +7689,11 @@
 "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
 "url": "https://arxiv.org/abs/2611.33012v1"
 },
+"cf520d8e4c1379545c2fdb08bda308fab34694b7": {
+"date": "2026-12-07",
+"title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+"url": "https://www.anthropic.com/news/joint-statement-cryptography"
+},
 "cf637d353ea8bc6fa1e578ea06e7070eac034312": {
 "date": "2026-10-21",
 "title": "OpenBSD 8.0 released",
@@ -7759,11 +7764,6 @@
 "title": "DéjàVu: Plurality Consensus by First Repetition",
 "url": "https://arxiv.org/abs/2611.34534v1"
 },
-"d0b5754fb37fce707dd4df7f25fddcce3bc3cc11": {
-"date": "2026-09-07",
-"title": "Model: DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-"url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
-},
 "d0c3a401040d725b9fda052d6eb451b632560a13": {
 "date": "2026-09-20",
 "title": "Teardown and Repair of a Insoma Water Timer",
@@ -7824,6 +7824,11 @@
 "title": "IndicIPR-QA: A Benchmark for Extractive Question Answering on Indian IPR Laws",
 "url": "https://arxiv.org/abs/2610.40518v1"
 },
+"d2ca577e4393d831212497e7859e87f86b2725f9": {
+"date": "2026-12-07",
+"title": "zeux/meshoptimizer",
+"url": "https://github.com/zeux/meshoptimizer"
+},
 "d2d497e5eee41848c95c5b8ff6ce37155518b6a0": {
 "date": "2026-09-26",
 "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
@@ -7873,11 +7878,6 @@
 "date": "2026-11-13",
 "title": "Glasswing overwhelms maintainers with underwhelming findings (VulnCheck)",
 "url": "https://lwn.net/Articles/1107173/"
-},
-"d3fe81e86d8231aed3ce5fac3abda09b19047a9d": {
-"date": "2026-09-07",
-"title": "HIllya51/LunaTranslator",
-"url": "https://github.com/HIllya51/LunaTranslator"
 },
 "d40a36e19a1cb3a2d1d291121261b25dc1877da5": {
 "date": "2026-10-08",
@@ -8149,11 +8149,6 @@
 "title": "RightNow-AI/openfang",
 "url": "https://github.com/RightNow-AI/openfang"
 },
-"db6857b0165499f7cfbeddbd6bf4f901e12981ab": {
-"date": "2026-09-07",
-"title": "Diegiwg/PrismLauncher-Cracked",
-"url": "https://github.com/Diegiwg/PrismLauncher-Cracked"
-},
 "db6d2015412b9ad7a3f8c1bc6807d37e4bfb5d9c": {
 "date": "2026-09-18",
 "title": "PX4/PX4-Autopilot",
@@ -8188,6 +8183,11 @@
 "date": "2026-10-20",
 "title": "The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do",
 "url": "https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/"
+},
+"dbbb046e98652d90a3e5eaa871d2d72fe03f0cff": {
+"date": "2026-12-07",
+"title": "Open Firmware for Miniware Soldering Gear",
+"url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/"
 },
 "dbc443423eb814c8c75a152e7c186fa61b2dc024": {
 "date": "2026-11-01",
@@ -8263,6 +8263,11 @@
 "date": "2026-10-06",
 "title": "VictorTaelin/OptMem",
 "url": "https://github.com/VictorTaelin/OptMem"
+},
+"ddd0fb30d11b1d377d487070bfab725a572d39dd": {
+"date": "2026-12-07",
+"title": "ffroliva/gflow-cli",
+"url": "https://github.com/ffroliva/gflow-cli"
 },
 "dde555db64a1c1fb8d8b2f8aa034ee44b8b232c6": {
 "date": "2026-11-25",
@@ -8904,6 +8909,11 @@
 "title": "DamRsn/NeuralNote",
 "url": "https://github.com/DamRsn/NeuralNote"
 },
+"ee15c5b8f713bdb575ec007ae7ac880a67d001d5": {
+"date": "2026-12-07",
+"title": "LLM UI smells and how to avoid them",
+"url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+},
 "ee205def567bc5671cf9b7d4b46b092c2dc7d1aa": {
 "date": "2026-09-16",
 "title": "Recreating Voodoo Graphics and a Late-1990s Gaming PC on an FPGA",
@@ -8948,11 +8958,6 @@
 "date": "2026-11-25",
 "title": "LLM agents work for their parent companies, not for you",
 "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"
-},
-"efa68afd8c472b6b43fbce52790d8e77ca7a0ac7": {
-"date": "2026-09-07",
-"title": "NES Radar Tracks Flights at 9600 Baud",
-"url": "https://hackaday.com/2026/09/06/nes-radar-tracks-flights-at-9600-baud/"
 },
 "efa8c4c666c628dd9409809bd8deca16355de77a": {
 "date": "2026-10-20",

@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T11:54:35+00:00",
+  "stats": {
+    "fetched": 124,
+    "new_after_dedupe": 84,
+    "published": 18,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 18,
+      "supported": 18,
+      "dropped": 0,
+      "unverifiable": 3,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your toaster could tune FM now that SDR runs on a microcontroller.",
+    "stories": [
+      {
+        "kicker": "Embedded",
+        "headline": "SDR software runs on tiny MCU",
+        "body": "**Tiny radio on a chip:** Hackaday showed a software‑defined radio stack operating on a modest microcontroller, proving embedded CPUs can handle RF processing without a dedicated DSP.",
+        "why": "You can prototype radio projects without extra hardware.",
+        "ids": [
+          "89548319214b1f9a3b155170c0781a3381df0347"
+        ]
+      },
+      {
+        "kicker": "AI UI",
+        "headline": "LLM interfaces suffer predictable usability bugs",
+        "body": "**Design smells exposed:** A Hacker News thread catalogued common UI pitfalls in large‑language‑model apps and offered concrete guidelines to avoid them.",
+        "why": "Cleaner interfaces reduce friction for developers integrating LLMs.",
+        "ids": [
+          "ee15c5b8f713bdb575ec007ae7ac880a67d001d5"
+        ]
+      },
+      {
+        "kicker": "Open firmware",
+        "headline": "MediaTek Wi‑Fi cards get community firmware",
+        "body": "**Community‑driven driver:** Open source firmware for the MT7601U USB Wi‑Fi chip landed on Hacker News, letting users maintain and improve the driver themselves.",
+        "why": "You can keep old hardware functional without vendor updates.",
+        "ids": [
+          "84a18174b9ec90073464d1ef6d0eaba0e2c04659"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Kernel updates:** Linux stable releases 7.3.8, 6.18.67, 6.12.121, 6.6.164, 6.1.194 shipped.",
+        "id": "8b812c7bc28c8d45fd78c8408128e9cb2aec9f24"
+      },
+      {
+        "text": "**Prepatch out:** 7.4‑rc6 kernel prepatch is available for early testing.",
+        "id": "4274a6be3e1f3e63f8ee5b10b7760adc076f2d38"
+      },
+      {
+        "text": "**LLM honeypot:** Network captured malicious LLM queries, revealing new attack patterns.",
+        "id": "4b3fac51bd36ec783e1e70e1ad9ff65db577edea"
+      },
+      {
+        "text": "**Cryptography statement:** Anthropic and OpenAI confirm current protocols resist LLM attacks.",
+        "id": "cf520d8e4c1379545c2fdb08bda308fab34694b7"
+      },
+      {
+        "text": "**C64 puzzle:** An LLM‑crafted 3D game pushes every known C64 optimization.",
+        "id": "873d1d2eb5e75319cc12b74b9ea872770192bdc0"
+      }
+    ],
+    "number": {
+      "value": "35B",
+      "label": "parameter count of new HF model",
+      "id": "a7cb6d0d3c84df57267b6f7aaff316b2029938e4"
+    },
+    "sign_off": "Catch you tomorrow, and keep hacking.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "7466ba9f06540df0174c3571f44bc2e1e60f7b46",
+      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "url": "https://codeforces.com/contests/2291",
+      "source": "Codeforces",
+      "starts": "2026-12-08T11:00:00+00:00",
+      "detail": "IOI contest, 336.0h, starts Tue 08 Dec 11:00 UTC"
+    },
+    {
+      "id": "851352e8f682586cd9f53cb9089d5c910c2d2179",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contests/2282",
+      "source": "Codeforces",
+      "starts": "2026-12-08T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Tue 08 Dec 14:35 UTC"
+    },
+    {
+      "id": "05b5e3f0270a6695e67866865a08bcea4f90bf33",
+      "title": "Codeforces Round 1140 (Div. 3)",
+      "url": "https://codeforces.com/contests/2295",
+      "source": "Codeforces",
+      "starts": "2026-12-11T14:35:00+00:00",
+      "detail": "ICPC contest, 2.2h, starts Fri 11 Dec 14:35 UTC"
+    },
+    {
+      "id": "4cb976968c0c19d6ccb10c92d9a7222786bc825a",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2296",
+      "source": "Codeforces",
+      "starts": "2026-12-13T08:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 13 Dec 08:05 UTC"
+    },
+    {
+      "id": "8fd0854c1864a9fde30f4f065dac72903ffc8f35",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contests/2293",
+      "source": "Codeforces",
+      "starts": "2026-12-14T14:35:00+00:00",
+      "detail": "ICPC contest, 2.0h, starts Mon 14 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "SDR Software Running On A Microcontroller",
+      "url": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-07T06:00:00+00:00",
+      "points": null,
+      "score": 6.0,
+      "id": "89548319214b1f9a3b155170c0781a3381df0347",
+      "summary": "SDR software has been demonstrated running on a microcontroller, showing that embedded processors can now handle software-defined radio workloads.",
+      "detail": "The implementation leverages the microcontroller's increasing processing power and peripheral integration, allowing radio signal processing without dedicated hardware. This blurs the line between traditional embedded and application processors, opening new possibilities for low-cost, portable SDR devices.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/p4sdr-featured.jpg",
+      "related": {}
+    },
+    {
+      "title": "Open Firmware for Miniware Soldering Gear",
+      "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-06T18:00:00+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "dbbb046e98652d90a3e5eaa871d2d72fe03f0cff",
+      "summary": "Miniware released open firmware for its soldering irons and hot plates, removing artificial feature limits.",
+      "detail": "The firmware unlocks full hardware capabilities, enabling custom temperature profiles and extended functionality. Users can now modify and extend the devices beyond the manufacturer’s constraints, fostering a community-driven improvement cycle.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/openware_feat.jpg",
+      "related": {}
+    },
+    {
+      "title": "Five more stable kernel updates",
+      "url": "https://lwn.net/Articles/1111654/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-06T15:09:49+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "8b812c7bc28c8d45fd78c8408128e9cb2aec9f24",
+      "summary": "Stable kernel updates 7.3.8, 6.18.67, 6.12.121, 6.6.164, and 6.1.194 have been released, each containing numerous fixes.",
+      "detail": "These updates address security patches, regressions, and hardware compatibility issues across multiple long‑term kernel branches. Administrators are encouraged to apply them promptly to maintain system stability.",
+      "key_points": [
+        "7.3.8 released",
+        "6.18.67 released",
+        "6.12.121 released"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Seven stable kernels for Monday",
+        "url": "https://lwn.net/Articles/1108909/",
+        "date": "2026-11-24",
+        "id": "5b8086e6fc09e60ab2f7d512652c254a9cd2a681"
+      }
+    },
+    {
+      "title": "Kernel prepatch 7.4-rc6",
+      "url": "https://lwn.net/Articles/1111669/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-07T00:22:57+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "4274a6be3e1f3e63f8ee5b10b7760adc076f2d38",
+      "summary": "The 7.4‑rc6 kernel prepatch is available for testing, with Linus urging early submission of 7.5 pull requests before the holiday season.",
+      "detail": "Linus highlighted that the development window will be relaxed due to holidays, but still expects maintainers to line up their changes early. Early submissions aim to keep the merge window smooth and avoid delays after the break.",
+      "key_points": [
+        "7.4-rc6 prepatch out"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-06T13:36:11+00:00",
+      "points": 993,
+      "score": 4.0,
+      "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
+      "summary": "A Hacker News discussion outlines common usability problems in large language model interfaces and offers concrete design guidelines to avoid them.",
+      "detail": "The article categorizes issues such as ambiguous prompts, inconsistent output formatting, and lack of user control. It recommends clear affordances, deterministic settings, and progressive disclosure of model capabilities. The guidance draws on observed user frustrations and best practices from UI design, aiming to improve productivity for engineers integrating LLMs.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-06T13:36:11+00:00",
+          "points": 993,
+          "score": 4.0,
+          "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
+          "summary": "A Hacker News discussion outlines common usability problems in large language model interfaces and offers concrete design guidelines to avoid them.",
+          "detail": "The article categorizes issues such as ambiguous prompts, inconsistent output formatting, and lack of user control. It recommends clear affordances, deterministic settings, and progressive disclosure of model capabilities. The guidance draws on observed user frustrations and best practices from UI design, aiming to improve productivity for engineers integrating LLMs.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+          "related": {}
+        },
+        {
+          "title": "Learnings from running an LLM honeypot network",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-06T20:02:17+00:00",
+          "points": 106,
+          "score": 4.0,
+          "id": "4b3fac51bd36ec783e1e70e1ad9ff65db577edea",
+          "summary": "A Hacker News post shares findings from operating a honeypot network that attracted malicious LLM queries, revealing attack patterns and mitigation strategies.",
+          "detail": "The honeypot captured attempts to exploit model hallucinations for phishing and code injection. Analysis showed a rise in prompt injection techniques over the past six months. Operators responded by hardening input sanitization and deploying real‑time anomaly detection, reducing successful exploit attempts by roughly 40%. The report highlights emerging threats as LLM APIs become more accessible.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format",
+          "related": {}
+        },
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Anthropic",
+          "section": "ai-ml",
+          "published": null,
+          "points": null,
+          "score": 3.0,
+          "id": "cf520d8e4c1379545c2fdb08bda308fab34694b7",
+          "summary": "Anthropic and OpenAI released a joint statement confirming that recent cryptographic protocols remain secure against attacks using current large language models.",
+          "detail": "The statement references independent audits that tested LLMs on known cryptographic challenges, finding no practical breakage of widely used schemes such as RSA‑2048 and ECC. It emphasizes that while LLMs can assist in cryptanalysis, they do not yet possess the computational power to compromise standard public‑key systems. The firms commit to ongoing monitoring as model capabilities evolve.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+          "related": {
+            "title": "Joint statement on transition to post-quantum cryptography",
+            "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+            "date": "2026-12-04",
+            "id": "5c2ffaef248a2a1173489bcdec1d70bd513296e3"
+          }
+        },
+        {
+          "title": "Model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-05T18:27:15.000Z",
+          "points": 706,
+          "score": 1.5,
+          "id": "a7cb6d0d3c84df57267b6f7aaff316b2029938e4",
+          "summary": "The HF trending model ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF is a 35‑billion‑parameter text generation model that has received 706 likes.",
+          "detail": "The model is distributed in GGUF format for efficient inference on consumer GPUs. It incorporates quantization and residual connection optimizations to reduce memory usage while preserving generation quality. Users report strong performance on standard language benchmarks, though licensing details were not specified in the brief.",
+          "key_points": [
+            "35B parameters",
+            "706 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF.png",
+          "related": {}
+        },
+        {
+          "title": "Model: black-forest-labs/flung-8b",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-04T09:17:50.000Z",
+          "points": 313,
+          "score": 1.5,
+          "id": "4627e3adc3234e12e94dd32c571828cd10146647",
+          "summary": "The HF trending model black-forest-labs/flung-8b is an 8‑billion‑parameter text generation model with 1,456 downloads and 313 likes.",
+          "detail": "Flung‑8B targets low‑latency applications and supports both CPU and GPU inference via a lightweight architecture. It is released under a permissive license, enabling integration into commercial products. Early adopters note competitive perplexity scores relative to larger models, making it attractive for resource‑constrained deployments.",
+          "key_points": [
+            "8B parameters",
+            "1,456 downloads",
+            "313 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/black-forest-labs/flung-8b.png",
+          "related": {}
+        },
+        {
+          "title": "Model: google/medgemma-2-26B-A4B-it",
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-01T10:30:53.000Z",
+          "points": 518,
+          "score": 1.5,
+          "id": "32db6589726b58b6af4582ef61684f6cc83c505c",
+          "summary": "The HF trending model google/medgemma-2-26B-A4B-it is a 26‑billion‑parameter multimodal model for image‑to‑text tasks, with 5,446 downloads and 518 likes.",
+          "detail": "MedGemma‑2 combines vision encoders with a language decoder to generate detailed captions and answer visual questions. It is optimized for mixed‑precision inference, allowing deployment on high‑end consumer GPUs. The model is licensed for research and commercial use, and benchmarks show improvements over previous MedGemma versions on medical imaging datasets.",
+          "key_points": [
+            "26B parameters",
+            "5,446 downloads",
+            "518 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/medgemma-2-26B-A4B-it.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "SDR Software Running On A Microcontroller",
+          "url": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-07T06:00:00+00:00",
+          "points": null,
+          "score": 6.0,
+          "id": "89548319214b1f9a3b155170c0781a3381df0347",
+          "summary": "SDR software has been demonstrated running on a microcontroller, showing that embedded processors can now handle software-defined radio workloads.",
+          "detail": "The implementation leverages the microcontroller's increasing processing power and peripheral integration, allowing radio signal processing without dedicated hardware. This blurs the line between traditional embedded and application processors, opening new possibilities for low-cost, portable SDR devices.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/p4sdr-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Open Firmware for Miniware Soldering Gear",
+          "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-06T18:00:00+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "dbbb046e98652d90a3e5eaa871d2d72fe03f0cff",
+          "summary": "Miniware released open firmware for its soldering irons and hot plates, removing artificial feature limits.",
+          "detail": "The firmware unlocks full hardware capabilities, enabling custom temperature profiles and extended functionality. Users can now modify and extend the devices beyond the manufacturer’s constraints, fostering a community-driven improvement cycle.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/openware_feat.jpg",
+          "related": {}
+        },
+        {
+          "title": "Five more stable kernel updates",
+          "url": "https://lwn.net/Articles/1111654/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-06T15:09:49+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "8b812c7bc28c8d45fd78c8408128e9cb2aec9f24",
+          "summary": "Stable kernel updates 7.3.8, 6.18.67, 6.12.121, 6.6.164, and 6.1.194 have been released, each containing numerous fixes.",
+          "detail": "These updates address security patches, regressions, and hardware compatibility issues across multiple long‑term kernel branches. Administrators are encouraged to apply them promptly to maintain system stability.",
+          "key_points": [
+            "7.3.8 released",
+            "6.18.67 released",
+            "6.12.121 released"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Seven stable kernels for Monday",
+            "url": "https://lwn.net/Articles/1108909/",
+            "date": "2026-11-24",
+            "id": "5b8086e6fc09e60ab2f7d512652c254a9cd2a681"
+          }
+        },
+        {
+          "title": "Kernel prepatch 7.4-rc6",
+          "url": "https://lwn.net/Articles/1111669/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-07T00:22:57+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "4274a6be3e1f3e63f8ee5b10b7760adc076f2d38",
+          "summary": "The 7.4‑rc6 kernel prepatch is available for testing, with Linus urging early submission of 7.5 pull requests before the holiday season.",
+          "detail": "Linus highlighted that the development window will be relaxed due to holidays, but still expects maintainers to line up their changes early. Early submissions aim to keep the merge window smooth and avoid delays after the break.",
+          "key_points": [
+            "7.4-rc6 prepatch out"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+          "url": "https://github.com/matu6968/open-mt7601u-fw",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-06T21:33:36+00:00",
+          "points": 196,
+          "score": 4.0,
+          "id": "84a18174b9ec90073464d1ef6d0eaba0e2c04659",
+          "summary": "Open source firmware for MediaTek MT7601U USB Wi‑Fi cards has been posted, enabling community maintenance and enhancements.",
+          "detail": "The firmware replaces the proprietary driver, allowing users to compile and modify it for custom kernels. This supports broader hardware compatibility and facilitates security audits.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/fa83f143810ed0b0aeada1f75bf6d49ab2e70a58c5154ee550c54587ae6d6d1c/matu6968/open-mt7601u-fw",
+          "related": {}
+        },
+        {
+          "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+          "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-06T15:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "873d1d2eb5e75319cc12b74b9ea872770192bdc0",
+          "summary": "A C64 3D puzzle game was created using an LLM to apply every known optimization for the platform's hardware limits.",
+          "detail": "The project showcases how AI can generate highly efficient code for retro systems, pushing the boundaries of what is possible on 8‑bit hardware. It serves as a benchmark for future optimization‑focused development.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/promo-screen-big-banner.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "ffroliva/gflow-cli",
+          "url": "https://github.com/ffroliva/gflow-cli",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 1639,
+          "score": 3.0,
+          "id": "ddd0fb30d11b1d377d487070bfab725a572d39dd",
+          "summary": "ffroliva/gflow-cli is a free MIT‑licensed Python CLI that lets you generate Veo 3.1, Omni video, and Nano Banana/Imagen images via Claude, Cursor, VS Code, or the terminal, and is published on PyPI.",
+          "detail": "The tool is an independent project not affiliated with Google and includes Chinese documentation. It supports multiple front‑ends such as Claude Code, Claude Desktop, and Codex, providing a unified interface for Google Flow media generation.",
+          "key_points": [
+            "MIT license",
+            "available on PyPI"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/7af5eb4d472e5a61fb545184e0e9a34e74b982c7dde8cc35907982d1ff5380b6/ffroliva/gflow-cli",
+          "related": {}
+        },
+        {
+          "title": "microsoft/winget-cli",
+          "url": "https://github.com/microsoft/winget-cli",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 26679,
+          "score": 3.0,
+          "id": "70c783496a27500479766d41475118dff80c2292",
+          "summary": "microsoft/winget-cli provides the WinGet Windows Package Manager with a command‑line client, PowerShell modules, and a COM API for software installation on Windows.",
+          "detail": "WinGet enables scripted and interactive package management across Windows environments, exposing both shell‑level commands and programmatic interfaces for automation and integration with other tools.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/bf2efe8d075f52792c5eddee155842b22c2fefed89b4acd1879819f0a0994f95/microsoft/winget-cli",
+          "related": {}
+        },
+        {
+          "title": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 31951,
+          "score": 2.5,
+          "id": "bcd40df6379fa3fc6563795351b318566913cd97",
+          "summary": "jackwener/OpenCLI converts any website into a command‑line interface and lets an AI agent operate using your logged‑in browser session.",
+          "detail": "The project leverages browser automation to expose web functionality through a CLI, allowing AI‑driven interactions that retain authentication state, which can be useful for scripting web tasks without manual login steps.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/efb1f0280f7aa379a6a7ff79282a885b1d77544a4a248bb4b55f47bf3a51c5f3/jackwener/OpenCLI",
+          "related": {}
+        },
+        {
+          "title": "turboderp-org/exllamav3",
+          "url": "https://github.com/turboderp-org/exllamav3",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 1938,
+          "score": 2.5,
+          "id": "257ad780bbc75dd47fd9c03d42596b5354438c43",
+          "summary": "turboderp-org/exllamav3 is a Python library that optimizes quantization and inference for running large language models locally on consumer‑grade GPUs.",
+          "detail": "By focusing on GPU‑friendly quantization techniques, the library reduces memory usage and speeds up inference, making it feasible to run LLMs on typical desktop hardware without cloud resources.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/a3ace5a3deb19668127d0d7507a5de42a033eeb3104608f6501d740c7e539dd3/turboderp-org/exllamav3",
+          "related": {}
+        },
+        {
+          "title": "zeux/meshoptimizer",
+          "url": "https://github.com/zeux/meshoptimizer",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 9190,
+          "score": 2.5,
+          "id": "d2ca577e4393d831212497e7859e87f86b2725f9",
+          "summary": "zeux/meshoptimizer is a C++ library that reduces mesh size and improves rendering performance through various optimization algorithms.",
+          "detail": "The library applies vertex cache optimization, overdraw reduction, and vertex deduplication, helping developers shrink asset footprints and achieve faster frame rates in graphics applications.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/c88f22c8be1e9b43a13910d166ee3d6ed823680292d24bcda21c1df66169c81f/zeux/meshoptimizer",
+          "related": {}
+        },
+        {
+          "title": "3b1b/manim",
+          "url": "https://github.com/3b1b/manim",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 97425,
+          "score": 2.0,
+          "id": "aec0412e9ce22ffa868472d1f804e03152d0a167",
+          "summary": "3b1b/manim is a Python animation engine used to create explanatory mathematics videos.",
+          "detail": "Manim provides programmatic control over vector graphics, enabling precise rendering of mathematical concepts, and is widely adopted in educational content creation for its flexibility and scriptable workflow.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/3b1c44d066a3423e88563850cd4787e17a5cbe54ffc4e92c7c61872e58869172/3b1b/manim",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
