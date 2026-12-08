@@ -1,0 +1,763 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T13:33:57+00:00",
+  "stats": {
+    "fetched": 226,
+    "new_after_dedupe": 179,
+    "published": 29,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 16,
+      "supported": 15,
+      "dropped": 1,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 0.9375
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. LLMs are now modeling water better than a plumber’s guess.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "LLM‑mW nails water density",
+        "body": "**New water potential:** LLM agents built LLM‑mW, a single‑site model that hits density at 298 K within 0.1% and vaporization enthalpy within 1.2%. It matches the classic mW accuracy without hand‑tuned physics.",
+        "why": "Accurate, cheap water models speed up simulations for any engineer needing fluid data.",
+        "ids": [
+          "5526b84aef7e9bc65ce0706d6f3bfb98d7e84e52"
+        ]
+      },
+      {
+        "kicker": "AI coding",
+        "headline": "MedNav grounds LLMs in surgical graphs",
+        "body": "**Guideline‑driven coding:** MedNav ties LLM reasoning to an executable graph of CPT coding rules, processing 1,965 real operative notes from Jefferson Health to assign procedure codes.",
+        "why": "Brings reproducible, audit‑ready AI to medical billing, cutting manual coding errors.",
+        "ids": [
+          "0662ada77a302c15b75348b20df49b238562db34"
+        ]
+      },
+      {
+        "kicker": "Research",
+        "headline": "PD‑Flow pairs kernels for multimodal training",
+        "body": "**Automatic kernel pairing:** PD‑Flow’s compiler and runtime match heterogeneous kernels to run side‑by‑side, boosting training efficiency of unified multimodal models without hand‑tuning.",
+        "why": "Engineers can squeeze more performance from existing hardware when training large vision‑language systems.",
+        "ids": [
+          "4e3017e768728539edfa2d2fb4044587e0588dd5"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Speech model:** Cohere releases open‑weight Transcribe 2 for speech recognition.",
+        "id": "a309e17eedca08fc99b44424d29ad084d3ef62fb"
+      },
+      {
+        "text": "**Security patches:** AlmaLinux, Debian, and Fedora get dozens of updates, including kernels and browsers.",
+        "id": "1337df4ac83de0fb18df58b52eee46565c9be3c8"
+      },
+      {
+        "text": "**Number theory claims:** Alpöge posts alleged proofs for ABC and Vojta conjectures.",
+        "id": "c301634240690eb97ce2ff57fc09692ac52e8aa6"
+      },
+      {
+        "text": "**Velox donation:** Meta contributes its unified execution engine Velox to the Linux Foundation.",
+        "id": "6db8a6417ca08879c4a91646ee3d5b48c5226340"
+      }
+    ],
+    "number": {
+      "value": "51",
+      "label": "reported agentic offensive events",
+      "id": "917b98e4eb0c610b1d56eb209171f30cc7982270"
+    },
+    "sign_off": "Catch you tomorrow, and keep hacking the future",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "851352e8f682586cd9f53cb9089d5c910c2d2179",
+      "title": "Kotlin Heroes: Episode 15",
+      "url": "https://codeforces.com/contests/2282",
+      "source": "Codeforces",
+      "starts": "2026-12-08T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Tue 08 Dec 14:35 UTC"
+    },
+    {
+      "id": "05b5e3f0270a6695e67866865a08bcea4f90bf33",
+      "title": "Codeforces Round 1140 (Div. 3)",
+      "url": "https://codeforces.com/contests/2295",
+      "source": "Codeforces",
+      "starts": "2026-12-11T14:35:00+00:00",
+      "detail": "ICPC contest, 2.2h, starts Fri 11 Dec 14:35 UTC"
+    },
+    {
+      "id": "4cb976968c0c19d6ccb10c92d9a7222786bc825a",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2296",
+      "source": "Codeforces",
+      "starts": "2026-12-13T08:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 13 Dec 08:05 UTC"
+    },
+    {
+      "id": "8fd0854c1864a9fde30f4f065dac72903ffc8f35",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contests/2293",
+      "source": "Codeforces",
+      "starts": "2026-12-14T14:35:00+00:00",
+      "detail": "ICPC contest, 2.0h, starts Mon 14 Dec 14:35 UTC"
+    },
+    {
+      "id": "2e64f136aa7cf89cec00c652060170dd4de06ef2",
+      "title": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contests/2297",
+      "source": "Codeforces",
+      "starts": "2026-12-15T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Tue 15 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "LLM agents refine a single-site water model",
+      "url": "https://arxiv.org/abs/2612.11592v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-07T18:03:16+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "5526b84aef7e9bc65ce0706d6f3bfb98d7e84e52",
+      "summary": "LLM agents created LLM‑mW, a refined single‑site water potential that matches mW accuracy and predicts water density at 298 K within 0.1% and enthalpy of vaporization within 1.2%.",
+      "detail": "The agents started from the polynomial mW form, added a coordination embedding and flexible radial terms, then optimized coefficients after diagnosing thermal‑response errors. Human reviewers approved each iteration, and falsification tests confirmed the improvements over the original model.",
+      "key_points": [
+        "0.1% density error",
+        "1.2% enthalpy error"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-07T18:53:35+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "0662ada77a302c15b75348b20df49b238562db34",
+      "summary": "MedNav grounds LLM reasoning in an executable coding‑guideline graph to assign CPT codes, processing 1,965 real operative notes from Jefferson Health.",
+      "detail": "The system forces the LLM to navigate the graph via tool calls, quoting note excerpts for each recorded fact, while a deterministic executor enforces all billing rules and prompts surgeons for unresolved facts. The navigation path is shown as a reviewable trace, and the approach works with any compatible LLM without fine‑tuning.",
+      "key_points": [
+        "1,965 operative notes"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "url": "https://arxiv.org/abs/2612.11607v1",
+      "source": "arXiv cs.CR",
+      "section": "ai-ml",
+      "published": "2026-12-07T18:12:18+00:00",
+      "points": null,
+      "score": 6.5,
+      "id": "917b98e4eb0c610b1d56eb209171f30cc7982270",
+      "summary": "A timeline of 51 reported events documents the rise of agentic offensive frameworks from the first academic observation in October 2024 to alerts in November 2026.",
+      "detail": "The analysis highlights how open‑source tools that delegate intrusion tasks to LLMs moved from prototypes to routine use by cyber‑criminals and state actors in the second half of 2026. Events are categorized by framework and observation type, revealing fragmented reporting across vendors and agencies.",
+      "key_points": [
+        "51 reported events"
+      ],
+      "tag": "Analysis",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "source": "meta ai blog",
+      "section": "ai-ml",
+      "published": "2026-12-07T17:00:57+00:00",
+      "points": null,
+      "score": 6.0,
+      "id": "00192d15d834b903dad5b816ef8de044627b4d81",
+      "summary": "Meta's Ads Serving Efficiency Agent (ASEA) coordinated capacity optimization and delivered roughly two‑thirds of the target efficiency gain for the ads inference fleet in its first four months.",
+      "detail": "ASEA acts as a top‑level orchestration agent, allowing engineers to scale inference optimization faster. By automating decisions across the fleet, it reduced manual tuning effort and accelerated the rollout of efficiency improvements across Meta's advertising infrastructure.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents.png",
+      "related": {}
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News",
+      "section": "competitive",
+      "published": "2026-12-07T23:34:06+00:00",
+      "points": 435,
+      "score": 4.0,
+      "id": "c301634240690eb97ce2ff57fc09692ac52e8aa6",
+      "summary": "Alpöge announced claimed proofs for the ABC conjecture, Vojta's conjecture, and several other major number theory problems.",
+      "detail": "The announcement, posted on Hacker News, lacks peer‑reviewed details, and the mathematical community remains skeptical pending verification. If validated, these results would represent breakthroughs in Diophantine geometry.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "LLM agents refine a single-site water model",
+          "url": "https://arxiv.org/abs/2612.11592v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-07T18:03:16+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "5526b84aef7e9bc65ce0706d6f3bfb98d7e84e52",
+          "summary": "LLM agents created LLM‑mW, a refined single‑site water potential that matches mW accuracy and predicts water density at 298 K within 0.1% and enthalpy of vaporization within 1.2%.",
+          "detail": "The agents started from the polynomial mW form, added a coordination embedding and flexible radial terms, then optimized coefficients after diagnosing thermal‑response errors. Human reviewers approved each iteration, and falsification tests confirmed the improvements over the original model.",
+          "key_points": [
+            "0.1% density error",
+            "1.2% enthalpy error"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+          "url": "https://arxiv.org/abs/2612.11687v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-07T18:53:35+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "0662ada77a302c15b75348b20df49b238562db34",
+          "summary": "MedNav grounds LLM reasoning in an executable coding‑guideline graph to assign CPT codes, processing 1,965 real operative notes from Jefferson Health.",
+          "detail": "The system forces the LLM to navigate the graph via tool calls, quoting note excerpts for each recorded fact, while a deterministic executor enforces all billing rules and prompts surgeons for unresolved facts. The navigation path is shown as a reviewable trace, and the approach works with any compatible LLM without fine‑tuning.",
+          "key_points": [
+            "1,965 operative notes"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+          "url": "https://arxiv.org/abs/2612.11607v1",
+          "source": "arXiv cs.CR",
+          "section": "ai-ml",
+          "published": "2026-12-07T18:12:18+00:00",
+          "points": null,
+          "score": 6.5,
+          "id": "917b98e4eb0c610b1d56eb209171f30cc7982270",
+          "summary": "A timeline of 51 reported events documents the rise of agentic offensive frameworks from the first academic observation in October 2024 to alerts in November 2026.",
+          "detail": "The analysis highlights how open‑source tools that delegate intrusion tasks to LLMs moved from prototypes to routine use by cyber‑criminals and state actors in the second half of 2026. Events are categorized by framework and observation type, revealing fragmented reporting across vendors and agencies.",
+          "key_points": [
+            "51 reported events"
+          ],
+          "tag": "Analysis",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-07T17:00:57+00:00",
+          "points": null,
+          "score": 6.0,
+          "id": "00192d15d834b903dad5b816ef8de044627b4d81",
+          "summary": "Meta's Ads Serving Efficiency Agent (ASEA) coordinated capacity optimization and delivered roughly two‑thirds of the target efficiency gain for the ads inference fleet in its first four months.",
+          "detail": "ASEA acts as a top‑level orchestration agent, allowing engineers to scale inference optimization faster. By automating decisions across the fleet, it reduced manual tuning effort and accelerated the rollout of efficiency improvements across Meta's advertising infrastructure.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents.png",
+          "related": {}
+        },
+        {
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-07T19:49:54+00:00",
+          "points": 388,
+          "score": 4.0,
+          "id": "a309e17eedca08fc99b44424d29ad084d3ef62fb",
+          "summary": "Cohere Transcribe 2 is an open‑weight speech‑recognition model released by Cohere.",
+          "detail": "The model is provided under an open‑weight license, enabling developers to run speech‑to‑text inference locally or in custom environments without relying on a hosted API. It aims to offer competitive accuracy while giving full control over deployment.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+          "related": {}
+        },
+        {
+          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "url": "https://carol-lyh.github.io/Jeveration/",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-08T07:54:20+00:00",
+          "points": 88,
+          "score": 4.0,
+          "id": "efa336573197379632b0296f2070ba796a2b13a7",
+          "summary": "Jeveration is a frozen vision‑language model that makes a single decision from a 512‑pixel image.",
+          "detail": "The model processes the entire 512 × 512 image as one token, simplifying inference and reducing latency. By freezing the visual encoder, it focuses on downstream language tasks while maintaining a compact architecture suitable for edge deployment.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg",
+          "related": {}
+        },
+        {
+          "title": "Meta Is Contributing Velox to the Linux Foundation",
+          "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-07T17:06:43+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "6db8a6417ca08879c4a91646ee3d5b48c5226340",
+          "summary": "Meta is contributing its open-source unified execution engine Velox to the Linux Foundation and plans to launch a vendor-neutral Velox Foundation.",
+          "detail": "The move gives Velox access to foundation resources and neutrality, aiming to grow its community and ensure long-term development. The announcement was made on Meta's engineering blog.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Velox-Foundation-1.png",
+          "related": {}
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-08T05:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
+          "summary": "Millennium has secured a multiyear agreement to access OpenAI's ChatGPT and Codex models, with OpenAI engineers continuing to work alongside its teams.",
+          "detail": "The partnership expands Millennium's AI capabilities for both conversational and code generation tasks. Details on the agreement length or pricing were not disclosed.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-08T00:00:00+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "58b934a41ffdc68851c661390f6a25642f0db6b1",
+          "summary": "Hugging Face now hosts a post‑quantum SSH implementation on its model hub.",
+          "detail": "The repository provides an SSH client and server built with quantum‑resistant cryptography, aiming to prepare developers for future security standards. No usage statistics were provided.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+          "related": {}
+        },
+        {
+          "title": "Model: CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-04T16:26:20.000Z",
+          "points": 360,
+          "score": 1.5,
+          "id": "efa3ee19f2b544e1c370a735d802365369e44c10",
+          "summary": "CohereLabs released the cohere-transcribe-2.0 automatic speech recognition model, which has been downloaded 3,334 times and received 360 likes on Hugging Face.",
+          "detail": "The model is listed under the ASR category and is part of Hugging Face's trending models. It targets developers needing speech‑to‑text capabilities.",
+          "key_points": [
+            "3,334 downloads",
+            "360 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Security updates for Monday",
+          "url": "https://lwn.net/Articles/1112004/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-07T14:27:24+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "1337df4ac83de0fb18df58b52eee46565c9be3c8",
+          "summary": "Security updates were issued Monday for AlmaLinux, Debian, and Fedora, covering dozens of packages including kernels, browsers, and database servers.",
+          "detail": "The updates address vulnerabilities across a wide range of components such as dnsmasq, firefox, mariadb, nginx, and system libraries. Administrators are advised to apply them promptly.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] A native API for Linux configuration: varlink + systemd",
+          "url": "https://lwn.net/Articles/1107815/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-07T17:36:05+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "00319718147d0ad9cf66065862ae3569ef44549c",
+          "summary": "At the Open Source Summit Europe 2026 in October, Lennart Poettering presented varlink as a minimal IPC mechanism that systemd now uses for remote‑access APIs, positioning it to replace D‑Bus for new features.",
+          "detail": "Varlink offers a simpler alternative to D‑Bus, with existing D‑Bus functionality retained while future systemd extensions will be varlink‑only. Poettering encouraged broader adoption across projects.",
+          "key_points": [
+            "OSSE 2026",
+            "October"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Behold the All-Seeing SAO",
+          "url": "https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-08T00:00:40+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "1109ec9affcc59a92bd73e63a5e5b2e6ff792cc1",
+          "summary": "The latest Simple Add-On (SAO) badge now includes advanced features beyond LEDs and artwork, showcasing a significant evolution in badge capabilities.",
+          "detail": "Earlier SAO badges were limited to basic visual indicators, but recent designs incorporate richer interactivity and possibly sensors or connectivity. This shift reflects broader trends in hobbyist hardware toward more functional wearables.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/saoeye_feat.jpg",
+          "related": {}
+        },
+        {
+          "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
+          "url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-07T21:00:31+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "f501286a5c588cc7bd1e4b1cfc4ed3a0009388ca",
+          "summary": "A paperclip-weight robot capable of autonomous flight has been built, demonstrating viable micro‑quadcopter design despite scaling challenges.",
+          "detail": "Scaling traditional quadcopter designs to insect size introduces aerodynamic and power constraints, yet the new robot achieves stable flight using lightweight components and optimized propellers. The project highlights potential for ultra‑small aerial platforms in research and hobbyist applications.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/MIT-Onboard-Microbot-03-press.jpg",
+          "related": {}
+        },
+        {
+          "title": "Careful Cuts Hack the SwitchBot Dashboard",
+          "url": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-08T12:00:57+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "5c29d26a4b48489fbcb4ee44845a35b8a9bb7d5d",
+          "summary": "The SwitchBot Home Dashboard firmware has been modified to add custom features to its 7.5‑inch e‑paper display.",
+          "detail": "The original dashboard provides basic status information at low cost, but the hack introduces new data sources and UI tweaks, expanding its utility for makers seeking tailored home‑automation displays.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/switchbot_feat2.jpg",
+          "related": {}
+        },
+        {
+          "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
+          "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-08T09:00:46+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "a434d76d57c7346c9a02848a4f2591ce8549cb9a",
+          "summary": "Researchers have equipped a drone with a silk‑moth antenna sensor to detect airborne scents during flight.",
+          "detail": "By adapting the sensitive antennae of silk moths, the drone can map odor plumes, offering a novel method for environmental monitoring or search‑and‑rescue tasks where chemical cues are important.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/pheromone_sniffing_drone_sukekawa_et_al_2026.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "competitive",
+      "title": "Competitive programming",
+      "tier": 3,
+      "items": [
+        {
+          "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "source": "Hacker News",
+          "section": "competitive",
+          "published": "2026-12-07T23:34:06+00:00",
+          "points": 435,
+          "score": 4.0,
+          "id": "c301634240690eb97ce2ff57fc09692ac52e8aa6",
+          "summary": "Alpöge announced claimed proofs for the ABC conjecture, Vojta's conjecture, and several other major number theory problems.",
+          "detail": "The announcement, posted on Hacker News, lacks peer‑reviewed details, and the mathematical community remains skeptical pending verification. If validated, these results would represent breakthroughs in Diophantine geometry.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "PD-Flow: Turning Parallel Dataflows into Kernel Holobionts for Unified Multimodal Model Training",
+          "url": "https://arxiv.org/abs/2612.10676v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-07T09:24:15+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "4e3017e768728539edfa2d2fb4044587e0588dd5",
+          "summary": "PD‑Flow is a compiler and runtime that automatically pairs heterogeneous kernels for concurrent execution, improving training efficiency of unified multimodal models.",
+          "detail": "The system introduces a holobiont abstraction to dynamically configure kernel co‑execution based on workload changes, addressing the coarse‑grained concurrency limitations of existing training pipelines. Early results suggest better hardware utilization for dual‑stream model architectures.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+          "url": "https://arxiv.org/abs/2612.10717v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-07T09:51:34+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "cdf3c0aa9032aea8f4cfe8f909ba0a59f4050a15",
+          "summary": "Alibaba Cloud Data Management Service now includes an agent-native gateway that authenticates agents, restricts schema metadata, and verifies SQL syntax, plans, permissions, and governance rules before execution.",
+          "detail": "The gateway operates in four stages: agent authentication, safe generation, SQL verification, and safe execution, returning one of four possible actions for each request. It also surfaces business knowledge from DataWiki and policy hints to guide SQL generation.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "The Case for Synthesizing Dataset-Specific Indexes",
+          "url": "https://arxiv.org/abs/2612.11649v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-07T18:39:25+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "e5574bad37a7b4c65d0485f694fd686d43da0e8e",
+          "summary": "Syndex automatically synthesizes read‑only indexes tailored to a specific sorted dataset, guaranteeing correctness via runtime checks or a trusted fallback.",
+          "detail": "Unlike learned indexes that fit within predefined design spaces, Syndex uses large language models to generate full index implementations. It focuses on lower‑bound queries and supports verification to ensure functional correctness before deployment.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "An Evaluation of Consistency-Aware Transactions",
+          "url": "https://arxiv.org/abs/2612.10991v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-07T12:49:47+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "e7147ff837a2526fffbd03eba3c6f5d58e02c71c",
+          "summary": "An empirical study shows how the fraction of resources with consistency‑preservation rules and the number of rules per resource affect transaction performance in multi‑model systems.",
+          "detail": "The authors extended the M2TS simulator, validated it against PostgreSQL, and modeled systems as directed graphs with four parameters, revealing performance sensitivities to rule concentration and concurrency under serializable two‑phase locking.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization",
+            "url": "https://arxiv.org/abs/2612.04651v1",
+            "date": "2026-12-04",
+            "id": "fabeadc05980b16f0884695990c2a5d99f621829"
+          }
+        },
+        {
+          "title": "Can Bag Semantics Be Declarative?",
+          "url": "https://arxiv.org/abs/2612.10929v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-07T12:19:24+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "025e7cba4b873e5693126e2a743957883608cf8c",
+          "summary": "The paper proves that no Tarskian‑style declarative semantics can consistently model bag‑based relational operations such as Boolean operators, bag‑join, or bag‑intersection.",
+          "detail": "Alternative first‑order semantics were examined and also found insufficient, leading to the conclusion that bag semantics remain fundamentally procedural and cannot be expressed declaratively.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+          "url": "https://arxiv.org/abs/2612.11196v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-07T14:34:07+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "2b61cb7c24e1eee0617cd5057548df6c48801ea2",
+          "summary": "SALT introduces a fail‑fast session admission controller that rejects excess LLM inference sessions at arrival, preventing overload‑induced cache collapse.",
+          "detail": "Queueing analysis shows that parking rejected sessions creates lasting backlogs, while immediate rejection limits impact to already admitted sessions. SALT uses life‑table calculations to decide admission without modifying the underlying serving node.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "hyperium/hyper",
+          "url": "https://github.com/hyperium/hyper",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 16609,
+          "score": 2.5,
+          "id": "cb25ea613343d88ca13735053d020426cb139b6d",
+          "summary": "hyperium/hyper is an open‑source HTTP library written in Rust.",
+          "detail": "The repository provides a fast, safe, and composable API for building HTTP clients and servers, leveraging Rust's type system and async ecosystem.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/0f7f18be39e8adae0626ef67312d0062465476a0b316af26043ba9031a6d4d0e/hyperium/hyper",
+          "related": {}
+        },
+        {
+          "title": "ClickHouse/ClickHouse",
+          "url": "https://github.com/ClickHouse/ClickHouse",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 51458,
+          "score": 2.0,
+          "id": "5a585a847e8766fb83af72ca36b71c02fda44076",
+          "summary": "ClickHouse® is a real‑time analytics database management system.",
+          "detail": "The open‑source columnar store is designed for fast OLAP queries and supports SQL, distributed clusters, and high‑throughput ingestion, making it popular for monitoring and analytics workloads.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/fbe0d48ba881244077d885c57995a0a36dec6799ad8784537818cfb8effab912/ClickHouse/ClickHouse",
+          "related": {}
+        },
+        {
+          "title": "DefectDojo/django-DefectDojo",
+          "url": "https://github.com/DefectDojo/django-DefectDojo",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 5368,
+          "score": 2.0,
+          "id": "a7dd0a84276588270f9f91524257b9d52805a79a",
+          "summary": "DefectDojo is an open‑source unified vulnerability management platform for DevSecOps and application security posture management.",
+          "detail": "It aggregates findings from multiple scanners, provides workflow automation, and offers dashboards for risk tracking, helping teams coordinate remediation across development and security teams.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/cf1d953f6c93022c7cc82e987595efe52971b7a72a1d259cd4b898fcb8b599c3/DefectDojo/django-DefectDojo",
+          "related": {}
+        },
+        {
+          "title": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 9649,
+          "score": 2.0,
+          "id": "2a1e3dadc98090a95c578735126eb85d86933031",
+          "summary": "icm-architect lets an agent design or restructure any process, idea, or problem into an ICM workspace folder hierarchy.",
+          "detail": "The tool maps conceptual structures to a standardized folder layout, enabling automated reasoning or documentation pipelines to operate on consistent representations of complex workflows.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/3488982c23c06677c88167416e9a403cca59e9da93f3649a8debc577504c639a/RinDig/icm-architect",
+          "related": {}
+        },
+        {
+          "title": "apache/superset",
+          "url": "https://github.com/apache/superset",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 75837,
+          "score": 2.0,
+          "id": "8649cf995c26fc528d0a3fea337583a6d2aa07dc",
+          "summary": "Apache Superset is a data‑visualization and exploration platform built on Python.",
+          "detail": "It provides a web UI for creating interactive dashboards, supports a wide range of SQL‑compatible databases, and includes role‑based access control for enterprise deployments.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/39464018/58649580-eca4-11ea-844d-c2ddca24b226",
+          "related": {}
+        },
+        {
+          "title": "cactus-compute/cactus",
+          "url": "https://github.com/cactus-compute/cactus",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 15233,
+          "score": 2.0,
+          "id": "1b094e833d35503825bf08ae3ce69cb85bdbbeb7",
+          "summary": "Cactus is a sub‑50 MB agentic framework delivering voice and vision intelligence for consumer devices.",
+          "detail": "Despite its tiny footprint, it integrates speech recognition, natural‑language understanding, and computer‑vision models, enabling on‑device AI without cloud dependence, suitable for low‑power hardware.",
+          "key_points": [
+            "size <50 MB"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/02d3bdae3e05dacb13293341ebc94706aab17cf0f04861d5b3bf4686df0877af/cactus-compute/cactus",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
