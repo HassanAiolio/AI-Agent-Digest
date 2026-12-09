@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:16:00+00:00",
+  "stats": {
+    "fetched": 208,
+    "new_after_dedupe": 157,
+    "published": 28,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 15,
+      "supported": 15,
+      "dropped": 0,
+      "unverifiable": 5,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Portuguese embeddings finally fit on a microcontroller, and nobody needed a PhD to train them.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "Portuguese embeddings under 40 M params",
+        "body": "**Tiny models, big impact:** DoZero releases 1.5M, 7.5M and 37.5M‑parameter Portuguese text‑embedding models trained from scratch via a two‑stage distillation pipeline.",
+        "why": "You can embed Portuguese text on edge devices without blowing memory.",
+        "ids": [
+          "870299afedd91cd89c0814faa827ec8a11aee027"
+        ]
+      },
+      {
+        "kicker": "Control",
+        "headline": "Steering VLA models at inference",
+        "body": "**Weight tweaks, faster wins:** A sparse autoencoder steering method adjusts Vision‑Language‑Action model weights on the fly, shaving 0.5‑1.42 s off latency and boosting success on the LIBERO‑10 benchmark.",
+        "why": "Real‑time concept amplification lets robots adapt without retraining.",
+        "ids": [
+          "ea4cb7b5f4e86af9c4e43199aa02ec8f4538ad1c"
+        ]
+      },
+      {
+        "kicker": "Creative AI",
+        "headline": "Image generation gets fine‑grained control",
+        "body": "**Precise prompts, precise art:** DeepMind’s Nano Banana 3 adds granular creative knobs to image synthesis, letting users steer style and composition with pinpoint accuracy.",
+        "why": "Engineers can embed controllable generators into apps without a black‑box surprise.",
+        "ids": [
+          "dae8af6d855396c032214894da485b404d65cd67"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Memory test:** recall‑eval checks if agents can fetch correct answers from their own memory.",
+        "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac"
+      },
+      {
+        "text": "**Local LLM buzz:** tools for on‑device large model development are gaining traction.",
+        "id": "1df66038322e2d1f0e221e1d5d805d3267b10c33"
+      },
+      {
+        "text": "**Prompt trim:** context‑mode plugin cuts prompt size by 99% using output filtering.",
+        "id": "c4764ac37ccdddc8e7717cba92f01f19c175907a"
+      },
+      {
+        "text": "**Rust safety:** Anneal brings formal verification of Rust code into the Lean 4 proof assistant.",
+        "id": "c6fc9559d3306599fa4751e9a110feb2e485ab29"
+      },
+      {
+        "text": "**Security patch:** Debian and Fedora rolled out updates for dbus, glibc, kernel, and more.",
+        "id": "2294b9ae5f10ffec26d0c5c2872439f28d364dc9"
+      }
+    ],
+    "number": {
+      "value": "99%",
+      "label": "Prompt size reduction achieved by context‑mode",
+      "id": "c4764ac37ccdddc8e7717cba92f01f19c175907a"
+    },
+    "sign_off": "That’s it—code on and enjoy the night.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "05b5e3f0270a6695e67866865a08bcea4f90bf33",
+      "title": "Codeforces Round 1140 (Div. 3)",
+      "url": "https://codeforces.com/contests/2295",
+      "source": "Codeforces",
+      "starts": "2026-12-11T14:35:00+00:00",
+      "detail": "ICPC contest, 2.2h, starts Fri 11 Dec 14:35 UTC"
+    },
+    {
+      "id": "4cb976968c0c19d6ccb10c92d9a7222786bc825a",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2296",
+      "source": "Codeforces",
+      "starts": "2026-12-13T08:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 13 Dec 08:05 UTC"
+    },
+    {
+      "id": "8fd0854c1864a9fde30f4f065dac72903ffc8f35",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contests/2293",
+      "source": "Codeforces",
+      "starts": "2026-12-14T14:35:00+00:00",
+      "detail": "ICPC contest, 2.0h, starts Mon 14 Dec 14:35 UTC"
+    },
+    {
+      "id": "2e64f136aa7cf89cec00c652060170dd4de06ef2",
+      "title": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contests/2297",
+      "source": "Codeforces",
+      "starts": "2026-12-15T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Tue 15 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+      "url": "https://arxiv.org/abs/2612.13444v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-08T16:11:16+00:00",
+      "points": null,
+      "score": 7.0,
+      "id": "870299afedd91cd89c0814faa827ec8a11aee027",
+      "summary": "DoZero introduces Portuguese text-embedding models of 1.5M, 7.5M and 37.5M parameters, trained from scratch with a two-stage distillation pipeline.",
+      "detail": "Each model uses a mixture-of-experts encoder and provides both a mean-pooled vector and 128‑dimensional token vectors for search via MaxSim. The first stage distills Qwen3‑Embedding‑8B on 800k decontaminated texts; the second stage trains on up to 690k synthetic query‑passage pairs with hard negatives and ColBERT distillation. On the MTEB‑BR benchmark, the 1.5M and 7.5M models achieve macro scores of 48.6 and 50.0 respectively when using the MaxSim view for eight search tasks.",
+      "key_points": [
+        "1.5M parameters",
+        "7.5M parameters",
+        "37.5M parameters"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-08T18:28:55+00:00",
+      "points": null,
+      "score": 6.5,
+      "id": "ea4cb7b5f4e86af9c4e43199aa02ec8f4538ad1c",
+      "summary": "A Sparse Autoencoder‑based steering method manipulates VLA model weights at inference to amplify target concepts without extra data.",
+      "detail": "The approach operates directly on weight vectors, disentangling polysemantic features, and was evaluated on OpenVLA‑Libero10 for long‑horizon tasks. Compared to prompt‑based and prior weight‑space baselines, it reduces execution time by up to 1.42 seconds and boosts task success for the concept \"fast\" at certain steering strengths. This offers a data‑efficient interpretability tool for robot action models.",
+      "key_points": [
+        "0.5‑1.42 s faster",
+        "Improved success on LIBERO‑10"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-08T18:53:15+00:00",
+      "points": null,
+      "score": 6.5,
+      "id": "ae2d00cb2061734ef71211493fb7ec145a490448",
+      "summary": "A rubric‑based evaluation shows LLM judges' scores predict final negotiation outcomes, cutting prediction error by 39.3% in the last interaction quartile.",
+      "detail": "The study tests whether outcome‑grounded scores from LLM judges align with actual decisions, using a theory‑grounded rubric applied at reply and trajectory levels. In negotiation scenarios, a strong reasoning judge's scores substantially improve held‑out outcome prediction, highlighting the potential of outcome‑based metrics over traditional human‑rater agreement.",
+      "key_points": [
+        "39.3% error reduction"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "A Proper ESP32 OS From Scratch",
+      "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-09T06:00:21+00:00",
+      "points": null,
+      "score": 6.0,
+      "id": "166eb08eb9303f798c91f01ebca5069f9c96ab3a",
+      "summary": "A Proper ESP32 OS From Scratch details building a full operating system for ESP32 microcontrollers.",
+      "detail": "Hackaday highlights the shift from simple firmware to complex OS designs as ESP32 hardware becomes more capable. The article follows JorgeGBeltre's implementation, illustrating challenges and benefits of a native OS on constrained devices.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/esp-os-featured.jpg",
+      "related": {}
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "huggingface blog",
+      "section": "ai-ml",
+      "published": "2026-12-09T00:00:00+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
+      "summary": "The recall‑eval benchmark suite evaluates whether an agent's memory can retrieve correct answers.",
+      "detail": "Recall‑eval, introduced in a Hugging Face blog post, provides tasks that test an agent's ability to store and later recall information needed to answer queries, aiming to quantify memory effectiveness in interactive AI systems.",
+      "key_points": [],
+      "tag": "Analysis",
+      "highlight": true,
+      "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+          "url": "https://arxiv.org/abs/2612.13444v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-08T16:11:16+00:00",
+          "points": null,
+          "score": 7.0,
+          "id": "870299afedd91cd89c0814faa827ec8a11aee027",
+          "summary": "DoZero introduces Portuguese text-embedding models of 1.5M, 7.5M and 37.5M parameters, trained from scratch with a two-stage distillation pipeline.",
+          "detail": "Each model uses a mixture-of-experts encoder and provides both a mean-pooled vector and 128‑dimensional token vectors for search via MaxSim. The first stage distills Qwen3‑Embedding‑8B on 800k decontaminated texts; the second stage trains on up to 690k synthetic query‑passage pairs with hard negatives and ColBERT distillation. On the MTEB‑BR benchmark, the 1.5M and 7.5M models achieve macro scores of 48.6 and 50.0 respectively when using the MaxSim view for eight search tasks.",
+          "key_points": [
+            "1.5M parameters",
+            "7.5M parameters",
+            "37.5M parameters"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+          "url": "https://arxiv.org/abs/2612.13645v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-08T18:28:55+00:00",
+          "points": null,
+          "score": 6.5,
+          "id": "ea4cb7b5f4e86af9c4e43199aa02ec8f4538ad1c",
+          "summary": "A Sparse Autoencoder‑based steering method manipulates VLA model weights at inference to amplify target concepts without extra data.",
+          "detail": "The approach operates directly on weight vectors, disentangling polysemantic features, and was evaluated on OpenVLA‑Libero10 for long‑horizon tasks. Compared to prompt‑based and prior weight‑space baselines, it reduces execution time by up to 1.42 seconds and boosts task success for the concept \"fast\" at certain steering strengths. This offers a data‑efficient interpretability tool for robot action models.",
+          "key_points": [
+            "0.5‑1.42 s faster",
+            "Improved success on LIBERO‑10"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+          "url": "https://arxiv.org/abs/2612.13673v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-08T18:53:15+00:00",
+          "points": null,
+          "score": 6.5,
+          "id": "ae2d00cb2061734ef71211493fb7ec145a490448",
+          "summary": "A rubric‑based evaluation shows LLM judges' scores predict final negotiation outcomes, cutting prediction error by 39.3% in the last interaction quartile.",
+          "detail": "The study tests whether outcome‑grounded scores from LLM judges align with actual decisions, using a theory‑grounded rubric applied at reply and trajectory levels. In negotiation scenarios, a strong reasoning judge's scores substantially improve held‑out outcome prediction, highlighting the potential of outcome‑based metrics over traditional human‑rater agreement.",
+          "key_points": [
+            "39.3% error reduction"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-09T00:00:00+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "26005cd2c688a9cce51f909d45a15746c6cbd7ac",
+          "summary": "The recall‑eval benchmark suite evaluates whether an agent's memory can retrieve correct answers.",
+          "detail": "Recall‑eval, introduced in a Hugging Face blog post, provides tasks that test an agent's ability to store and later recall information needed to answer queries, aiming to quantify memory effectiveness in interactive AI systems.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": true,
+          "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+          "related": {}
+        },
+        {
+          "title": "Local LLM development is here?",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-08T11:43:29+00:00",
+          "points": 433,
+          "score": 4.0,
+          "id": "1df66038322e2d1f0e221e1d5d805d3267b10c33",
+          "summary": "A Hacker News discussion notes the growing availability of tools for local large language model development.",
+          "detail": "Participants highlight recent open‑source releases and hardware‑compatible runtimes that enable developers to train, fine‑tune, and run LLMs entirely on personal machines, reducing reliance on cloud APIs.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
+          "related": {
+            "title": "LLM UI smells and how to avoid them",
+            "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+            "date": "2026-12-07",
+            "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5"
+          }
+        },
+        {
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-08T19:57:30+00:00",
+          "points": 422,
+          "score": 4.0,
+          "id": "c4d12c020c937e9fabf6b1e98d2ead4e0d290768",
+          "summary": "A Hacker News thread argues that restricting LLM use for cryptography research hampers security progress.",
+          "detail": "Commenters contend that access limitations impede the discovery of vulnerabilities and the development of robust cryptographic protocols, urging more open research practices despite potential misuse concerns.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "[$] Asymmetric cryptography is feeling the squeeze",
+            "url": "https://lwn.net/Articles/1110270/",
+            "date": "2026-12-01",
+            "id": "4c617f51af2755b4c124c96ba30aedff3df17afb"
+          }
+        },
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "source": "deepmind blog",
+          "section": "ai-ml",
+          "published": "2026-12-08T14:20:38+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "dae8af6d855396c032214894da485b404d65cd67",
+          "summary": "Nano Banana 3 adds precise creative control to image generation.",
+          "detail": "The DeepMind blog announces Nano Banana 3, a tool that lets users fine‑tune visual outputs with higher granularity, extending previous image‑generation capabilities. It targets creators needing detailed adjustments without requiring extensive model retraining.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+          "related": {}
+        },
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-08T18:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
+          "summary": "OpenAI uses Codex to coordinate a response to critical software vulnerabilities.",
+          "detail": "The OpenAI blog describes a workflow where Codex scans codebases, assesses risk across products, and runs defensive tests before patches are deployed, aiming to reduce exposure windows. This internal process is presented as a proactive security measure.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-08T20:06:21+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "7f54199f24ceec73f9bb1374f9def4cabc66910c",
+          "summary": "SPECTER3 provides embeddings for scientific literature search and patent retrieval.",
+          "detail": "According to the Hugging Face blog, SPECTER3 generates dense vector representations optimized for matching research papers and patents, improving relevance in large‑scale retrieval tasks compared with earlier SPECTER versions.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+          "related": {}
+        },
+        {
+          "title": "Model: GensPI/Vidu-S3",
+          "url": "https://huggingface.co/GensPI/Vidu-S3",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-02T06:08:10.000Z",
+          "points": 394,
+          "score": 1.5,
+          "id": "6345bdb0cad177fa2156879356741f3221a1f4f8",
+          "summary": "Model GensPI/Vidu-S3 generates video from images and has 394 likes on Hugging Face.",
+          "detail": "The model appears in the HF trending list, indicating community interest. It converts static pictures into short video clips, expanding the range of generative media applications.",
+          "key_points": [
+            "image-to-video",
+            "394 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/GensPI/Vidu-S3.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "A Proper ESP32 OS From Scratch",
+          "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-09T06:00:21+00:00",
+          "points": null,
+          "score": 6.0,
+          "id": "166eb08eb9303f798c91f01ebca5069f9c96ab3a",
+          "summary": "A Proper ESP32 OS From Scratch details building a full operating system for ESP32 microcontrollers.",
+          "detail": "Hackaday highlights the shift from simple firmware to complex OS designs as ESP32 hardware becomes more capable. The article follows JorgeGBeltre's implementation, illustrating challenges and benefits of a native OS on constrained devices.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/esp-os-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Tuesday",
+          "url": "https://lwn.net/Articles/1112286/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-08T14:28:19+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "3ab3ea5e3b73616217944cd3a153bbeedf90c89d",
+          "summary": "Security updates released for AlmaLinux, Debian, and Fedora covering numerous packages.",
+          "detail": "LWN lists updated components such as browsers, libraries, and server software across the three distributions. The patches address recent vulnerabilities, ensuring continued protection for users of these platforms.",
+          "key_points": [
+            "AlmaLinux",
+            "Debian",
+            "Fedora"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Wednesday",
+          "url": "https://lwn.net/Articles/1112672/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-09T14:31:53+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "2294b9ae5f10ffec26d0c5c2872439f28d364dc9",
+          "summary": "Debian and Fedora released security updates for dozens of packages including dbus, glibc, kernel, and many desktop components.",
+          "detail": "The updates cover core libraries, system utilities, and user applications across both distributions, aiming to patch known vulnerabilities. Administrators should apply the updates promptly to maintain system integrity.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] More debate around the hierarchical bandwidth server",
+          "url": "https://lwn.net/Articles/1110599/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-09T14:53:50+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "2bb06643ac9eea7c237266e6cd923ad6ba304b36",
+          "summary": "The hierarchical constant bandwidth server patch series for the Linux kernel has reached its seventh revision.",
+          "detail": "The series, authored by Yuri Andriaccio with contributions from Luca Abeni, seeks to simplify realtime scheduling configuration while preserving precise control. Ongoing discussion focuses on the user-visible interface, balancing clarity against fine-grained control.",
+          "key_points": [
+            "seventh revision"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+            "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+            "date": "2026-12-06",
+            "id": "a511b9d5688f23a3feecc94dd7542bf7f742871c"
+          }
+        },
+        {
+          "title": "Bluefin \"Dakotaraptor\" beta release",
+          "url": "https://lwn.net/Articles/1112290/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-08T14:59:35+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "01f377fce2eb17c12bd282daf757985c5837cf8a",
+          "summary": "Bluefin released the \"Dakotaraptor\" beta, a desktop distribution rebuilt from scratch after dropping its Fedora base.",
+          "detail": "The project now relies solely on Apache and CNCF projects, avoiding legacy distribution tooling. The beta aims to demonstrate a high‑quality, self‑sufficient desktop environment that pushes modern Linux capabilities.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Firefox 162.0 released",
+          "url": "https://lwn.net/Articles/1112323/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-08T19:13:12+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "7c85c989a11d34a0d3574cb67c96229577a2e757",
+          "summary": "Firefox version 162.0 was released, adding streaming uploads, declarative push notifications, and a --start-maximized flag.",
+          "detail": "The update also introduces a shortcut that copies the current tab's URL while automatically stripping tracking parameters. These changes enhance privacy and usability for end users.",
+          "key_points": [
+            "version 162.0"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-09T03:30:24+00:00",
+          "points": 559,
+          "score": 4.0,
+          "id": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+          "summary": "Anneal is a tool that enables formal verification of Rust programs using the Lean 4 proof assistant.",
+          "detail": "By translating Rust code into Lean 4, Anneal allows developers to prove functional correctness properties within a theorem‑proving environment, bridging systems programming and formal methods.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/248e331696ab07af311850bf00d2c2f1b91f6512e71eb93d7b3b02e9ceea2421/google/anneal",
+          "related": {}
+        },
+        {
+          "title": "Hierarchical Port Hypergraphs: Two Decades Toward a Unifying Structure for Declarative Languages",
+          "url": "https://arxiv.org/abs/2612.13324v1",
+          "source": "arXiv cs.PL",
+          "section": "cs-research",
+          "published": "2026-12-08T15:01:31+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "3bd05519ba312f2444983e82d20ec938a77f3fc9",
+          "summary": "The paper introduces LMNtal, a graph‑rewriting language that unifies diverse declarative language structures via port hypergraphs.",
+          "detail": "LMNtal integrates concepts from constraint‑based concurrency and CHR into a minimal relational model, representing computations as rewrites over port graphs. This provides a common foundation for expressing higher‑order terms and concurrent processes.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Can Bag Semantics Be Declarative?",
+            "url": "https://arxiv.org/abs/2612.10929v1",
+            "date": "2026-12-08",
+            "id": "025e7cba4b873e5693126e2a743957883608cf8c"
+          }
+        },
+        {
+          "title": "Optimizing Compression of OS Images",
+          "url": "https://arxiv.org/abs/2612.12894v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-08T10:35:35+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "41dce8f2701e7cb85101aa72cf501a30e2bbf13a",
+          "summary": "Study of OS image compression shows that chunk size and compression level jointly affect time, ratio, CPU and memory, evaluated on three operating system sizes with and without user data.",
+          "detail": "The work treats chunk size as the unit compressed at once and varies algorithmic compression levels, highlighting the need to balance throughput and storage savings. Results guide cloud VM backup strategies by quantifying trade‑offs.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
+          "url": "https://arxiv.org/abs/2612.12994v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-08T11:42:08+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "e016bffc20c688990d9d1c057f2289fb77a5a983",
+          "summary": "PDG introduces a compact single‑graph index that reuses one proximity graph for reverse‑k‑nearest neighbor searches across varying k, reducing memory and maintenance overhead.",
+          "detail": "By decoupling metric topology and leveraging power‑distance fields with a bounded monotonic radius compression scheme, PDG avoids materialized reverse‑neighbor lists. This enables faster high‑dimensional RkNN queries while keeping the index size low.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection",
+          "url": "https://arxiv.org/abs/2612.12989v1",
+          "source": "arXiv cs.AR",
+          "section": "cs-research",
+          "published": "2026-12-08T11:40:01+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "3a68a1fd6e87d9479ce12c53a68a90af9980b30d",
+          "summary": "PolyPUM adds dynamic selection of number representations to processing‑using‑DRAM, cutting arithmetic latency for loops with differing operation mixes.",
+          "detail": "The system evaluates loop characteristics at runtime to pick among multiple representations, handling trade‑offs in supported ops, parallelism, and conversion cost. This flexibility improves performance over static bit‑serial binary approaches.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "FlashM2L: A Parity-Ordered FP64 Tensor-Core Multipole-to-Local Operator That Runs the Black-Box FMM Above the FP64 Vector Peak",
+            "url": "https://arxiv.org/abs/2612.05388v1",
+            "date": "2026-12-04",
+            "id": "176c5c11946ebe6e54eaf1520be8ebe7cc11259b"
+          }
+        },
+        {
+          "title": "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks",
+          "url": "https://arxiv.org/abs/2612.13674v1",
+          "source": "arXiv cs.NI",
+          "section": "cs-research",
+          "published": "2026-12-08T18:53:55+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "220888172ff5031a3000c080e79bc06ecb2b490a",
+          "summary": "ORBIT schedules collaborative vision‑language model inference across solar‑powered LEO satellites, balancing battery, eclipse periods, and variable inter‑satellite links.",
+          "detail": "The approach profiles hardware to define a limited set of feasible model configurations and applies online Lyapunov optimization on two timescales to maintain long‑term operation despite power caps and link fluctuations.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 35271,
+          "score": 3.0,
+          "id": "c4764ac37ccdddc8e7717cba92f01f19c175907a",
+          "summary": "Context‑mode plugin reduces coding‑agent context size by filtering tool output, achieving 99% fewer bytes in the prompt.",
+          "detail": "Implemented as a local sandbox with SQLite FTS5 search, it works with multiple LLM agents (Claude Code, Codex, Gemini CLI, etc.) and sends no telemetry, improving prompt efficiency.",
+          "key_points": [
+            "99% fewer bytes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/6107ffec23b9d91a46abf1451ce0227c99b5403e689da8ac91ab16453b541d73/mksglu/context-mode",
+          "related": {}
+        },
+        {
+          "title": "DioxusLabs/dioxus",
+          "url": "https://github.com/DioxusLabs/dioxus",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 40080,
+          "score": 2.5,
+          "id": "0d5a3d618258a2deda2b22d52bd5a7b918b012d0",
+          "summary": "Dioxus is a Rust‑based full‑stack framework for building web, desktop, and mobile applications.",
+          "detail": "The library provides a unified component model and rendering pipeline, enabling developers to target multiple platforms from a single codebase while leveraging Rust's safety and performance.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/7e87fceaa49be869c9f1b6f6cae852c23af6b8dbaf71d596b2eccddf897de190/DioxusLabs/dioxus",
+          "related": {}
+        },
+        {
+          "title": "GeorgeXie2333/usque-app",
+          "url": "https://github.com/GeorgeXie2333/usque-app",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 768,
+          "score": 2.0,
+          "id": "e5e6d5c3fb7a43f2c18363cb8a1d803e810ca5b0",
+          "summary": "An unofficial Cloudflare WARP MASQUE client that runs on Windows, macOS, Linux, and Android, offering system‑level VPN, SOCKS5 and HTTP proxying with chain proxy and routing rule support.",
+          "detail": "The client implements the MASQUE protocol to tunnel traffic through Cloudflare's network, allowing users to replace traditional VPN services. It is written in Rust and can be integrated into existing network setups without additional hardware.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1316755412/650d341d-944c-4c18-8367-792b2c7ae03f",
+          "related": {}
+        },
+        {
+          "title": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 5933,
+          "score": 2.0,
+          "id": "00bd9b477b9dab7de08b0357071fbbb620411b72",
+          "summary": "A free, open‑source desktop AI studio for Windows and Linux that combines chat, image and video generation, plus a coding assistant, without requiring Docker, terminals, or cloud services.",
+          "detail": "The application bundles multiple AI models locally, providing an all‑in‑one interface for creative and programming tasks. Its zero‑dependency design simplifies installation and keeps data processing on the user’s machine.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227",
+          "related": {}
+        },
+        {
+          "title": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 9458,
+          "score": 2.0,
+          "id": "355f527f248d876707ee412b62926885fbde52d5",
+          "summary": "A bilingual guide that lists AI‑based side‑hustle ideas and practical steps for earning extra income using generative models and automation tools.",
+          "detail": "The repository includes both Chinese and English sections, covering topics such as content creation, prompt engineering services, and AI‑assisted consulting. It provides resource links and example workflows to help newcomers start quickly.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/ca42df3443cb317d177e36c1dc966c1ba999584c9253993965d81b20341a3457/XiaomingX/ai-money-maker-handbook",
+          "related": {}
+        },
+        {
+          "title": "block/buzz",
+          "url": "https://github.com/block/buzz",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 38026,
+          "score": 2.0,
+          "id": "53958cf51f47108fd46546bbf0f631ec745c1fb4",
+          "summary": "A Rust‑based platform designed for hive‑mind style communication, enabling distributed participants to share messages in a collective network.",
+          "detail": "The project focuses on low‑latency, peer‑to‑peer messaging and supports extensible plugins for custom protocols. It aims to facilitate collaborative environments where many users contribute to a shared conversation space.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/dc395a59d3e074e5f4934e9a856216a4ce357a40cad042517cb21b1585cdb9f9/block/buzz",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
