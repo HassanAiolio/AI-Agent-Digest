@@ -1,0 +1,739 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T17:07:23+00:00",
+  "stats": {
+    "fetched": 226,
+    "new_after_dedupe": 178,
+    "published": 28,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 11,
+      "supported": 11,
+      "dropped": 0,
+      "unverifiable": 2,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your AI agents finally learned to share better than they reason.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "LLMs improve by sharing, not reasoning",
+        "body": "**Sharing beats solo thinking:** A 4B recursive collective model raised its internal sharing metric to 0.86 and group accuracy to 0.80 after one generation. The experiment shows coordinated agents can outperform isolated ones.",
+        "why": "Team‑based inference can boost downstream tasks with minimal extra compute.",
+        "ids": [
+          "9fd829443de549e2e92256023daf4d0f81b64849"
+        ]
+      },
+      {
+        "kicker": "GPU memory",
+        "headline": "Hybrid HBM‑HBF GPUs keep more data on‑chip",
+        "body": "**Pack more into the package:** The KFC language and compiler let GPUs overlap compute and I/O on a new HBF tier that matches HBM bandwidth, so LLM serving can spill weights and KV caches beyond HBM limits. No hardware redesign needed.",
+        "why": "Larger model serving fits on existing GPUs, reducing cost.",
+        "ids": [
+          "5de10b325b974225fa4e148cb934ba2fce02c609"
+        ]
+      },
+      {
+        "kicker": "Formal verification",
+        "headline": "Lean code can hide bugs, audit reveals",
+        "body": "**Proofs aren’t proof:** Diffo audited 279 public Lean repositories and found that formally proved theorems can coexist with subtle bugs, pinpointing five minimal transfer‑failure patterns. The tool highlights where formal guarantees may be misleading.",
+        "why": "Helps you trust automated proofs before shipping critical code.",
+        "ids": [
+          "f4a23be1941da8be0e24008b9f866234ee1218e4"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Causal agents:** New framework lets non‑technical users ask cause‑effect questions to a conversational LLM.",
+        "id": "954ecee635b31637beb03230e4a457ef4bc225e3"
+      },
+      {
+        "text": "**EvoHint:** Jointly trains an agent with a hint generator that adapts to feedback.",
+        "id": "25571f3ec81d88594b4756cda01b2354dc93b1b2"
+      },
+      {
+        "text": "**LED clock:** ESP32 brain upgrades cheap multi‑color clock.",
+        "id": "c3e082c029cd9c0387bbf1239be1afb42434ed03"
+      },
+      {
+        "text": "**Kinome map:** AlphaFold predicts signaling pathways across six species.",
+        "id": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d"
+      },
+      {
+        "text": "**Battery life:** Meta podcast shares software tricks to extend AI glasses power.",
+        "id": "fd3f518af19edfdedddba010a430a463d4e48397"
+      }
+    ],
+    "number": {
+      "value": "0.86",
+      "label": "group sharing rate in recursive collective model",
+      "id": "9fd829443de549e2e92256023daf4d0f81b64849"
+    },
+    "sign_off": "Catch you tomorrow, and keep those agents sharing.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "05b5e3f0270a6695e67866865a08bcea4f90bf33",
+      "title": "Codeforces Round 1140 (Div. 3)",
+      "url": "https://codeforces.com/contests/2295",
+      "source": "Codeforces",
+      "starts": "2026-12-11T14:35:00+00:00",
+      "detail": "ICPC contest, 2.2h, starts Fri 11 Dec 14:35 UTC"
+    },
+    {
+      "id": "4cb976968c0c19d6ccb10c92d9a7222786bc825a",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2296",
+      "source": "Codeforces",
+      "starts": "2026-12-13T08:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 13 Dec 08:05 UTC"
+    },
+    {
+      "id": "8fd0854c1864a9fde30f4f065dac72903ffc8f35",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contests/2293",
+      "source": "Codeforces",
+      "starts": "2026-12-14T14:35:00+00:00",
+      "detail": "ICPC contest, 2.0h, starts Mon 14 Dec 14:35 UTC"
+    },
+    {
+      "id": "2e64f136aa7cf89cec00c652060170dd4de06ef2",
+      "title": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contests/2297",
+      "source": "Codeforces",
+      "starts": "2026-12-15T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Tue 15 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "url": "https://arxiv.org/abs/2612.15369v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-09T17:46:54+00:00",
+      "points": null,
+      "score": 9.5,
+      "id": "9fd829443de549e2e92256023daf4d0f81b64849",
+      "summary": "Rebuilding the Recursive Collective Intelligence chain with a 4B model shows sharing rises to 0.86 and group accuracy reaches 0.80 after one generation.",
+      "detail": "The experiment ran four generations in two independent lineages on a consumer GPU, totaling 7,326 runs. Sharing is measured by the proportion of runs where every private fact is stated, while accuracy is measured given a fixed number of facts. This demonstrates that iterative self‑training can improve both information sharing and reasoning without labeled answers.",
+      "key_points": [
+        "4B model",
+        "sharing 0.86",
+        "accuracy 0.80"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "url": "https://arxiv.org/abs/2612.15411v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-09T18:15:47+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "954ecee635b31637beb03230e4a457ef4bc225e3",
+      "summary": "A new framework combines causal inference with a conversational LLM agent to let non‑technical users ask intervention questions and receive cause‑effect based recommendations.",
+      "detail": "The system adds an inference layer that estimates how an intervention's effect varies across contexts and provides confidence‑qualified advice, while the agentic layer parses natural language queries, selects the appropriate analysis, and audits results. It was evaluated on a large public retail dataset with two markdown levers, highlighting the gap between predictive analytics and true causal decision support.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Verifying Distributed Systems with Self-Checking Workloads",
+      "url": "https://arxiv.org/abs/2612.15270v1",
+      "source": "arXiv cs.DC",
+      "section": "cs-research",
+      "published": "2026-12-09T16:37:49+00:00",
+      "points": null,
+      "score": 8.5,
+      "id": "5749505068502cd1a0f66470cf1b6095a1da1128",
+      "summary": "Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and network failures. While modern LLMs can write formal proofs with little human effort, f…",
+      "detail": "Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and network failures. While modern LLMs can write formal proofs with little human effort, formulating the right top-level theorems for complex systems remains challenging. We propose formulating correctness theorems for distributed systems using self-checking workloads (SCWs): executable programs that drive a system with client operations and assert end-to-end correctness properties, such as linearizability, on the results. Unlike traditional formal specifications, S…",
+      "key_points": [],
+      "tag": "",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+      "url": "https://arxiv.org/abs/2612.15347v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-09T17:32:16+00:00",
+      "points": null,
+      "score": 7.5,
+      "id": "25571f3ec81d88594b4756cda01b2354dc93b1b2",
+      "summary": "EvoHint jointly trains an agent and a learnable hint generator that adapts hints based on the agent's attempts and outcome feedback.",
+      "detail": "The hint generator maintains a persistent memory of effective hints and retrieves and refines them conditioned on the current agent rollout. Feedback from same‑task rollouts updates both the generator's policy and the memory, allowing guidance to evolve as the agent improves. Experiments cover reinforcement learning settings with and without on‑policy self‑distillation.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+      "url": "https://arxiv.org/abs/2612.15049v1",
+      "source": "arXiv cs.PL",
+      "section": "cs-research",
+      "published": "2026-12-09T14:21:07+00:00",
+      "points": null,
+      "score": 5.5,
+      "id": "5de10b325b974225fa4e148cb934ba2fce02c609",
+      "summary": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same …",
+      "detail": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same flash banks, one KV write can stall an entire weight scan for milliseconds. The serving runtime knows which bank a write will lock, while only the kernel knows which tiles it still needs from that bank and which it can read earlier. Meanwhile, GPU compilers keep HBF reads in HBM-tuned pipelines, where deep prefetching exhausts GPU miss tracking and independent consumers re-fetc…",
+      "key_points": [],
+      "tag": "",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "FlashM2L: A Parity-Ordered FP64 Tensor-Core Multipole-to-Local Operator That Runs the Black-Box FMM Above the FP64 Vector Peak",
+        "url": "https://arxiv.org/abs/2612.05388v1",
+        "date": "2026-12-04",
+        "id": "176c5c11946ebe6e54eaf1520be8ebe7cc11259b"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+          "url": "https://arxiv.org/abs/2612.15369v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-09T17:46:54+00:00",
+          "points": null,
+          "score": 9.5,
+          "id": "9fd829443de549e2e92256023daf4d0f81b64849",
+          "summary": "Rebuilding the Recursive Collective Intelligence chain with a 4B model shows sharing rises to 0.86 and group accuracy reaches 0.80 after one generation.",
+          "detail": "The experiment ran four generations in two independent lineages on a consumer GPU, totaling 7,326 runs. Sharing is measured by the proportion of runs where every private fact is stated, while accuracy is measured given a fixed number of facts. This demonstrates that iterative self‑training can improve both information sharing and reasoning without labeled answers.",
+          "key_points": [
+            "4B model",
+            "sharing 0.86",
+            "accuracy 0.80"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+          "url": "https://arxiv.org/abs/2612.15411v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-09T18:15:47+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "954ecee635b31637beb03230e4a457ef4bc225e3",
+          "summary": "A new framework combines causal inference with a conversational LLM agent to let non‑technical users ask intervention questions and receive cause‑effect based recommendations.",
+          "detail": "The system adds an inference layer that estimates how an intervention's effect varies across contexts and provides confidence‑qualified advice, while the agentic layer parses natural language queries, selects the appropriate analysis, and audits results. It was evaluated on a large public retail dataset with two markdown levers, highlighting the gap between predictive analytics and true causal decision support.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+          "url": "https://arxiv.org/abs/2612.15347v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-09T17:32:16+00:00",
+          "points": null,
+          "score": 7.5,
+          "id": "25571f3ec81d88594b4756cda01b2354dc93b1b2",
+          "summary": "EvoHint jointly trains an agent and a learnable hint generator that adapts hints based on the agent's attempts and outcome feedback.",
+          "detail": "The hint generator maintains a persistent memory of effective hints and retrieves and refines them conditioned on the current agent rollout. Feedback from same‑task rollouts updates both the generator's policy and the memory, allowing guidance to evolve as the agent improves. Experiments cover reinforcement learning settings with and without on‑policy self‑distillation.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-10T09:18:08+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "2a964702e794a8be1895eac35ac180cd2348a0c7",
+          "summary": "QVAC TranscribePsy2 delivers more accurate multilingual speech recognition by moving processing from phone to GPU.",
+          "detail": "The update leverages GPU acceleration to improve transcription quality across multiple languages, reducing latency and increasing scalability compared to previous phone‑based pipelines. This advancement is part of the QVAC suite aimed at high‑performance speech applications.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+          "related": {}
+        },
+        {
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "source": "deepmind blog",
+          "section": "ai-ml",
+          "published": "2026-12-10T13:59:25+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+          "summary": "AlphaFold Kinome maps cellular signaling pathways across six species using predicted 3D protein structures.",
+          "detail": "By applying AlphaFold's structure predictions, the project identifies kinase interactions that underlie signal transduction, providing a cross‑species view of the kinome. This resource supports research into drug targets and evolutionary biology.",
+          "key_points": [
+            "six species"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
+          "related": {}
+        },
+        {
+          "title": "Battery Life Engineering for AI Glasses",
+          "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-09T18:45:05+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "fd3f518af19edfdedddba010a430a463d4e48397",
+          "summary": "The Meta Tech Podcast episode explores software strategies for extending battery life in AI glasses and establishing reliable power metrics.",
+          "detail": "Hosts discuss methods for measuring power consumption, optimizing inference workloads, and balancing performance with ultra‑narrow battery constraints. The conversation highlights engineering trade‑offs unique to wearable AI devices.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Tech-Podcast-87-Battery-Life-Engineering-for-AI-Glasses-1.png",
+          "related": {}
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-10T14:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
+          "summary": "OpenAI posted a Human Rights Day guide with steps for defenders to secure accounts, manage data, and report AI‑related concerns.",
+          "detail": "The resource list is aimed at NGOs and activists using AI tools, offering practical security advice and a channel for reporting misuse. It does not announce new features or policy changes, but consolidates existing best practices.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-09T16:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "cb517d005a3843494079baa49b6d82d91621f321",
+          "summary": "Mazda and OpenAI are testing AI agents called Astra in simulations to evaluate crash components and aerodynamic designs.",
+          "detail": "The collaboration uses virtual environments to iterate design concepts faster than physical prototyping. Results are intended to inform future vehicle engineering research, though no performance metrics are disclosed.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-10T15:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
+          "summary": "OpenAI pledged up to $100 million in loans to the Housing Accelerator Fund to unblock stalled San Francisco housing projects.",
+          "detail": "The funding is structured as loans rather than equity, targeting developers facing financing gaps. The initiative aims to accelerate construction timelines without directly investing equity in the projects.",
+          "key_points": [
+            "$100 million loans"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Accelerating Color’s beta development with open models",
+          "url": "https://huggingface.co/blog/color-speech",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-10T00:00:00+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "f213d469e56914e67e9fca0f1edeb6e7c02f27c5",
+          "summary": "Hugging Face announced a beta effort to speed up Color’s development using open‑source models.",
+          "detail": "The post highlights collaboration between the Color project and the broader open‑model ecosystem, but provides no specific performance numbers or release dates.",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Cheap LED Clock Fixed by New ESP32 Brain",
+          "url": "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-10T06:00:48+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "c3e082c029cd9c0387bbf1239be1afb42434ed03",
+          "summary": "Hackaday detailed a cheap multi‑color LED clock that was upgraded with a new ESP32‑based controller.",
+          "detail": "The redesign replaces the original microcontroller, improving reliability while keeping the low‑cost aesthetic. The article notes the clock’s visual appeal but does not quantify power savings or cost reduction.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/Lets-make-this-cheap-Wi-Fi-clock-awesome-11-59-screenshot-banner.png",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Thursday",
+          "url": "https://lwn.net/Articles/1112853/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-10T14:17:13+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "782e4714a35f2cb897708ea9ae5230abb92a06db",
+          "summary": "LWN listed Thursday’s security updates across several Linux distributions, covering dozens of packages.",
+          "detail": "Updates include kernel patches, library fixes, and application security revisions for AlmaLinux, Debian, Fedora, Mageia, Slackware, SUSE, and Ubuntu. The bulletin serves as a reminder for administrators to apply the patches promptly.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] Progress in the slow removal of high memory",
+          "url": "https://lwn.net/Articles/1111617/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-10T15:17:05+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "cee4318db08c4480ea2fd64187135bdea710505c",
+          "summary": "The Linux kernel’s high‑memory abstraction, an outdated feature that adds complexity without benefit, is slated for removal in a multi‑year effort that is expected to accelerate now.",
+          "detail": "High memory was introduced when physical address space exceeded 32 bits, but modern systems have ample address space, making the abstraction unnecessary. Its removal will simplify memory management code and reduce maintenance burden. The project will span several years, similar to the big kernel lock removal, but developers anticipate a faster pace due to recent interest. No immediate timeline or version target was given.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+            "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+            "date": "2026-12-06",
+            "id": "a511b9d5688f23a3feecc94dd7542bf7f742871c"
+          }
+        },
+        {
+          "title": "[$] LWN.net Weekly Edition for December 10, 2026",
+          "url": "https://lwn.net/Articles/1111140/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-10T00:10:15+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "ddfa881cd1232f2e7bb572e7e683506dfb061aeb",
+          "summary": "Inside this week's LWN.net Weekly Edition: Front : Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii. Briefs : Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; …",
+          "detail": "Inside this week's LWN.net Weekly Edition: Front : Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii. Briefs : Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
+          "url": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-10T09:00:19+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "5709284f87cd7bd9c638a204a136449b0823085f",
+          "summary": "Back in the old days of model rocketry, the most advanced piece of tech you might cram into the nosecone of your build would be a camera — and if …read more",
+          "detail": "Back in the old days of model rocketry, the most advanced piece of tech you might cram into the nosecone of your build would be a camera — and if …read more",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/astronav_feat.jpg",
+          "related": {}
+        },
+        {
+          "title": "Faradaic Printer Extrudes, Electroplates",
+          "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-10T11:19:41+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "78711bfda9a84c9cf38ba1b03aa1b36145c06651",
+          "summary": "[Johnson Che] is working on one of the wildest 3D printers that we’ve seen. Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrolyte dispenser, and an …read more",
+          "detail": "[Johnson Che] is working on one of the wildest 3D printers that we’ve seen. Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrolyte dispenser, and an …read more",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/single-layer.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "Verifying Distributed Systems with Self-Checking Workloads",
+          "url": "https://arxiv.org/abs/2612.15270v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-09T16:37:49+00:00",
+          "points": null,
+          "score": 8.5,
+          "id": "5749505068502cd1a0f66470cf1b6095a1da1128",
+          "summary": "Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and network failures. While modern LLMs can write formal proofs with little human effort, f…",
+          "detail": "Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and network failures. While modern LLMs can write formal proofs with little human effort, formulating the right top-level theorems for complex systems remains challenging. We propose formulating correctness theorems for distributed systems using self-checking workloads (SCWs): executable programs that drive a system with client operations and assert end-to-end correctness properties, such as linearizability, on the results. Unlike traditional formal specifications, S…",
+          "key_points": [],
+          "tag": "",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+          "url": "https://arxiv.org/abs/2612.15049v1",
+          "source": "arXiv cs.PL",
+          "section": "cs-research",
+          "published": "2026-12-09T14:21:07+00:00",
+          "points": null,
+          "score": 5.5,
+          "id": "5de10b325b974225fa4e148cb934ba2fce02c609",
+          "summary": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same …",
+          "detail": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same flash banks, one KV write can stall an entire weight scan for milliseconds. The serving runtime knows which bank a write will lock, while only the kernel knows which tiles it still needs from that bank and which it can read earlier. Meanwhile, GPU compilers keep HBF reads in HBM-tuned pipelines, where deep prefetching exhausts GPU miss tracking and independent consumers re-fetc…",
+          "key_points": [],
+          "tag": "",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "FlashM2L: A Parity-Ordered FP64 Tensor-Core Multipole-to-Local Operator That Runs the Black-Box FMM Above the FP64 Vector Peak",
+            "url": "https://arxiv.org/abs/2612.05388v1",
+            "date": "2026-12-04",
+            "id": "176c5c11946ebe6e54eaf1520be8ebe7cc11259b"
+          }
+        },
+        {
+          "title": "Diffo: Differential Auditing of Formalizations of Code",
+          "url": "https://arxiv.org/abs/2612.15219v1",
+          "source": "arXiv cs.SE",
+          "section": "cs-research",
+          "published": "2026-12-09T16:06:50+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "f4a23be1941da8be0e24008b9f866234ee1218e4",
+          "summary": "Diffo audits Lean formalizations, showing that proved theorems can coexist with bugs and identifying five minimal reasons for transfer failures across 279 public Lean repositories.",
+          "detail": "The work defines three conditions under which theorems guarantee model‑original consistency, mechanizes the reasoning in Lean, and surveys existing repositories to illustrate how often transfer gaps appear.",
+          "key_points": [
+            "279 public Lean repositories"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training",
+          "url": "https://arxiv.org/abs/2612.15211v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-09T16:01:47+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "113efe5bf1b06471db08906d8cbbcbc8ab19246d",
+          "summary": "Dynamic-USP introduces a deterministic three‑stage scheduler for variable‑length multimodal DiT training that runs in the dataloader prefetch without any decision broadcasts or kernel modifications.",
+          "detail": "The scheduler leverages a calibrated white‑box cost engine to predict step time and memory, navigating the trade‑off between equal‑rank compute time, bounded memory, and minimal communication in the presence of Expert Parallelism.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core",
+          "url": "https://arxiv.org/abs/2612.15415v1",
+          "source": "arXiv cs.OS",
+          "section": "cs-research",
+          "published": "2026-12-09T18:19:43+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "9d0f6575f25792dffd68d1ec32b849997a439732",
+          "summary": "Gluttony extends the Hubris single‑core microkernel to a multikernel that retains synchronous IPC semantics while exploiting a second core for performance.",
+          "detail": "The approach adds lightweight ghost tasks to manage cross‑core execution without altering the kernel's lock‑based design, preserving existing application assumptions and enabling higher throughput on multicore embedded processors.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio",
+          "url": "https://arxiv.org/abs/2612.15109v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-09T15:04:18+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "c94a49cacf52b72413cea43f6c1a879b86a97243",
+          "summary": "Poppins compresses LLM checkpoints losslessly and decompresses them on‑GPU, cutting serverless cold‑start latency by 1.59× on average versus existing baselines.",
+          "detail": "The system uses a page‑aligned split‑plane format and a multi‑tier loading pipeline that keeps checkpoints compressed across storage, host memory, and RDMA, turning fewer transferred bytes into faster weight loading.",
+          "key_points": [
+            "1.59× average speedup"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "Ar9av/obsidian-wiki",
+          "url": "https://github.com/Ar9av/obsidian-wiki",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 3911,
+          "score": 2.5,
+          "id": "acbc607ecf1d319f83f1899c238e3b84ae2d5e58",
+          "summary": "obsidian-wiki is a Python framework that lets AI agents build and maintain a digital brain using an Obsidian wiki as a memory system.",
+          "detail": "The repository provides tools for agents to store, retrieve, and update knowledge in a structured wiki format, facilitating long‑term memory and reasoning across sessions.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/2d9c7adeaae5570ea2e0e7c032b9f3054cee355bf7120a8ac5f3869d44db4ea6/Ar9av/obsidian-wiki",
+          "related": {}
+        },
+        {
+          "title": "simplefoc/Arduino-FOC",
+          "url": "https://github.com/simplefoc/Arduino-FOC",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 3207,
+          "score": 2.5,
+          "id": "5a67ba42cb6028d89769ab7c5c54882a8283e717",
+          "summary": "Arduino‑FOC is a C++ library implementing field‑oriented control for BLDC and stepper motors on Arduino platforms.",
+          "detail": "The library abstracts motor control algorithms, offering functions for angle, speed, and torque control, and is designed for easy integration with typical Arduino hardware.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/173681491/717e1b00-8c9f-11ea-83f4-513489af9d3b",
+          "related": {}
+        },
+        {
+          "title": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 4297,
+          "score": 2.5,
+          "id": "5a38c81d0fbc2d61a12568f42d236f34d4a6a019",
+          "summary": "gpui is an open-source UI framework for Rust that runs on the GPU and supports both immediate and retained rendering modes.",
+          "detail": "The framework aims to leverage GPU acceleration for smoother UI performance while offering flexibility in how UI elements are managed. It targets developers who need high‑performance graphics in Rust applications. The project is currently trending on GitHub, indicating community interest.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/95ac94dc14bff34b64a979b62e0ef32940b5a26fa8918775f896c0eda3aae92e/zed-industries/gpui",
+          "related": {}
+        },
+        {
+          "title": "LingCore/WinShun",
+          "url": "https://github.com/LingCore/WinShun",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 1765,
+          "score": 2.0,
+          "id": "352593ba6f6213c0953eaf163049261e23a74195",
+          "summary": "WinShun is a free, open‑source Windows launcher that provides rapid pinyin file search, full‑text document search, clipboard history, and an AI assistant.",
+          "detail": "It replaces the built‑in Win+V clipboard history and adds features like task‑bar and dialog search, plus plugin support. The tool is positioned as an alternative to Listary, targeting users who prefer Chinese input methods and integrated AI assistance.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/c64ad5c910dcd60255137a86406f76ba2c992d172aa9995dad2c582e871a047e/LingCore/WinShun",
+          "related": {}
+        },
+        {
+          "title": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 2886,
+          "score": 2.0,
+          "id": "0110eaacb423d71429a314f085eab6eb4372f975",
+          "summary": "MiniMax‑Code is a repository focused on implementing AI algorithms that operate under strict computational cost and attention limits.",
+          "detail": "The project explores how to balance intelligence with resource constraints, which is relevant for edge devices and real‑time applications. It provides code examples and benchmarks to illustrate trade‑offs between performance and model size.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/74e353f7f28ffe63d41bec51020b158802fecc4c146bc00df789f8e52d52788d/MiniMax-AI/minimax-code",
+          "related": {}
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 270052,
+          "score": 2.0,
+          "id": "930dd1342c71cfa2fa9008eac30a767a3b58b981",
+          "summary": "hermes‑agent is an open‑source software agent designed to learn and expand its capabilities alongside the user.",
+          "detail": "The agent integrates with various tools and services, adapting its behavior based on interaction history. It aims to provide a personalized, evolving assistant for developers and power users, and is currently gaining attention on GitHub.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/cae14477bc6f8a7e69f6ed50396e033a779b96530886c5e970b6d7b388c5cd09/NousResearch/hermes-agent",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
