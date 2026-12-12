@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T17:09:54+00:00",
+  "stats": {
+    "fetched": 134,
+    "new_after_dedupe": 80,
+    "published": 18,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 13,
+      "supported": 13,
+      "dropped": 0,
+      "unverifiable": 0,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. The AI hype train finally stopped for a standards update and a new model launch.",
+    "stories": [
+      {
+        "kicker": "Embedded",
+        "headline": "RISC‑V manuals become ISO standard",
+        "body": "**Standard‑setters finally codify RISC‑V:** the ISA manuals are now ISO/IEC 26791. That means toolchains can reference an official spec without footnotes.",
+        "why": "Your low‑level code now targets a globally recognized spec.",
+        "ids": [
+          "1190efacf424055bd1c683a3adc71f745b49a957"
+        ]
+      },
+      {
+        "kicker": "AI & ML",
+        "headline": "OpenAI rolls out GPT‑6.3 Astra",
+        "body": "**Astra powers the toughest workloads:** OpenAI unveiled GPT‑6.3 Astra, its latest flagship model aimed at demanding tasks. No performance numbers yet, but the name hints at a bigger engine.",
+        "why": "If you build heavy inference pipelines, you’ll soon have a new baseline.",
+        "ids": [
+          "a0beaac744c1327e27b2e9149ce11e6fe3f5764e"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "Pi Zero W adds ESP‑Now support",
+        "body": "**Zero latency, zero surprise:** Raspberry Pi Zero W now speaks ESP‑Now, Espressif’s low‑latency packet protocol. You can now do mesh‑like comms without extra hardware.",
+        "why": "Edge projects get cheap, fast wireless links without a separate radio.",
+        "ids": [
+          "22aff679e4b113646bd5ce3406fabb4446b3fa41"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Pen testing bot:** ARTEX automates AI‑driven vulnerability scans.",
+        "id": "315b1944e606573bcfddc93f2d85ca86803ceef1"
+      },
+      {
+        "text": "**Huge model framework:** Megatron‑LM scales training of giant generative models.",
+        "id": "502fb71964374a8a4e4c73bed1ff0a5f2872b9d3"
+      },
+      {
+        "text": "**Edge ML library:** LiteRT brings high‑performance inference to on‑device apps.",
+        "id": "1866d361e05e83ae51d47db0558d196374f43ad0"
+      },
+      {
+        "text": "**Microbenchmark tool:** google/benchmark simplifies C++ performance testing.",
+        "id": "c909eb19ca09613846afb8305fddb8e45401d752"
+      }
+    ],
+    "number": {
+      "value": "3B",
+      "label": "parameter count of Nanbeige4.3 model",
+      "id": "4895bb8bd793da99511df97555f64cd5d3485d12"
+    },
+    "sign_off": "Catch you tomorrow, code wizard.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "4cb976968c0c19d6ccb10c92d9a7222786bc825a",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2296",
+      "source": "Codeforces",
+      "starts": "2026-12-13T08:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 13 Dec 08:05 UTC"
+    },
+    {
+      "id": "8fd0854c1864a9fde30f4f065dac72903ffc8f35",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contests/2293",
+      "source": "Codeforces",
+      "starts": "2026-12-14T14:35:00+00:00",
+      "detail": "ICPC contest, 2.0h, starts Mon 14 Dec 14:35 UTC"
+    },
+    {
+      "id": "2e64f136aa7cf89cec00c652060170dd4de06ef2",
+      "title": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contests/2297",
+      "source": "Codeforces",
+      "starts": "2026-12-15T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Tue 15 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-11T17:12:56+00:00",
+      "points": 220,
+      "score": 8.0,
+      "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
+      "summary": "A new study explores using evolution strategies to fine‑tune large language models at scale, offering an alternative to reinforcement learning approaches.",
+      "detail": "The work demonstrates that gradient‑free optimization can match or exceed RL‑based methods on several downstream tasks while reducing compute overhead. It includes experiments on models up to billions of parameters and discusses stability improvements. The authors release code for reproducibility.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "related": {}
+    },
+    {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "source": "Hacker News",
+      "section": "embedded",
+      "published": "2026-12-11T18:23:01+00:00",
+      "points": 108,
+      "score": 4.0,
+      "id": "1190efacf424055bd1c683a3adc71f745b49a957",
+      "summary": "The RISC‑V ISA manuals have been officially ratified as ISO/IEC 26791 international standards.",
+      "detail": "The standardization formalizes the instruction set architecture, making it easier for toolchains and hardware vendors to reference a globally recognized specification. This move may improve compatibility across implementations and supports broader industry adoption.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp",
+      "related": {}
+    },
+    {
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 38819,
+      "score": 3.0,
+      "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
+      "summary": "ARTEX is an AI autonomous penetration testing system that is self‑hosted, model‑agnostic, and provides evidence‑backed findings, continuing the Autumn‑27/ARTEX project under an AGPL‑3.0 license.",
+      "detail": "The project is community‑driven and aims to automate security testing without tying to a specific model. It builds on prior open‑source work and emphasizes reproducible evidence for each finding. The AGPL‑3.0 license requires source distribution for any network‑served modifications.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/b9afbbc5aa03544979d1748db3b39b965fa6a4e3bbf9d1b0caa759f4ad678c0c/BaaRai/ARTEX",
+      "related": {}
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "openai blog",
+      "section": "ai-ml",
+      "published": "2026-12-11T19:00:00+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+      "summary": "OpenAI announced GPT‑6.3 Astra, the latest flagship model aimed at the most demanding workloads.",
+      "detail": "The brief release note provides no technical specifications, performance numbers, or pricing. It positions Astra as a successor to prior GPT‑6.x models, implying incremental improvements. Interested users will need to await further documentation or API access details.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "related": {}
+    },
+    {
+      "title": "Raspberry Pi Zero W Now Speaks ESPNow",
+      "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-12T15:00:13+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "22aff679e4b113646bd5ce3406fabb4446b3fa41",
+      "summary": "Raspberry Pi Zero W now supports Espressif’s ESP‑Now protocol for low‑latency packet communication.",
+      "detail": "The addition enables the Zero W to send and receive ESP‑Now frames, extending its use in mesh networks and IoT projects that previously relied on ESP32 hardware. It leverages the Pi’s Wi‑Fi radio without extra components.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2016/04/mqtt.jpg",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-11T17:12:56+00:00",
+          "points": 220,
+          "score": 8.0,
+          "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
+          "summary": "A new study explores using evolution strategies to fine‑tune large language models at scale, offering an alternative to reinforcement learning approaches.",
+          "detail": "The work demonstrates that gradient‑free optimization can match or exceed RL‑based methods on several downstream tasks while reducing compute overhead. It includes experiments on models up to billions of parameters and discusses stability improvements. The authors release code for reproducibility.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "related": {}
+        },
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-11T19:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+          "summary": "OpenAI announced GPT‑6.3 Astra, the latest flagship model aimed at the most demanding workloads.",
+          "detail": "The brief release note provides no technical specifications, performance numbers, or pricing. It positions Astra as a successor to prior GPT‑6.x models, implying incremental improvements. Interested users will need to await further documentation or API access details.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+          "related": {}
+        },
+        {
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "Anthropic",
+          "section": "ai-ml",
+          "published": null,
+          "points": null,
+          "score": 3.0,
+          "id": "53dcdd769bcd6b03abce921da31663c249417466",
+          "summary": "Anthropic updated its alignment and AI R&D risk assessments following the August Risk Report.",
+          "detail": "The update revises risk scores and mitigation strategies based on recent experiments and external feedback. It does not disclose new quantitative metrics, focusing instead on policy changes and future research directions. The announcement signals ongoing commitment to safety governance.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+          "related": {}
+        },
+        {
+          "title": "Model: ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-11T04:24:00.000Z",
+          "points": 377,
+          "score": 1.5,
+          "id": "e1a81779045a091b4219bade613633a3c002b009",
+          "summary": "The ACE-Music V1‑Flash model for text‑to‑audio generation has been downloaded 1,251 times and received 377 likes on Hugging Face.",
+          "detail": "ACE-Music/ACE-Music-V1-Flash is a lightweight model designed for fast inference on consumer hardware. It supports converting short textual prompts into melodic audio clips. The community feedback suggests moderate interest, though no benchmark results are provided.",
+          "key_points": [
+            "1,251 downloads",
+            "377 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png",
+          "related": {}
+        },
+        {
+          "title": "Model: Nanbeige/Nanbeige4.3-3B",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-08T01:40:01.000Z",
+          "points": 1185,
+          "score": 1.5,
+          "id": "4895bb8bd793da99511df97555f64cd5d3485d12",
+          "summary": "Nanbeige4.3‑3B, a 3‑billion‑parameter text‑generation model, has been downloaded 8,899 times and liked 1,185 times on Hugging Face.",
+          "detail": "The model targets general‑purpose language generation with a focus on efficiency. It is released under a permissive license, enabling fine‑tuning for downstream tasks. Popularity metrics indicate strong community adoption relative to similar sized models.",
+          "key_points": [
+            "8,899 downloads",
+            "1,185 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Nanbeige/Nanbeige4.3-3B.png",
+          "related": {}
+        },
+        {
+          "title": "Model: ideogram-ai/Ideogram-4.6-dev",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-01T19:10:20.000Z",
+          "points": 883,
+          "score": 1.5,
+          "id": "4da6176eedd36bc23626a33850f67ae7d7b82ca5",
+          "summary": "Ideogram‑4.6‑dev, an image‑to‑image generation model, has been downloaded 5,285 times and received 883 likes on Hugging Face.",
+          "detail": "Ideogram‑4.6‑dev is a development version aimed at improving visual coherence and style transfer capabilities. It is intended for experimental use, with ongoing updates planned. The download and like counts reflect growing interest among creators and researchers.",
+          "key_points": [
+            "5,285 downloads",
+            "883 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+          "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-11T18:23:01+00:00",
+          "points": 108,
+          "score": 4.0,
+          "id": "1190efacf424055bd1c683a3adc71f745b49a957",
+          "summary": "The RISC‑V ISA manuals have been officially ratified as ISO/IEC 26791 international standards.",
+          "detail": "The standardization formalizes the instruction set architecture, making it easier for toolchains and hardware vendors to reference a globally recognized specification. This move may improve compatibility across implementations and supports broader industry adoption.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp",
+          "related": {}
+        },
+        {
+          "title": "Raspberry Pi Zero W Now Speaks ESPNow",
+          "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-12T15:00:13+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "22aff679e4b113646bd5ce3406fabb4446b3fa41",
+          "summary": "Raspberry Pi Zero W now supports Espressif’s ESP‑Now protocol for low‑latency packet communication.",
+          "detail": "The addition enables the Zero W to send and receive ESP‑Now frames, extending its use in mesh networks and IoT projects that previously relied on ESP32 hardware. It leverages the Pi’s Wi‑Fi radio without extra components.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2016/04/mqtt.jpg",
+          "related": {}
+        },
+        {
+          "title": "The MCA Card You Always Wanted",
+          "url": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-11T21:00:12+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "43a15dd2500b965557a92364502f5c59a44a091c",
+          "summary": "A new microcontroller development board dubbed “MCA Card” offers desktop‑class performance at a low cost.",
+          "detail": "The board integrates a high‑performance MCU, memory, and peripherals on a compact form factor, aiming to replace older single‑board computers. It targets hobbyists and engineers needing powerful compute in a small package.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "A Dreamy Underwater World, in a 97 kB HTML File",
+          "url": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-12T12:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "61915242d19de08b164bf43df56b3e6f60adf026",
+          "summary": "Noniv’s “Abyssal Garden” renders an interactive underwater scene within a 97 kB HTML file.",
+          "detail": "The demo demonstrates that complex graphics and animation can be delivered without external assets or installations, relying solely on HTML, CSS, and JavaScript. It showcases extreme file‑size optimization for web art.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg",
+          "related": {}
+        },
+        {
+          "title": "An App Store for a Phone that Doesn’t Exist",
+          "url": "https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-12T03:00:38+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "d72857179689816c4a055bb2f4d2573186e1dda2",
+          "summary": "A conceptual app store has been built for a non‑existent phone platform.",
+          "detail": "The project explores UI/UX design and distribution mechanics without hardware constraints, serving as a sandbox for developers to prototype app ecosystems. It highlights challenges in packaging and metadata handling.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
+          "url": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-12T06:00:08+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "21cc1e1e8b0f9cab0ae17cfdf1de136827884dba",
+          "summary": "Security researchers demonstrated an over‑the‑air exploit that hijacks Baofeng DM‑32 radios, displaying “PWND” on the screen.",
+          "detail": "The attack manipulates the radio’s firmware via its RF front‑end, causing unauthorized LED flashing and transmitter activation. It underscores the need for firmware authentication on inexpensive communication devices.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 38819,
+          "score": 3.0,
+          "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
+          "summary": "ARTEX is an AI autonomous penetration testing system that is self‑hosted, model‑agnostic, and provides evidence‑backed findings, continuing the Autumn‑27/ARTEX project under an AGPL‑3.0 license.",
+          "detail": "The project is community‑driven and aims to automate security testing without tying to a specific model. It builds on prior open‑source work and emphasizes reproducible evidence for each finding. The AGPL‑3.0 license requires source distribution for any network‑served modifications.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/b9afbbc5aa03544979d1748db3b39b965fa6a4e3bbf9d1b0caa759f4ad678c0c/BaaRai/ARTEX",
+          "related": {}
+        },
+        {
+          "title": "NVIDIA/Megatron-LM",
+          "url": "https://github.com/NVIDIA/Megatron-LM",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 18702,
+          "score": 2.5,
+          "id": "502fb71964374a8a4e4c73bed1ff0a5f2872b9d3",
+          "summary": "Megatron‑LM is a framework for distributed pre‑training and post‑training of large generative AI models.",
+          "detail": "It supports scaling model training across many GPUs and nodes, handling model parallelism and data parallelism. The library is written in Python and targets researchers needing to train multi‑billion‑parameter models efficiently.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/bcf9a75139b462372600786f292e803e69d6897b778b5294eb9e1227a2d75d09/NVIDIA/Megatron-LM",
+          "related": {}
+        },
+        {
+          "title": "google-ai-edge/LiteRT",
+          "url": "https://github.com/google-ai-edge/LiteRT",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 3676,
+          "score": 2.5,
+          "id": "1866d361e05e83ae51d47db0558d196374f43ad0",
+          "summary": "LiteRT is Google's on‑device framework for high‑performance ML and generative AI deployment on edge platforms, succeeding TensorFlow Lite.",
+          "detail": "LiteRT focuses on efficient model conversion, a lightweight runtime, and runtime optimizations tailored for constrained hardware. It aims to improve inference speed and reduce memory usage compared to its predecessor, supporting a broader range of edge devices.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/3fde084489c8ca419e5e80c3d26c71db4f55c775f4bb44bf61a71895621aa45c/google-ai-edge/LiteRT",
+          "related": {}
+        },
+        {
+          "title": "google/benchmark",
+          "url": "https://github.com/google/benchmark",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 10565,
+          "score": 2.5,
+          "id": "c909eb19ca09613846afb8305fddb8e45401d752",
+          "summary": "google/benchmark provides a microbenchmark support library for C++ code.",
+          "detail": "The library offers utilities to measure execution time, CPU cycles, and other performance metrics, facilitating fine‑grained performance analysis. It integrates with testing frameworks and can be used to compare algorithmic variations.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/57a6fc247c92237f5557fd5ee4dde17a8a0592ddaabda9d1a0403d7fff26b8cb/google/benchmark",
+          "related": {}
+        },
+        {
+          "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 2166,
+          "score": 2.0,
+          "id": "e4eed50166682dc988a6da75bd0ae1cda21006ee",
+          "summary": "PathOfBuilding‑PoE2 is a community repository for the Path of Building tool supporting Path of Exile 2.",
+          "detail": "The project continues development of the popular character planning tool, adapting it for the upcoming sequel. It includes updated data files and UI improvements to reflect new game mechanics.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/d55d5df54fea20337a6c606be01a946473d64e9d0fc27dfecdf4a3eed1ce02b5/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "related": {}
+        },
+        {
+          "title": "ROCm/rocm-systems",
+          "url": "https://github.com/ROCm/rocm-systems",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 592,
+          "score": 2.0,
+          "id": "ea96adffe93e64f705760b20b197369fc5435a2f",
+          "summary": "rocm-systems is a super‑repository aggregating ROCm system projects.",
+          "detail": "It centralizes source code for various ROCm components, simplifying builds and contributions across AMD's open‑source GPU compute stack. The repo serves as a single entry point for developers targeting ROCm platforms.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/ed5db60f8dbb1c53fe54397377647ad3d42169338d61b81efb897adb891fb1b8/ROCm/rocm-systems",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
