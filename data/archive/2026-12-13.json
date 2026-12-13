@@ -1,0 +1,494 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T16:25:12+00:00",
+  "stats": {
+    "fetched": 123,
+    "new_after_dedupe": 79,
+    "published": 15,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 15,
+      "supported": 15,
+      "dropped": 0,
+      "unverifiable": 0,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your inbox just got a dose of AI hype and a wind‑powered watch.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "Ideogram model hits quarter‑million downloads",
+        "body": "**Rapid community uptake:** Ideogram‑4.6‑dev‑Comfy has been pulled 267,159 times on Hugging Face, gathering 774 likes. It’s a text‑to‑image model that runs on consumer GPUs.",
+        "why": "Shows demand for open‑source generative tools you can fine‑tune.",
+        "ids": [
+          "e67566669ad0c39f10863e86f1c47cd2fa15113b"
+        ]
+      },
+      {
+        "kicker": "Open models",
+        "headline": "Qwen4‑35B‑A3B‑GGUF tops 28 M downloads",
+        "body": "**Massive adoption surge:** The Qwen4‑35B‑A3B‑GGUF model logged 28,462,711 downloads and 3,683 likes, making it the most fetched model on HF this week. It supports fast inference on consumer hardware.",
+        "why": "Indicates a ready‑to‑use large language model you can run locally.",
+        "ids": [
+          "addad6b83a84ef0294f7a6c717477bd5b38c053f"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "Watch powers itself with airflow",
+        "body": "**Battery‑free timepiece:** Hackaday’s new wristwatch harvests energy from ambient airflow using a micro‑turbine, eliminating the need for a conventional battery. It powers a basic display and sensor suite.",
+        "why": "Demonstrates ultra‑low‑power design you could emulate in IoT gadgets.",
+        "ids": [
+          "57bb17b6664d3faec186d6a8ae827fa3227cba11"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Firmware grab:** Electromagnetic fault injection can pull smart‑home firmware.",
+        "id": "291323e13ec49ea6e2818b702bf7823f92ed5a2d"
+      },
+      {
+        "text": "**FPGA CPU:** Zinc brings OCaml bytecode to FPGA, a niche but neat CPU.",
+        "id": "4953728843a31719546ba5294e9f4e1439069381"
+      },
+      {
+        "text": "**Commodore ADS‑B:** A C‑128 now tracks aircraft via ADS‑B decoding.",
+        "id": "48162fb1d617319d2951ca4124d5e4216382df64"
+      },
+      {
+        "text": "**Quantum memory:** Waveguide cavity prototype stores photonic qubits longer.",
+        "id": "8abdabe6edfa126b35097cfd77fe3f1144fa3d06"
+      },
+      {
+        "text": "**Flipper GPU display:** Repurposed Flipper Zero shows GPU stats via GPIO.",
+        "id": "5ba47a7dd9b90fb3b9dba7335e3281340b66b629"
+      },
+      {
+        "text": "**Libredesk:** Single‑binary self‑hosted support desk rivals Intercom.",
+        "id": "b3fef23eb75bb233bc93b4a9a3ad114bf28a1fac"
+      }
+    ],
+    "number": {
+      "value": "28M",
+      "label": "downloads of Qwen4‑35B‑A3B‑GGUF model",
+      "id": "addad6b83a84ef0294f7a6c717477bd5b38c053f"
+    },
+    "sign_off": "Catch you tomorrow, and keep hacking.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "8fd0854c1864a9fde30f4f065dac72903ffc8f35",
+      "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contests/2293",
+      "source": "Codeforces",
+      "starts": "2026-12-14T14:35:00+00:00",
+      "detail": "ICPC contest, 2.0h, starts Mon 14 Dec 14:35 UTC"
+    },
+    {
+      "id": "2e64f136aa7cf89cec00c652060170dd4de06ef2",
+      "title": "Codeforces Round 1141 (Div. 2)",
+      "url": "https://codeforces.com/contests/2297",
+      "source": "Codeforces",
+      "starts": "2026-12-15T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Tue 15 Dec 14:35 UTC"
+    },
+    {
+      "id": "76dd16ab5dc55e6e16e39230eed7c8b0b44a0480",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2298",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "ICPC contest, 2.2h, starts Tue 22 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "source": "Hacker News",
+      "section": "embedded",
+      "published": "2026-12-13T04:34:55+00:00",
+      "points": 158,
+      "score": 4.0,
+      "id": "291323e13ec49ea6e2818b702bf7823f92ed5a2d",
+      "summary": "A Hacker News post details a method for extracting smart‑home device firmware using electromagnetic fault injection.",
+      "detail": "The technique leverages targeted electromagnetic pulses to induce faults during firmware execution, allowing attackers to read protected memory. Researchers demonstrate the approach on several commercial devices, highlighting a practical side‑channel vulnerability in IoT security.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/4a79705321135c324edf3953e4e26c88e3ae636bbedb80163cbdbb24ca67246c/vegantransistor/BoschSmartHome",
+      "related": {}
+    },
+    {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "source": "Hacker News",
+      "section": "embedded",
+      "published": "2026-12-12T21:13:04+00:00",
+      "points": 141,
+      "score": 4.0,
+      "id": "4953728843a31719546ba5294e9f4e1439069381",
+      "summary": "Zinc is an OCaml bytecode CPU implemented on FPGA, discussed on Hacker News.",
+      "detail": "The project maps OCaml's runtime to hardware, enabling execution of OCaml programs directly on an FPGA fabric. It serves as a proof‑of‑concept for high‑level language hardware acceleration and explores performance trade‑offs compared to traditional soft CPUs.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://www.tunbury.org/images/zinc-nexys-a7.jpg",
+      "related": {}
+    },
+    {
+      "title": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 3971,
+      "score": 3.0,
+      "id": "b3fef23eb75bb233bc93b4a9a3ad114bf28a1fac",
+      "summary": "libredesk is an open‑source, single‑binary, self‑hosted customer support desk positioned as a lightweight alternative to Intercom and Zendesk.",
+      "detail": "The project bundles web UI, ticketing, and chat features into one executable, simplifying deployment on minimal infrastructure. It targets small teams needing on‑premise support without the overhead of larger SaaS platforms.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://repository-images.githubusercontent.com/799527113/d21af0b8-e510-4dc9-becd-5f8ae3cefa4e",
+      "related": {}
+    },
+    {
+      "title": "Commodore 128 Ship Tracker Learns ADS-B",
+      "url": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-13T12:00:28+00:00",
+      "points": null,
+      "score": 2.5,
+      "id": "48162fb1d617319d2951ca4124d5e4216382df64",
+      "summary": "The Commodore 128 Ship Tracker project now decodes ADS‑B signals to display aircraft positions on the retro computer.",
+      "detail": "Building on the earlier AIS4CBM system for maritime tracking, this extension adds real‑time air traffic data using inexpensive SDR hardware. It showcases the C128's capability to handle modern wireless protocols despite its limited resources.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/c128air_feat.jpg",
+      "related": {}
+    },
+    {
+      "title": "Anjok07/ultimatevocalremovergui",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "source": "GitHub trending · python",
+      "section": "repos",
+      "published": null,
+      "points": 27736,
+      "score": 2.0,
+      "id": "92e66bb86122e6d11d808ee17c18c2297088be7c",
+      "summary": "ultimatevocalremovergui provides a graphical interface for a deep‑learning vocal remover that separates vocals from music tracks.",
+      "detail": "Built in Python, the tool wraps a pretrained neural network model, allowing users to load audio files and export instrumental or vocal stems. It lowers the barrier for audio engineers and hobbyists to apply AI‑based source separation.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/43bd6bc3d506faf0648321109865c573f06bc728877d2e8e094cd8dcf6d0fc3b/Anjok07/ultimatevocalremovergui",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Model: ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-07T17:02:52.000Z",
+          "points": 774,
+          "score": 1.5,
+          "id": "e67566669ad0c39f10863e86f1c47cd2fa15113b",
+          "summary": "Ideogram-4.6-dev-Comfy model on Hugging Face has been downloaded 267,159 times and received 774 likes.",
+          "detail": "The model is designed for image-to-image generation and is currently trending on the platform, indicating strong community interest. It is a development version, suggesting ongoing updates and potential improvements over previous releases.",
+          "key_points": [
+            "267,159 downloads",
+            "774 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ideogram-ai/Ideogram-4.6-dev-Comfy.png",
+          "related": {}
+        },
+        {
+          "title": "Model: ukisai/Swift-Qwen4-35B-A3B",
+          "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-07T18:55:29.000Z",
+          "points": 366,
+          "score": 1.5,
+          "id": "50a8688eec22cf8f191535f9233e7f15588b1e81",
+          "summary": "Swift-Qwen4-35B-A3B model for image-text-to-text tasks has 2,184 downloads and 366 likes on Hugging Face.",
+          "detail": "This model targets multimodal applications, converting images and text into textual output. Its modest download count reflects a niche but growing user base interested in large 35B parameter models.",
+          "key_points": [
+            "2,184 downloads",
+            "366 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ukisai/Swift-Qwen4-35B-A3B.png",
+          "related": {}
+        },
+        {
+          "title": "Model: unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-03T04:11:31.000Z",
+          "points": 3683,
+          "score": 1.5,
+          "id": "addad6b83a84ef0294f7a6c717477bd5b38c053f",
+          "summary": "Qwen4-35B-A3B-GGUF model has been downloaded 28,462,711 times and earned 3,683 likes on Hugging Face.",
+          "detail": "The GGUF variant provides a quantized version of the 35B parameter Qwen4 model, enabling faster inference on limited hardware. Its massive download volume signals broad adoption across the community.",
+          "key_points": [
+            "28,462,711 downloads",
+            "3,683 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Qwen4-35B-A3B-GGUF.png",
+          "related": {
+            "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+            "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+            "date": "2026-11-29",
+            "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+          "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-13T04:34:55+00:00",
+          "points": 158,
+          "score": 4.0,
+          "id": "291323e13ec49ea6e2818b702bf7823f92ed5a2d",
+          "summary": "A Hacker News post details a method for extracting smart‑home device firmware using electromagnetic fault injection.",
+          "detail": "The technique leverages targeted electromagnetic pulses to induce faults during firmware execution, allowing attackers to read protected memory. Researchers demonstrate the approach on several commercial devices, highlighting a practical side‑channel vulnerability in IoT security.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/4a79705321135c324edf3953e4e26c88e3ae636bbedb80163cbdbb24ca67246c/vegantransistor/BoschSmartHome",
+          "related": {}
+        },
+        {
+          "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+          "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-12T21:13:04+00:00",
+          "points": 141,
+          "score": 4.0,
+          "id": "4953728843a31719546ba5294e9f4e1439069381",
+          "summary": "Zinc is an OCaml bytecode CPU implemented on FPGA, discussed on Hacker News.",
+          "detail": "The project maps OCaml's runtime to hardware, enabling execution of OCaml programs directly on an FPGA fabric. It serves as a proof‑of‑concept for high‑level language hardware acceleration and explores performance trade‑offs compared to traditional soft CPUs.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://www.tunbury.org/images/zinc-nexys-a7.jpg",
+          "related": {}
+        },
+        {
+          "title": "Commodore 128 Ship Tracker Learns ADS-B",
+          "url": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-13T12:00:28+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "48162fb1d617319d2951ca4124d5e4216382df64",
+          "summary": "The Commodore 128 Ship Tracker project now decodes ADS‑B signals to display aircraft positions on the retro computer.",
+          "detail": "Building on the earlier AIS4CBM system for maritime tracking, this extension adds real‑time air traffic data using inexpensive SDR hardware. It showcases the C128's capability to handle modern wireless protocols despite its limited resources.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/c128air_feat.jpg",
+          "related": {}
+        },
+        {
+          "title": "A Watch That Runs on the Power of Suck",
+          "url": "https://hackaday.com/2026/12/12/a-watch-that-runs-on-the-power-of-suck/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-13T00:00:44+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "57bb17b6664d3faec186d6a8ae827fa3227cba11",
+          "summary": "Hackaday reports a wristwatch that harvests energy from ambient airflow using a tiny turbine instead of a conventional battery.",
+          "detail": "The design replaces the standard watch battery with a micro‑scale wind‑driven generator, aiming to extend operational life without manual recharging. It demonstrates a novel approach to low‑power wearable power sources, though efficiency and practicality remain to be evaluated.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/Making-the-Worlds-First-Watch-That-Runs-on-Air-22-28-screenshot.png",
+          "related": {}
+        },
+        {
+          "title": "Demonstrating Quantum Memory Based on a Waveguide Cavity",
+          "url": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-12T21:00:50+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "8abdabe6edfa126b35097cfd77fe3f1144fa3d06",
+          "summary": "A new quantum memory prototype stores photonic qubits in a waveguide cavity, enabling longer‑term retention of quantum states.",
+          "detail": "The system integrates a high‑Q waveguide resonator with cryogenic control to trap photons for milliseconds, surpassing typical coherence times of free‑space approaches. This could simplify quantum processor architectures by decoupling computation from storage, though scaling and integration challenges persist.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/quantum_memory_setup_liu_et_al_phys_rev_lett_2026.jpg",
+          "related": {}
+        },
+        {
+          "title": "Flipper Zero as a GPU Status Display",
+          "url": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-13T03:00:34+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "5ba47a7dd9b90fb3b9dba7335e3281340b66b629",
+          "summary": "Hackaday shows how the Flipper Zero handheld can be repurposed to display GPU status via its screen and GPIO pins.",
+          "detail": "The community‑built firmware reads GPU metrics over USB or serial and renders them on the Flipper’s monochrome display, providing a portable monitoring tool. This extension leverages the device’s programmable I/O, illustrating its flexibility beyond original hacking utilities.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/flipperstats_feat.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 3971,
+          "score": 3.0,
+          "id": "b3fef23eb75bb233bc93b4a9a3ad114bf28a1fac",
+          "summary": "libredesk is an open‑source, single‑binary, self‑hosted customer support desk positioned as a lightweight alternative to Intercom and Zendesk.",
+          "detail": "The project bundles web UI, ticketing, and chat features into one executable, simplifying deployment on minimal infrastructure. It targets small teams needing on‑premise support without the overhead of larger SaaS platforms.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://repository-images.githubusercontent.com/799527113/d21af0b8-e510-4dc9-becd-5f8ae3cefa4e",
+          "related": {}
+        },
+        {
+          "title": "Anjok07/ultimatevocalremovergui",
+          "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 27736,
+          "score": 2.0,
+          "id": "92e66bb86122e6d11d808ee17c18c2297088be7c",
+          "summary": "ultimatevocalremovergui provides a graphical interface for a deep‑learning vocal remover that separates vocals from music tracks.",
+          "detail": "Built in Python, the tool wraps a pretrained neural network model, allowing users to load audio files and export instrumental or vocal stems. It lowers the barrier for audio engineers and hobbyists to apply AI‑based source separation.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/43bd6bc3d506faf0648321109865c573f06bc728877d2e8e094cd8dcf6d0fc3b/Anjok07/ultimatevocalremovergui",
+          "related": {}
+        },
+        {
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 53216,
+          "score": 2.0,
+          "id": "1a01afe6b15e252e51cafbc5b74a8c1016d07957",
+          "summary": "Shannon is an AI‑driven pentesting tool that scans web applications and APIs, identifies attack vectors, and executes real exploits to demonstrate vulnerabilities.",
+          "detail": "The open‑source project analyzes source code and runtime behavior to generate exploit payloads, aiming to catch security flaws before deployment. It automates many steps of manual penetration testing, though users must manage false positives and ethical considerations.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/ac02ccb53d2cc479acea85dc88ac84168555e4673f99c0132e8cfb5ed62294ff/KeygraphHQ/shannon",
+          "related": {}
+        },
+        {
+          "title": "Ray-lea/Argus",
+          "url": "https://github.com/Ray-lea/Argus",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 17646,
+          "score": 2.0,
+          "id": "70fa2c927466af323d75a277a3e35c6750bb0e50",
+          "summary": "Argus is a modern Windows task manager written in Rust using the GPUI Kit.",
+          "detail": "It provides a refreshed UI compared to the legacy Task Manager, is lightweight, and leverages GPU‑accelerated rendering via GPUI. The project is open‑source on GitHub and currently trending among Rust tools.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1415551131/a125a60a-a017-4ffe-92c7-a21cd426dc83",
+          "related": {}
+        },
+        {
+          "title": "Wan-Video/Wan2.2",
+          "url": "https://github.com/Wan-Video/Wan2.2",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 19721,
+          "score": 2.0,
+          "id": "2499d74ee098a567a36f0ba69d7cec74817a6f12",
+          "summary": "Wan2.2 is an open‑source Python library for large‑scale video generative models.",
+          "detail": "The library offers both training and inference pipelines for advanced video generation, aiming to simplify integration of state‑of‑the‑art models. It supports distributed execution and is positioned as a community‑driven alternative to proprietary solutions.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/4872864714e9333f89da4f9614e6047b1dcb49e49ebaf6815d555612d537c904/Wan-Video/Wan2.2",
+          "related": {}
+        },
+        {
+          "title": "freriadoc/Avalon",
+          "url": "https://github.com/freriadoc/Avalon",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 610,
+          "score": 2.0,
+          "id": "c20bc29504ab5d3c4925316bcd5251f172fabac5",
+          "summary": "Avalon is a fast C++ fork of llama.cpp that runs MoE models on a single consumer GPU, achieving up to 151 tokens per second on an RX 7900 XT.",
+          "detail": "Avalon optimizes RAM usage for mixture‑of‑experts models, enabling Qwen3.8‑Flash‑Next and Qwen4‑35B‑A3B to run efficiently on consumer hardware. Benchmarks show 98 t/s on RX 7900 XT for the smaller model and 151 t/s for the larger, with 120 t/s on a 12 GB RTX 4070, making high‑performance inference accessible to hobbyists.",
+          "key_points": [
+            "98 t/s RX 7900 XT",
+            "151 t/s RX 7900 XT",
+            "120 t/s RTX 4070"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/f5beb98caf2fe82d31e396a47f68b47dccb572f3e6e2626ebbee69bc72789a1c/freriadoc/Avalon",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}

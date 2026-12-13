@@ -1,0 +1,179 @@
+{
+  "week": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "title": "Open Minds, Safe Machines, Embedded Futures",
+  "intro": "This week the AI world leaned into openness and safety while the hardware side kept pushing boundaries. From fully open LLMs to formal guarantees and microcontroller breakthroughs, engineers have plenty to chew on.",
+  "themes": [
+    {
+      "headline": "Open LLMs and Agentic Toolkits",
+      "body": "A wave of transparency is reshaping model development. FM-Pochi-32B released full data and checkpoints, while MedNav grounded LLM reasoning in surgical coding graphs. LLM agents refined water potentials and EvoHint introduced learnable hints, and AgentOpt v0.2 added cost‑aware Pareto recommendations. The community is clearly betting on open, collaborative AI pipelines.",
+      "items": [
+        {
+          "id": "d8f7dd4d63037fa3dbe3700b04e167ed4a067ea5",
+          "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+          "url": "https://arxiv.org/abs/2612.17241v1",
+          "date": "2026-12-11",
+          "source": "arXiv cs.AI",
+          "section": "AI & ML"
+        },
+        {
+          "id": "0662ada77a302c15b75348b20df49b238562db34",
+          "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+          "url": "https://arxiv.org/abs/2612.11687v1",
+          "date": "2026-12-08",
+          "source": "arXiv cs.CL",
+          "section": "AI & ML"
+        },
+        {
+          "id": "5526b84aef7e9bc65ce0706d6f3bfb98d7e84e52",
+          "title": "LLM agents refine a single-site water model",
+          "url": "https://arxiv.org/abs/2612.11592v1",
+          "date": "2026-12-08",
+          "source": "arXiv cs.AI",
+          "section": "AI & ML"
+        },
+        {
+          "id": "25571f3ec81d88594b4756cda01b2354dc93b1b2",
+          "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+          "url": "https://arxiv.org/abs/2612.15347v1",
+          "date": "2026-12-10",
+          "source": "arXiv cs.AI",
+          "section": "AI & ML"
+        },
+        {
+          "id": "72df0ebce34048c312bfafbd1838c9cad494b298",
+          "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+          "url": "https://arxiv.org/abs/2612.17228v1",
+          "date": "2026-12-11",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        }
+      ]
+    },
+    {
+      "headline": "Formal Verification & Safety for AI",
+      "body": "Researchers are tightening the safety net around AI systems. New work on verifying distributed systems with self‑checking workloads and SafeTree/SafeNom languages proposes fine‑grained policies for agent control. Meanwhile, Anneal brings Rust verification into Lean 4 and PD‑Flow pairs heterogeneous kernels for efficient multimodal training, underscoring a push for provable correctness.",
+      "items": [
+        {
+          "id": "5749505068502cd1a0f66470cf1b6095a1da1128",
+          "title": "Verifying Distributed Systems with Self-Checking Workloads",
+          "url": "https://arxiv.org/abs/2612.15270v1",
+          "date": "2026-12-10",
+          "source": "arXiv cs.DC",
+          "section": "CS research"
+        },
+        {
+          "id": "78ec64c44acbeae60cf500a55f2fda7c4feab917",
+          "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+          "url": "https://arxiv.org/abs/2612.17087v1",
+          "date": "2026-12-11",
+          "source": "arXiv cs.PL",
+          "section": "CS research"
+        },
+        {
+          "id": "c6fc9559d3306599fa4751e9a110feb2e485ab29",
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
+          "date": "2026-12-09",
+          "source": "Hacker News",
+          "section": "CS research"
+        },
+        {
+          "id": "4e3017e768728539edfa2d2fb4044587e0588dd5",
+          "title": "PD-Flow: Turning Parallel Dataflows into Kernel Holobionts for Unified Multimodal Model Training",
+          "url": "https://arxiv.org/abs/2612.10676v1",
+          "date": "2026-12-08",
+          "source": "arXiv cs.DC",
+          "section": "CS research"
+        }
+      ]
+    },
+    {
+      "headline": "Embedded Systems Go Full‑Throttle",
+      "body": "The hardware frontier is buzzing with new firmware and OS projects. A proper ESP32 OS was built from scratch, SDR now runs on microcontrollers, and Raspberry Pi Zero W gained ESP‑Now support. Kernel updates and the ISO ratification of RISC‑V ISA manuals signal maturing tooling, while open firmware for soldering gear and fault‑injection firmware extraction highlight the DIY spirit.",
+      "items": [
+        {
+          "id": "166eb08eb9303f798c91f01ebca5069f9c96ab3a",
+          "title": "A Proper ESP32 OS From Scratch",
+          "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+          "date": "2026-12-09",
+          "source": "hackaday",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "89548319214b1f9a3b155170c0781a3381df0347",
+          "title": "SDR Software Running On A Microcontroller",
+          "url": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
+          "date": "2026-12-07",
+          "source": "hackaday",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "1190efacf424055bd1c683a3adc71f745b49a957",
+          "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+          "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+          "date": "2026-12-12",
+          "source": "Hacker News",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "8b812c7bc28c8d45fd78c8408128e9cb2aec9f24",
+          "title": "Five more stable kernel updates",
+          "url": "https://lwn.net/Articles/1111654/",
+          "date": "2026-12-07",
+          "source": "lwn",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "0215f8809f34cf070484aa0abaae9bda65f52f88",
+          "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+          "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+          "date": "2026-12-11",
+          "source": "Hacker News",
+          "section": "Embedded & systems"
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "32B",
+      "label": "Parameters in the fully open FM-Pochi LLM",
+      "item": {
+        "id": "d8f7dd4d63037fa3dbe3700b04e167ed4a067ea5",
+        "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+        "url": "https://arxiv.org/abs/2612.17241v1",
+        "date": "2026-12-11",
+        "source": "arXiv cs.AI",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "0.86",
+      "label": "Sharing score for the 4B recursive collective intelligence model",
+      "item": {
+        "id": "9fd829443de549e2e92256023daf4d0f81b64849",
+        "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+        "url": "https://arxiv.org/abs/2612.15369v1",
+        "date": "2026-12-10",
+        "source": "arXiv cs.CL",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "1,965",
+      "label": "Operative notes processed by MedNav",
+      "item": {
+        "id": "0662ada77a302c15b75348b20df49b238562db34",
+        "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+        "url": "https://arxiv.org/abs/2612.11687v1",
+        "date": "2026-12-08",
+        "source": "arXiv cs.CL",
+        "section": "AI & ML"
+      }
+    }
+  ],
+  "watch": "Next week keep an eye on how evolution‑strategy fine‑tuning and the emerging SafeTree policies will intersect in production LLM deployments.",
+  "item_count": 164
+}
