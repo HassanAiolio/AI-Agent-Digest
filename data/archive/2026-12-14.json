@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:50:54+00:00",
+  "stats": {
+    "fetched": 122,
+    "new_after_dedupe": 78,
+    "published": 19,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 19,
+      "supported": 19,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your overnight feed includes an ESP32 babysitting IKEA air sensors and a kernel that finally let newbies join the party.",
+    "stories": [
+      {
+        "kicker": "Embedded",
+        "headline": "ESP32 keeps IKEA monitor breathing",
+        "body": "**Tiny MCU, big job:** An ESP32 chip is repurposed to keep the IKEA ALPSTUGA air‑quality monitor running smoothly, extending its life without a firmware overhaul.",
+        "why": "Engineers can reuse cheap MCUs to retrofit consumer gadgets, saving cost and waste.",
+        "ids": [
+          "308731dfa5fb7c83ceb297ea388c8bf79c6f24a2"
+        ]
+      },
+      {
+        "kicker": "Open models",
+        "headline": "Deterministic BitTorrent hashes for ML weights",
+        "body": "**Predictable IDs, smoother sharing:** A new method generates fixed BitTorrent infohashes for open‑weight models, making peer‑to‑peer distribution reliable and reproducible.",
+        "why": "Consistent hashes simplify versioning and caching of large model files across clusters.",
+        "ids": [
+          "9b5140f983a4a83ca1a2e56679b5cda5f2a201b4"
+        ]
+      },
+      {
+        "kicker": "Kernel",
+        "headline": "7.4‑rc7 prepatch draws 3,463 contributors",
+        "body": "**Massive developer surge:** The latest 7.4‑rc7 prepatch lists 3,463 contributors, including 1,037 first‑timers, highlighting the kernel’s growing openness.",
+        "why": "More eyes on the code mean faster bug fixes and richer feature sets for system programmers.",
+        "ids": [
+          "ee5caac6111d64531b1340828a3e96fc2e47f039"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Privacy testing:** Meta’s AI pipeline turns privacy specs into concrete compliance tests.",
+        "id": "05d8df10861dbb50afc5e4566d01a33073881376"
+      },
+      {
+        "text": "**Streaming ads:** Meta reuses a batch‑to‑stream migration method for its ads‑ranking pipelines.",
+        "id": "309f5c099e05e36d42f0c24ad6fabbcda7d248b9"
+      },
+      {
+        "text": "**Security patches:** Monday updates hit AlmaLinux, Debian, and Fedora packages.",
+        "id": "b567b3ba828983d1b71e1fdc1065fd01a362b49a"
+      },
+      {
+        "text": "**Holiday fun:** OpenAI adds three Santa‑themed ChatGPT activities with NORAD.",
+        "id": "596894ac2d3e333ef035786dd430fd736d57ebfb"
+      }
+    ],
+    "number": {
+      "value": "3,463",
+      "label": "developers contributed to the 7.4‑rc7 prepatch",
+      "id": "ee5caac6111d64531b1340828a3e96fc2e47f039"
+    },
+    "sign_off": "That’s your two‑minute tech sprint—catch you tomorrow",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "2e64f136aa7cf89cec00c652060170dd4de06ef2",
+      "title": "Codeforces Round 1141 (Div. 2)",
+      "url": "https://codeforces.com/contests/2297",
+      "source": "Codeforces",
+      "starts": "2026-12-15T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Tue 15 Dec 14:35 UTC"
+    },
+    {
+      "id": "0275e5550b966323ea5ed6f3e967a5f2b7763449",
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2299",
+      "source": "Codeforces",
+      "starts": "2026-12-20T09:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 20 Dec 09:05 UTC"
+    },
+    {
+      "id": "76dd16ab5dc55e6e16e39230eed7c8b0b44a0480",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2298",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "ICPC contest, 2.2h, starts Tue 22 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+      "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-14T06:00:11+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "308731dfa5fb7c83ceb297ea388c8bf79c6f24a2",
+      "summary": "Hackaday reports that an ESP32 can be used to maintain the IKEA ALPSTUGA environmental monitor’s operation.",
+      "detail": "The ALPSTUGA measures temperature, humidity, CO₂, and particle counts. The ESP32 integration extends its reliability and allows custom firmware updates. The article links to a full guide for replicating the setup.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/alpstuga_feat.jpg",
+      "related": {}
+    },
+    {
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-13T14:26:20+00:00",
+      "points": 319,
+      "score": 4.0,
+      "id": "9b5140f983a4a83ca1a2e56679b5cda5f2a201b4",
+      "summary": "A technique for generating deterministic BitTorrent infohashes for open-weight machine‑learning models is described.",
+      "detail": "The method enables consistent identification of model files across peers, facilitating reliable distribution and version tracking without relying on mutable hashes. It targets models that are openly shared and can be seeded via BitTorrent.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
+      "related": {}
+    },
+    {
+      "title": "Kernel prepatch 7.4-rc7",
+      "url": "https://lwn.net/Articles/1113256/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-13T23:42:38+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "ee5caac6111d64531b1340828a3e96fc2e47f039",
+      "summary": "The 7.4‑rc7 kernel prepatch was released, showing contributions from 3,463 developers, including 1,037 first‑time contributors.",
+      "detail": "Linus Torvalds urged maintainers to finalize pull requests before the holiday season. The prepatch is part of the regular release‑candidate cycle and can be examined on the KSDB 7.4 page. No new features were highlighted beyond the contribution stats.",
+      "key_points": [
+        "3,463 developers",
+        "1,037 first‑time contributors"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Three stable kernels for Monday",
+        "url": "https://lwn.net/Articles/1109665/",
+        "date": "2026-12-01",
+        "id": "5028901f09e1d5a574f5e305f1a5e5fc379d99ed"
+      }
+    },
+    {
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "source": "meta ai blog",
+      "section": "ai-ml",
+      "published": "2026-12-14T17:00:41+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "05d8df10861dbb50afc5e4566d01a33073881376",
+      "summary": "Meta is testing an AI‑assisted pipeline that converts a library of privacy requirements into concrete tests for code compliance.",
+      "detail": "The system uses large language models to refine high‑level privacy policies into executable test cases, then runs them against the codebase to surface potential violations. It aims to automate continuous privacy compliance checks.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Exploring-AI-Assisted-Privacy-Vulnerability-Discovery.png",
+      "related": {}
+    },
+    {
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "source": "meta ai blog",
+      "section": "ai-ml",
+      "published": "2026-12-14T16:59:59+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "309f5c099e05e36d42f0c24ad6fabbcda7d248b9",
+      "summary": "Meta reused a migration methodology from its data ingestion system to move ads‑ranking pipelines from batch to streaming at scale.",
+      "detail": "The post outlines which components were transferred unchanged, which required new engineering, and lessons learned to streamline future migrations. It highlights the scalability challenges of streaming large‑scale ad ranking data.",
+      "key_points": [],
+      "tag": "Analysis",
+      "highlight": true,
+      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Batch-to-Streaming-Meta.png",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-13T14:26:20+00:00",
+          "points": 319,
+          "score": 4.0,
+          "id": "9b5140f983a4a83ca1a2e56679b5cda5f2a201b4",
+          "summary": "A technique for generating deterministic BitTorrent infohashes for open-weight machine‑learning models is described.",
+          "detail": "The method enables consistent identification of model files across peers, facilitating reliable distribution and version tracking without relying on mutable hashes. It targets models that are openly shared and can be seeded via BitTorrent.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
+          "related": {}
+        },
+        {
+          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+          "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-14T17:00:41+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "05d8df10861dbb50afc5e4566d01a33073881376",
+          "summary": "Meta is testing an AI‑assisted pipeline that converts a library of privacy requirements into concrete tests for code compliance.",
+          "detail": "The system uses large language models to refine high‑level privacy policies into executable test cases, then runs them against the codebase to surface potential violations. It aims to automate continuous privacy compliance checks.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Exploring-AI-Assisted-Privacy-Vulnerability-Discovery.png",
+          "related": {}
+        },
+        {
+          "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+          "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-14T16:59:59+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "309f5c099e05e36d42f0c24ad6fabbcda7d248b9",
+          "summary": "Meta reused a migration methodology from its data ingestion system to move ads‑ranking pipelines from batch to streaming at scale.",
+          "detail": "The post outlines which components were transferred unchanged, which required new engineering, and lessons learned to streamline future migrations. It highlights the scalability challenges of streaming large‑scale ad ranking data.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": true,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Batch-to-Streaming-Meta.png",
+          "related": {}
+        },
+        {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-14T20:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
+          "summary": "OpenAI and NORAD added three holiday‑themed ChatGPT activities: designing an elf outfit, generating a coloring page from a toy idea, and creating a holiday story.",
+          "detail": "These interactive prompts showcase ChatGPT's generative capabilities for festive content, integrating OpenAI's model with NORAD's seasonal outreach. Users can experiment directly in the chat interface.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Model: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-12T15:40:56.000Z",
+          "points": 1542,
+          "score": 1.5,
+          "id": "6dd2adaed7878f54f141b68e1c1a85a1ce2c88cc",
+          "summary": "The DeepSeek‑V4.1‑Flash‑1214 model supports image‑text‑to‑text generation and has received 1,542 likes on Hugging Face.",
+          "detail": "Hosted on the Hugging Face Model Hub, this flash‑optimized version targets low‑latency inference for multimodal tasks. Its popularity reflects community interest in lightweight, high‑throughput models.",
+          "key_points": [
+            "1542 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+          "related": {}
+        },
+        {
+          "title": "Model: google/magenta-realtime-3",
+          "url": "https://huggingface.co/google/magenta-realtime-3",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-07T16:20:48.000Z",
+          "points": 482,
+          "score": 1.5,
+          "id": "e3773e5db6a60d4cf6a7eb5e131607e2ea197764",
+          "summary": "Google's magenta‑realtime‑3 model performs audio‑to‑audio transformation and has been downloaded 17,995 times with 482 likes.",
+          "detail": "The model enables real‑time musical style transfer and other audio processing applications. Its download count indicates strong adoption among creators and researchers working with generative audio.",
+          "key_points": [
+            "17,995 downloads",
+            "482 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/magenta-realtime-3.png",
+          "related": {}
+        },
+        {
+          "title": "Model: thinkingmachines/Inkling-2-Mini-Base",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-09T21:59:57.000Z",
+          "points": 336,
+          "score": 1.5,
+          "id": "44017b05ab162203726b7fbdc5cdb2bb0b38b94c",
+          "summary": "The thinkingmachines/Inkling-2-Mini-Base model on Hugging Face has recorded 4,565 downloads and 336 likes.",
+          "detail": "It is an image‑text‑to‑text model targeting lightweight applications. The model is hosted in the HF trending list, indicating recent community interest. No licensing or size details were provided in the announcement.",
+          "key_points": [
+            "4,565 downloads",
+            "336 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/thinkingmachines/Inkling-2-Mini-Base.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+          "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-14T06:00:11+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "308731dfa5fb7c83ceb297ea388c8bf79c6f24a2",
+          "summary": "Hackaday reports that an ESP32 can be used to maintain the IKEA ALPSTUGA environmental monitor’s operation.",
+          "detail": "The ALPSTUGA measures temperature, humidity, CO₂, and particle counts. The ESP32 integration extends its reliability and allows custom firmware updates. The article links to a full guide for replicating the setup.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/alpstuga_feat.jpg",
+          "related": {}
+        },
+        {
+          "title": "Kernel prepatch 7.4-rc7",
+          "url": "https://lwn.net/Articles/1113256/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-13T23:42:38+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "ee5caac6111d64531b1340828a3e96fc2e47f039",
+          "summary": "The 7.4‑rc7 kernel prepatch was released, showing contributions from 3,463 developers, including 1,037 first‑time contributors.",
+          "detail": "Linus Torvalds urged maintainers to finalize pull requests before the holiday season. The prepatch is part of the regular release‑candidate cycle and can be examined on the KSDB 7.4 page. No new features were highlighted beyond the contribution stats.",
+          "key_points": [
+            "3,463 developers",
+            "1,037 first‑time contributors"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Three stable kernels for Monday",
+            "url": "https://lwn.net/Articles/1109665/",
+            "date": "2026-12-01",
+            "id": "5028901f09e1d5a574f5e305f1a5e5fc379d99ed"
+          }
+        },
+        {
+          "title": "Security updates for Monday",
+          "url": "https://lwn.net/Articles/1113836/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-14T14:07:36+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "b567b3ba828983d1b71e1fdc1065fd01a362b49a",
+          "summary": "LWN listed security updates for Monday across AlmaLinux, Debian, and Fedora packages.",
+          "detail": "Updates cover a wide range of components, including .NET runtimes, glibc, kernel, and various desktop libraries. Administrators are advised to apply them promptly to address known vulnerabilities. The announcement aggregates package names without providing CVE specifics.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "An overview of Fedora Release Engineering",
+          "url": "https://lwn.net/Articles/1113837/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-14T14:28:05+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "4a6dd450b088fef2095e1b2408e4f1dd7fd54ef7",
+          "summary": "LWN’s Fedora Community Blog provides a high‑level overview of Fedora’s release engineering process.",
+          "detail": "The article maps the workflow from thousands of package updates to a final Fedora release, describing the roles of build infrastructure and milestone coordination. It serves as a guide for newcomers seeking contact points within the release team, without deep technical detail.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Five stable kernels for Monday",
+          "url": "https://lwn.net/Articles/1113853/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-14T16:24:30+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0",
+          "summary": "Greg Kroah‑Hartman announced stable releases of Linux kernels 7.3.9, 6.18.68, 6.12.122, 6.6.165, and 6.1.195, urging users to upgrade.",
+          "detail": "Each kernel includes a large set of important fixes, ranging from security patches to hardware support improvements. The releases follow the regular stable‑kernel maintenance policy and are available via the mainline repositories. Users of older kernels should consider the upgrade to benefit from the cumulative patches.",
+          "key_points": [
+            "7.3.9",
+            "6.18.68",
+            "6.12.122"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Five more stable kernel updates",
+            "url": "https://lwn.net/Articles/1111654/",
+            "date": "2026-12-07",
+            "id": "8b812c7bc28c8d45fd78c8408128e9cb2aec9f24"
+          }
+        },
+        {
+          "title": "[$] openSUSE governance referendum 2026",
+          "url": "https://lwn.net/Articles/1112708/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-14T17:02:34+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "4366bebe2ad5866a819eeb64487f577f6c5d1be9",
+          "summary": "openSUSE members are voting in 2026 on a governance proposal that adds two new committees and clarifies board powers, sparking debate over volunteer autonomy versus broader contributor influence.",
+          "detail": "The project has used the same governance model since 2007 despite sponsor changes. Proponents say the changes let non‑SUSE contributors have a stronger voice, while opponents fear centralizing authority. Member turnout so far appears low.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "AaronFeng753/Waifu2x-Extension-GUI",
+          "url": "https://github.com/AaronFeng753/Waifu2x-Extension-GUI",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 17357,
+          "score": 2.0,
+          "id": "cc73253b591481caa4162d8ca36ed6c096cfa924",
+          "summary": "Waifu2x‑Extension‑GUI is a C++ tool that upscales videos, images, GIFs and performs frame interpolation using multiple AI models such as Real‑ESRGAN and RIFE.",
+          "detail": "It bundles a range of super‑resolution and interpolation algorithms, supporting both anime‑style and photographic content. The GUI simplifies batch processing and lets users select the preferred model per media type.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/235070415/0b224d80-6e18-11eb-9c96-30ac6d437dac",
+          "related": {}
+        },
+        {
+          "title": "Genymobile/scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 157649,
+          "score": 2.0,
+          "id": "aff462ebaa4af88031356e99e7737c0f84b05293",
+          "summary": "scrcpy is an open‑source utility that displays and controls Android devices from a computer over USB or TCP/IP.",
+          "detail": "It streams the device screen with low latency and forwards input events, enabling developers to test apps without touching the phone. The tool works on Windows, macOS, and Linux.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/85360ef8482acccdc1090d3cdb2687b26ebe904d6f006611bb0b2c68c361b954/Genymobile/scrcpy",
+          "related": {}
+        },
+        {
+          "title": "Jakeschincariol/youtube-agent-skill",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 10053,
+          "score": 2.0,
+          "id": "e2805d33a9a28944e7702aa474f553940f6933d1",
+          "summary": "youtube-agent-skill is a Python package offering eleven Claude‑based automation skills for YouTube channel management, including hook generation, title/thumbnail pairing, and retention analysis.",
+          "detail": "The skills provide scripted content ideas, edit decision lists derived from transcripts, and a Shorts cutter, all under an MIT license. They aim to streamline video production and improve viewer engagement.",
+          "key_points": [
+            "MIT license"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/776e31bdde893bfe8a17667ff0acfba77876e4b8ecc06437da05e5c79c5812df/Jakeschincariol/youtube-agent-skill",
+          "related": {}
+        },
+        {
+          "title": "NuoRan/GameScrcpy",
+          "url": "https://github.com/NuoRan/GameScrcpy",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 833,
+          "score": 2.0,
+          "id": "dc1234918a2f6288dbc2e39d526317950f8aa2c5",
+          "summary": "GameScrcpy is a C++ application that lets Windows users play Android games using keyboard, mouse, and gamepad with low‑latency screen mirroring and custom input mapping.",
+          "detail": "It adds blueprint and TypeScript logic for flexible control schemes, turning mobile games into PC‑style experiences. The tool focuses on reducing input lag for competitive play.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/60adef1c5bf670a270f7ce4c3065556386309b0d895d5838e2b6e4f15523c187/NuoRan/GameScrcpy",
+          "related": {}
+        },
+        {
+          "title": "RPCS3/rpcs3",
+          "url": "https://github.com/RPCS3/rpcs3",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 20634,
+          "score": 2.0,
+          "id": "d2d88c3c084e17db755d7d1b476ae643a1d99d8e",
+          "summary": "RPCS3 is a C++ PlayStation 3 emulator and debugger that enables running PS3 games on PC hardware.",
+          "detail": "The project continues to improve compatibility and performance, offering debugging tools for developers. It supports a range of games, though some still require specific configuration.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/6520784/1de50c2b-b0a4-4dd9-8f85-f48a51a6fe8c",
+          "related": {}
+        },
+        {
+          "title": "Shubhamsaboo/awesome-llm-apps",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 148077,
+          "score": 2.0,
+          "id": "b409dc7b8493b72378e884c89cdd651343e64c0f",
+          "summary": "A curated GitHub repository lists over 100 free, open‑source AI agents, agent skills, and Retrieval‑Augmented Generation (RAG) applications.",
+          "detail": "The collection aggregates Python implementations for various LLM‑driven tasks, providing ready‑to‑run examples and reusable components. It targets developers building conversational assistants, tool‑using bots, and knowledge‑base query systems. The repo is actively maintained and welcomes contributions, making it a practical starter kit for rapid prototyping.",
+          "key_points": [
+            "100+ AI agents"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/660e7630af328b5cfc6708a6e71e6664c88279b34a3a09c3b4c981fddba0882a/Shubhamsaboo/awesome-llm-apps",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
