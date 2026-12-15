@@ -104,6 +104,11 @@
 "title": "fabio-rovai/open-ontologies",
 "url": "https://github.com/fabio-rovai/open-ontologies"
 },
+"025bf1d84b6b749109377d9e7ffe69b2ffaab46c": {
+"date": "2026-12-15",
+"title": "Graphics on a 16×2 LCD",
+"url": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/"
+},
 "025e7cba4b873e5693126e2a743957883608cf8c": {
 "date": "2026-12-08",
 "title": "Can Bag Semantics Be Declarative?",
@@ -529,11 +534,6 @@
 "title": "A Switchboard Operator Simulator, On Real Hardware",
 "url": "https://hackaday.com/2026/11/24/a-switchboard-operator-simulator-on-real-hardware/"
 },
-"0d88eaa1830b5f5119b854718441aa33e86a80a8": {
-"date": "2026-09-15",
-"title": "OpenBMB/VoxCPM",
-"url": "https://github.com/OpenBMB/VoxCPM"
-},
 "0dc3cf0b7c98dcde7cee9fa081b12b2c28e359be": {
 "date": "2026-10-29",
 "title": "The future of the firm",
@@ -549,20 +549,15 @@
 "title": "OpenMQPI: An MLIR-based Pipeline to Offload Quantum Circuits via OpenMP",
 "url": "https://arxiv.org/abs/2610.18056v1"
 },
+"0e92c12a15fd1d06c1a9dafbbd8ac5ff38b4e2fc": {
+"date": "2026-12-15",
+"title": "DanielSWolf/rhubarb-lip-sync",
+"url": "https://github.com/DanielSWolf/rhubarb-lip-sync"
+},
 "0e9f71a63a86e1dc36d0590c9199e55620cd6268": {
 "date": "2026-09-16",
 "title": "Security updates for Tuesday",
 "url": "https://lwn.net/Articles/1094469/"
-},
-"0ea5d182af4c92a57db8096b8bdb2fdd7dfe44a3": {
-"date": "2026-09-15",
-"title": "Security updates for Monday",
-"url": "https://lwn.net/Articles/1094211/"
-},
-"0eabfd18351a5cfebae500e755a47e241eed56c8": {
-"date": "2026-09-15",
-"title": "Writing an ESP32 Bluetooth Printer Driver In Two Acts",
-"url": "https://hackaday.com/2026/09/14/writing-an-esp32-bluetooth-printer-driver-in-two-acts/"
 },
 "0ec2e85bbcc05e69c454b55386a7ecefbffdb825": {
 "date": "2026-10-29",
@@ -679,11 +674,6 @@
 "title": "Model: LiquidAI/LFM3-1.7B",
 "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
 },
-"111943343d4f7edc962cadba307e733276d77a00": {
-"date": "2026-09-15",
-"title": "Model: tencent/AuK",
-"url": "https://huggingface.co/tencent/AuK"
-},
 "112b5f00879d4fef3be367032aa59a57159f98cd": {
 "date": "2026-10-09",
 "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
@@ -723,6 +713,11 @@
 "date": "2026-09-25",
 "title": "Concurrent Split Learning Through Stable Client Clustering",
 "url": "https://arxiv.org/abs/2609.29395v1"
+},
+"11bdab0fc725cef93f4e967f497eb8809b23edf8": {
+"date": "2026-12-15",
+"title": "EmuSpMM: Emulating FP64 Sparse Matrix-Matrix Multiplication on AI-Centric Accelerators",
+"url": "https://arxiv.org/abs/2612.22735v1"
 },
 "11cb449265caaa8f6a05a8811b16005767c53118": {
 "date": "2026-11-29",
@@ -903,6 +898,11 @@
 "date": "2026-09-20",
 "title": "Model: convaiinnovations/laya",
 "url": "https://huggingface.co/convaiinnovations/laya"
+},
+"167ec1eb35a6ad1b997e492ccacd804bcc5f470f": {
+"date": "2026-12-15",
+"title": "danieldaeschle/rusty-teams",
+"url": "https://github.com/danieldaeschle/rusty-teams"
 },
 "16a7b27ed0ae9a7589c93514face6cdccc810d1c": {
 "date": "2026-09-16",
@@ -1424,11 +1424,6 @@
 "title": "Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases",
 "url": "https://arxiv.org/abs/2611.07579v1"
 },
-"2387aa514cbc8a0b8fddbfe4e147d4993d870bf7": {
-"date": "2026-09-15",
-"title": "OpenTTD/OpenTTD",
-"url": "https://github.com/OpenTTD/OpenTTD"
-},
 "23b94c697622500fcf7d46f91907d47f40d35583": {
 "date": "2026-11-10",
 "title": "CodeRabbit scales agentic software development and ships 20x more",
@@ -1684,11 +1679,6 @@
 "title": "DuarteSantos8/openGym",
 "url": "https://github.com/DuarteSantos8/openGym"
 },
-"296d33defd03a1b2463973471461c0abc893e728": {
-"date": "2026-09-15",
-"title": "How Fyxer built an AI executive assistant people trust",
-"url": "https://openai.com/index/fyxer"
-},
 "298c8de07d18f423dad39eb2358f85464fd4cd53": {
 "date": "2026-10-24",
 "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
@@ -1884,6 +1874,11 @@
 "title": "How Ropes & Gray is developing AI for transactional diligence",
 "url": "https://openai.com/index/ropes-gray-ai-diligence"
 },
+"2de5bdeac910c03362a15a0b0b2cab7fb61b9d6f": {
+"date": "2026-12-15",
+"title": "AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload",
+"url": "https://arxiv.org/abs/2612.22614v1"
+},
 "2df8a6fef2761d9c285a3f5ec4a24448089b89ee": {
 "date": "2026-11-05",
 "title": "A Comparative Study of Importance Attribution to Columns in Deep Learning over Relational Databases",
@@ -1908,6 +1903,11 @@
 "date": "2026-11-13",
 "title": "Scalable Conversational Assessment: Chat-Based Exams with a Two-Agent LLM Pipeline",
 "url": "https://arxiv.org/abs/2611.17220v1"
+},
+"2eb35ee496166010ea8110c96c3a1266ed014cba": {
+"date": "2026-12-15",
+"title": "The FIFO Queue Is in Common2",
+"url": "https://arxiv.org/abs/2612.22825v1"
 },
 "2ec9060bd9533f2e2cfb0b928f018c2ac51fecb9": {
 "date": "2026-12-11",
@@ -2024,11 +2024,6 @@
 "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
 "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/"
 },
-"30c3ab9e97c888deada0090be7a6c9138517d3e0": {
-"date": "2026-09-15",
-"title": "Emacs arbitrary code execution flaw",
-"url": "https://lwn.net/Articles/1094224/"
-},
 "30dc1b1c85a56a81d5d519499bee91a33f6b75f9": {
 "date": "2026-10-21",
 "title": "SWatcher+: A Holistic Approach to Deploying Learned Cardinality Estimators in a Dynamic Setting",
@@ -2063,11 +2058,6 @@
 "date": "2026-10-28",
 "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
 "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
-},
-"31fa1fe3afe5676294026a02f1b45aad25be879e": {
-"date": "2026-09-15",
-"title": "Distributed Systems Classics (2017)",
-"url": "https://nvartolomei.com/dist-sys-classics/"
 },
 "3240553648123010f9917a2650df2eff5af828df": {
 "date": "2026-11-29",
@@ -2123,6 +2113,11 @@
 "date": "2026-11-13",
 "title": "A Desktop OS for the ESP32-P4",
 "url": "https://hackaday.com/2026/11/12/a-desktop-os-for-the-esp32-p4/"
+},
+"334780f6fc59c86b72ae626c48b04b9d0ca53052": {
+"date": "2026-12-15",
+"title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+"url": "https://arxiv.org/abs/2612.22688v1"
 },
 "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce": {
 "date": "2026-12-12",
@@ -2374,6 +2369,11 @@
 "title": "Harness-Zero: Harness Distillation via Agent-as-Harness",
 "url": "https://arxiv.org/abs/2609.24974v1"
 },
+"3c1ab42e2e54b2ae65349f6938599141896fb07a": {
+"date": "2026-12-15",
+"title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+"url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+},
 "3c375cd276910113f1f189b0adb45c1017cf15b6": {
 "date": "2026-11-10",
 "title": "Free Your Harley From The Dealer",
@@ -2438,6 +2438,11 @@
 "date": "2026-10-21",
 "title": "Jamailar/Beav",
 "url": "https://github.com/Jamailar/Beav"
+},
+"3de13b42e404c8302ffbab609e0c8670a25364c7": {
+"date": "2026-12-15",
+"title": "anthropics/claude-plugins-official",
+"url": "https://github.com/anthropics/claude-plugins-official"
 },
 "3df84c61681a2322f107ce798b09c9028b478b92": {
 "date": "2026-09-17",
@@ -2608,6 +2613,11 @@
 "date": "2026-12-11",
 "title": "Security updates for Friday",
 "url": "https://lwn.net/Articles/1113163/"
+},
+"4474ad40f1555cd46d463ce5cf5e86f73deb8f60": {
+"date": "2026-12-15",
+"title": "Dynamic Weird Machine Programming",
+"url": "https://openai.com/index/dynamic-weird-machine-programming"
 },
 "449f4225e94c88b7020cf97a9edd8f505d64c611": {
 "date": "2026-10-07",
@@ -2873,11 +2883,6 @@
 "date": "2026-11-16",
 "title": "Our new blog for science",
 "url": "https://openai.com/index/our-new-blog-for-science"
-},
-"4b207955829d044ffbe75fa741114551cf7a5341": {
-"date": "2026-09-15",
-"title": "dgtlmoon/changedetection.io",
-"url": "https://github.com/dgtlmoon/changedetection.io"
 },
 "4b2ac32b486c5e125a4cc07f8e9d316125da8cf6": {
 "date": "2026-09-16",
@@ -3718,6 +3723,11 @@
 "date": "2026-10-28",
 "title": "HKUDS/AutoSwarm",
 "url": "https://github.com/HKUDS/AutoSwarm"
+},
+"6276ecf02783ca15b81a14020947d0dc3b700445": {
+"date": "2026-12-15",
+"title": "AI use is accelerating. So is the gap between companies.",
+"url": "https://openai.com/index/enterprise-ai-in-2027"
 },
 "629b5f0ddea94d20bf6497c9540504d862f6a460": {
 "date": "2026-11-06",
@@ -4854,11 +4864,6 @@
 "title": "KOSMOS: Self-scheduling Persistent Kernels for Communication-Compute Overlap",
 "url": "https://arxiv.org/abs/2611.07477v1"
 },
-"80e4f50f1b8d7580bef65576815ac31d9aa9d7a5": {
-"date": "2026-09-15",
-"title": "alphaXiv/OpenResearch",
-"url": "https://github.com/alphaXiv/OpenResearch"
-},
 "814b7d5ac5057c544a4303959f6a15cfa1d3f3bb": {
 "date": "2026-11-10",
 "title": "Model: Viggle/Viggle-Remake",
@@ -4983,6 +4988,11 @@
 "date": "2026-11-20",
 "title": "Matching Architecture to Workload: Comparing RISC-V Parallel Accelerators for Energy-Efficient Embedded Computing",
 "url": "https://arxiv.org/abs/2611.25947v1"
+},
+"84527041febee0a7b82ca2e8f5b6fdd73eb6c1fb": {
+"date": "2026-12-15",
+"title": "[$] Cancellation support in BPF",
+"url": "https://lwn.net/Articles/1112695/"
 },
 "846d04b8aa6fc8e4af795dee1af0ef8c745029ec": {
 "date": "2026-10-25",
@@ -5804,11 +5814,6 @@
 "title": "figma/mcp-server-guide",
 "url": "https://github.com/figma/mcp-server-guide"
 },
-"9ba9156b390aff049da09208fe1cd002e6b00aec": {
-"date": "2026-09-15",
-"title": "Crosstalk-Solutions/project-nomad",
-"url": "https://github.com/Crosstalk-Solutions/project-nomad"
-},
 "9c2a32598f63d48f3bc4af07700e83fec280b349": {
 "date": "2026-11-24",
 "title": "Debian Comes to the Surface Duo 2",
@@ -6054,11 +6059,6 @@
 "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
 "url": "https://cohere.com/blog/transcribe-2"
 },
-"a30fa64ecd3d367d8d6ca3ca6b36aba50e3b7a59": {
-"date": "2026-09-15",
-"title": "GNU Core Utilities 9.12 released",
-"url": "https://lwn.net/Articles/1094312/"
-},
 "a391dcf39355b4e28cbebfc90c65c1cc2f36f995": {
 "date": "2026-11-10",
 "title": "Security updates for Monday",
@@ -6184,11 +6184,6 @@
 "title": "vercel-labs/json-render",
 "url": "https://github.com/vercel-labs/json-render"
 },
-"a6e8517be7d46e2940fbe8de8ca1165b128d5c28": {
-"date": "2026-09-15",
-"title": "Upcoming: Codeforces Round (Div. 3)",
-"url": "https://codeforces.com/contests/2266"
-},
 "a700e1d71183cf9a0a93d3a24a3763ca6d5dcbb7": {
 "date": "2026-10-15",
 "title": "Using an ESP32-C3’s RF Hardware for DVB-S2 Video Transmission",
@@ -6263,6 +6258,11 @@
 "date": "2026-09-29",
 "title": "Show HN: PaperMono, e-ink fridge magnet shopping list with mobile web page",
 "url": "https://github.com/seamusc/papermono-shopping-list"
+},
+"a8710bda1c0d201090bf9223c86ed552946985aa": {
+"date": "2026-12-15",
+"title": "Policy principles for embedding independent evaluators in frontier AI companies",
+"url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
 },
 "a885ed61f54a415a08d1866acde4d0ebc6368a44": {
 "date": "2026-10-02",
@@ -6679,11 +6679,6 @@
 "title": "abhinavxd/libredesk",
 "url": "https://github.com/abhinavxd/libredesk"
 },
-"b401eeebb1cd378566880cb7d88ba34fa414c7b3": {
-"date": "2026-09-15",
-"title": "OpenArch – PyTorch implementations of modern LLM architectures",
-"url": "https://github.com/anuj0456/OpenArch"
-},
 "b409dc7b8493b72378e884c89cdd651343e64c0f": {
 "date": "2026-12-14",
 "title": "Shubhamsaboo/awesome-llm-apps",
@@ -6798,6 +6793,11 @@
 "date": "2026-11-22",
 "title": "Automation For The Swimming Pool",
 "url": "https://hackaday.com/2026/11/21/automation-for-the-swimming-pool/"
+},
+"b75074ac4725ec4cb2a99c425e256374969924ff": {
+"date": "2026-12-15",
+"title": "Telly Boy Makes Color TV On Any Microcontroller",
+"url": "https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/"
 },
 "b770729e708d70991016e9469a0ef2c89fc74272": {
 "date": "2026-11-07",
@@ -6914,6 +6914,11 @@
 "title": "[$] Last rites for Gentoo's Chromium package",
 "url": "https://lwn.net/Articles/1097760/"
 },
+"bb18d9852ed181ecccfeb66a4794baf5c07e530e": {
+"date": "2026-12-15",
+"title": "LLM Memory Calculator",
+"url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+},
 "bb4bafbe9a495f87b2ed33db4dcb801558f1a50d": {
 "date": "2026-11-16",
 "title": "SunshineStream/Sunshine",
@@ -6963,6 +6968,11 @@
 "date": "2026-09-23",
 "title": "MAGIC: Mixed-Granularity Agent Graphs via Incremental Construction with Dense-Reward Reinforcement Learning",
 "url": "https://arxiv.org/abs/2609.26667v1"
+},
+"bc28fb2b740227acda0f27c135e491463608f63d": {
+"date": "2026-12-15",
+"title": "Better Firmware For Your Chinese Scopemeter",
+"url": "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/"
 },
 "bc371631f4a4bebb66de98f9e2aa3602c020896f": {
 "date": "2026-10-03",
@@ -7208,6 +7218,11 @@
 "date": "2026-09-23",
 "title": "Digital Upgrade Brings Medium Format Camera Into the 21st Century",
 "url": "https://hackaday.com/2026/09/22/digital-upgrade-brings-medium-format-camera-into-the-21st-century/"
+},
+"c3309756f28d6a22d499741c551463baab82c8ac": {
+"date": "2026-12-15",
+"title": "microsoft/microsoft-ui-xaml",
+"url": "https://github.com/microsoft/microsoft-ui-xaml"
 },
 "c3530cb12d1318c65471b052622ad383cf17f6bc": {
 "date": "2026-10-03",
@@ -7829,6 +7844,11 @@
 "title": "eMudhra intermediate CA compromise",
 "url": "https://lwn.net/Articles/1101643/"
 },
+"d08c914456ec3aae7a47bd109ac03c9174f36747": {
+"date": "2026-12-15",
+"title": "Security updates for Tuesday",
+"url": "https://lwn.net/Articles/1114183/"
+},
 "d0a3a7f662b58965bac4af6309f496652b034a9c": {
 "date": "2026-11-25",
 "title": "An Indic Voice Agent with CUGA",
@@ -7929,6 +7949,11 @@
 "title": "Model: google/cellgemma-e4b",
 "url": "https://huggingface.co/google/cellgemma-e4b"
 },
+"d3631f9d6a96e3083d95d99fdfc5ce7a0729c017": {
+"date": "2026-12-15",
+"title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+"url": "https://arxiv.org/abs/2612.22787v1"
+},
 "d374e5dcfaabd93943b01830f5edac52bc02c51a": {
 "date": "2026-11-03",
 "title": "beenuar/AiSOC",
@@ -8024,6 +8049,11 @@
 "title": "NVIDIA/Model-Optimizer",
 "url": "https://github.com/NVIDIA/Model-Optimizer"
 },
+"d5569a78b6464548cfb10bc57e7b0747ee82be45": {
+"date": "2026-12-15",
+"title": "Kdenlive 26.12 released",
+"url": "https://lwn.net/Articles/1114207/"
+},
 "d58dee8f9cd29ba188a1214ed902858d04423b0b": {
 "date": "2026-12-01",
 "title": "CES: A Validated, Reproducible, and Scalable Simulator for the Edge-Cloud Continuum",
@@ -8084,20 +8114,10 @@
 "title": "EvoRouter: Cost-Efficient Multi-Agent Routing via Insight-Guided On-Policy Distillation",
 "url": "https://arxiv.org/abs/2610.35690v1"
 },
-"d6a7dfa29ede4307be6a4da34e3077c7ff122f04": {
-"date": "2026-09-15",
-"title": "CluvexStudio/Aether",
-"url": "https://github.com/CluvexStudio/Aether"
-},
 "d6c475736b61890350dd74deb2ed18a5a39e231e": {
 "date": "2026-10-15",
 "title": "AI Controls iPhone Via ESP32",
 "url": "https://hackaday.com/2026/10/14/ai-controls-iphone-via-esp32/"
-},
-"d6dce00fbe66c3e54bfe41020e743eeba7fe0d18": {
-"date": "2026-09-15",
-"title": "[$] Lessons learned as the Debian Project Leader",
-"url": "https://lwn.net/Articles/1093381/"
 },
 "d72857179689816c4a055bb2f4d2573186e1dda2": {
 "date": "2026-12-12",
@@ -8364,6 +8384,11 @@
 "title": "Decapitation Seems Like a Great Way to Start X-Mas Decorating",
 "url": "https://hackaday.com/2026/11/20/decapitation-seems-like-a-great-way-to-start-x-mas-decorating/"
 },
+"dd903e4aaa402e27a8c17f809222b0384dc06621": {
+"date": "2026-12-15",
+"title": "NextAgentX/qoder-trae-workbuddy-switch",
+"url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch"
+},
 "ddb014c95c2fc3d53201f7bc118aab230210f869": {
 "date": "2026-10-16",
 "title": "Flare-Animate/Flare",
@@ -8448,11 +8473,6 @@
 "date": "2026-11-15",
 "title": "ggml-org/ggml",
 "url": "https://github.com/ggml-org/ggml"
-},
-"dfef2a05e45944c593f8234a08f45c58d1f2486a": {
-"date": "2026-09-15",
-"title": "More than 9,000 patches total in the seven stable kernels for Monday",
-"url": "https://lwn.net/Articles/1093985/"
 },
 "e016bffc20c688990d9d1c057f2289fb77a5a983": {
 "date": "2026-12-09",
@@ -8604,6 +8624,11 @@
 "title": "confeden/Antigravity",
 "url": "https://github.com/confeden/Antigravity"
 },
+"e438177a303b20001489dbf3b2495cb25caf4019": {
+"date": "2026-12-15",
+"title": "Deciding the Existence of Multiphase-Linear Ranking Functions for Affine Loops",
+"url": "https://arxiv.org/abs/2612.22710v1"
+},
 "e49b8615b8ac1246136e4cbd3768ee2a1d9400f9": {
 "date": "2026-09-29",
 "title": "Rizzo-AI-Academy/rizzo-pii",
@@ -8678,6 +8703,11 @@
 "date": "2026-10-07",
 "title": "NTS: Authenticated Time at Meta",
 "url": "https://engineering.fb.com/2026/10/06/production-engineering/nts-authenticated-time-at-meta/"
+},
+"e61933a35406404c4855557ed6baf68a9c0993c5": {
+"date": "2026-12-15",
+"title": "MariaDB/server",
+"url": "https://github.com/MariaDB/server"
 },
 "e61e31f6225926bdf349bca9c8e2b2191f46a765": {
 "date": "2026-10-15",
@@ -9059,6 +9089,11 @@
 "title": "Model: Pika-Labs/Pika-H3-Flex",
 "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex"
 },
+"ee80c8b267d0d138b157a2b6cd3d05defff6a52c": {
+"date": "2026-12-15",
+"title": "Go Contributions in the LLM Era",
+"url": "https://go.dev/blog/llm-era"
+},
 "eeb0715de50ebbe6942951f3aa432d88c4435163": {
 "date": "2026-10-09",
 "title": "SethRobinson/Patchy",
@@ -9093,6 +9128,11 @@
 "date": "2026-11-25",
 "title": "LLM agents work for their parent companies, not for you",
 "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"
+},
+"ef9f45ea8157f86d4a74dfe310145890ab7e6877": {
+"date": "2026-12-15",
+"title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+"url": "https://arxiv.org/abs/2612.22959v1"
 },
 "efa336573197379632b0296f2070ba796a2b13a7": {
 "date": "2026-12-08",
@@ -9233,6 +9273,11 @@
 "date": "2026-10-21",
 "title": "Record Types Everywhere",
 "url": "https://arxiv.org/abs/2610.27519v1"
+},
+"f41a806832c346b468aef9bb03f1d60f52565967": {
+"date": "2026-12-15",
+"title": "3M open-weight models, and what's inside one",
+"url": "https://ngrok.com/blog/open-weight-models"
 },
 "f4a23be1941da8be0e24008b9f866234ee1218e4": {
 "date": "2026-12-10",
