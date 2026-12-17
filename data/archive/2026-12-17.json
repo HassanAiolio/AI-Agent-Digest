@@ -1,0 +1,771 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:44:00+00:00",
+  "stats": {
+    "fetched": 225,
+    "new_after_dedupe": 168,
+    "published": 28,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 19,
+      "supported": 19,
+      "dropped": 0,
+      "unverifiable": 3,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your GPU just got a new roommate: a 27‑billion‑parameter web agent.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "MolmoWeb2 tops visual web benchmarks",
+        "body": "**Visual web agents get bigger:** MolmoWeb2’s 27B model hits 75.3% on Online‑Mind2Web and solves 46% of Odysseys tasks. The 2B variant runs on an 8 GB GPU.",
+        "why": "Higher‑capacity agents mean fewer API calls for complex web automation.",
+        "ids": [
+          "4e5dce42be8e8f7c13989ca032276e5eb5983bd4"
+        ]
+      },
+      {
+        "kicker": "Filesystem",
+        "headline": "PruneFS trims redundant checkpoints",
+        "body": "**Coding agents shed weight:** PruneFS adds regeneration‑aware checkpointing to OverlayFS, skipping reproducible files and shrinking workspace snapshots.",
+        "why": "Smaller checkpoints speed up CI pipelines for AI‑assisted coding tools.",
+        "ids": [
+          "0231ee1bdec933ff273f394130790fb1c9fd46e9"
+        ]
+      },
+      {
+        "kicker": "LLM serving",
+        "headline": "CP‑KV sharding cuts context redundancy",
+        "body": "**Memory traffic gets smarter:** CP‑KV Sharding introduces page‑orthogonal KV sharding, lowering duplicate data across GPU HBM, host cache, and transfers.",
+        "why": "Less redundancy lets you serve longer contexts without extra hardware.",
+        "ids": [
+          "869f8a1965f3bea1acb3d7c06661acc06fc20e81"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Multimodal switch:** ThinkMorph‑MiHa flips between visual imagination and tool use when one fails.",
+        "id": "f231beb380ed352404c8881d323c09e75c52ed91"
+      },
+      {
+        "text": "**Private tables:** NIFTSy builds synthetic tabular data with differential privacy and LLM‑generated text.",
+        "id": "0fbc67dad009018cd251459afc35608381db1608"
+      },
+      {
+        "text": "**Kernel update:** Linux 6.12 lands in Debian, with patches across AlmaLinux and Fedora.",
+        "id": "7f90fcdff6228071a457d2ee8eb60f7e093452c6"
+      },
+      {
+        "text": "**Hardware standard:** Anthropic teams with Arm to evolve the Model Hardware Standard.",
+        "id": "73cb4416c8e9f4445363520f02f779f707cfd008"
+      },
+      {
+        "text": "**IDE for .NET:** Zaneris/passenger offers a cross‑platform Avalonia‑based C# IDE.",
+        "id": "a760bdf224d238bce222aec7f4d202c55a806e75"
+      }
+    ],
+    "number": {
+      "value": "27B",
+      "label": "parameter count of MolmoWeb2’s top model",
+      "id": "4e5dce42be8e8f7c13989ca032276e5eb5983bd4"
+    },
+    "sign_off": "Catch you tomorrow, with fewer bugs and more bytes.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "0275e5550b966323ea5ed6f3e967a5f2b7763449",
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2299",
+      "source": "Codeforces",
+      "starts": "2026-12-20T09:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 20 Dec 09:05 UTC"
+    },
+    {
+      "id": "83875722b6fb3b622dc79f8b6c2551d9b4c4c33e",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "url": "https://codeforces.com/contests/2302",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "7c30f50fac4ef162d530c1364dba03e0f23b7fba",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "url": "https://codeforces.com/contests/2303",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "a6c94363d96c6c07715ca2736a62db914ff9fc55",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2304",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27067v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-16T17:54:57+00:00",
+      "points": null,
+      "score": 8.5,
+      "id": "4e5dce42be8e8f7c13989ca032276e5eb5983bd4",
+      "summary": "MolmoWeb2 offers open visual web agents ranging from 2B to 27B parameters, with the 27B model achieving 75.3% on Online-Mind2Web and solving 46.0% of Odysseys tasks.",
+      "detail": "The agents are fully open, allowing inspection of training data and reinforcement learning pipelines. MolmoWeb2-27B matches proprietary GPT-6.2 Astra and Fable 5.2 performance while the smallest model runs on consumer hardware. The release includes detailed analysis of data, harness design, and fine‑tuning stages.",
+      "key_points": [
+        "27B model",
+        "75.3% Online-Mind2Web",
+        "8GB GPU for 2B"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.27115v1",
+      "source": "arXiv cs.CV",
+      "section": "ai-ml",
+      "published": "2026-12-16T18:20:35+00:00",
+      "points": null,
+      "score": 8.0,
+      "id": "f231beb380ed352404c8881d323c09e75c52ed91",
+      "summary": "ThinkMorph-MiHa is a single multimodal model that learns both visual imagination and tool‑use routes and can switch between them when one fails.",
+      "detail": "Training presents both routes on the same questions, decoupling route choice from dataset bias. A small fraction of trajectories are forced to change routes, encouraging mutual reinforcement. This unified approach aims to improve robustness across diverse visual reasoning tasks.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+      "url": "https://arxiv.org/abs/2612.27110v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-16T18:16:10+00:00",
+      "points": null,
+      "score": 8.0,
+      "id": "0fbc67dad009018cd251459afc35608381db1608",
+      "summary": "NIFTSy is a privacy‑aware, training‑free framework that synthesizes structured tabular columns with a differentially private Gaussian copula and generates free‑text columns via few‑shot LLM prompting.",
+      "detail": "The modular design separates structured data generation from free‑text synthesis, reducing privacy risk while keeping costs low. Retrieved examples guide the LLM to match desired length, vocabulary, and style. The approach avoids exposing sensitive records during training or inference.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "PruneFS: Regeneration-Aware Filesystem Checkpointing for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.26545v1",
+      "source": "arXiv cs.OS",
+      "section": "cs-research",
+      "published": "2026-12-16T13:20:34+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "0231ee1bdec933ff273f394130790fb1c9fd46e9",
+      "summary": "PruneFS introduces regeneration‑aware checkpointing for coding‑agent workspaces, extending OverlayFS to avoid storing reproducible files.",
+      "detail": "By distinguishing files that can be regenerated (e.g., build artifacts) from those that must be persisted, PruneFS reduces storage overhead while keeping tools transparent to the agent.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks",
+      "url": "https://arxiv.org/abs/2612.26405v1",
+      "source": "arXiv cs.DB",
+      "section": "cs-research",
+      "published": "2026-12-16T11:38:57+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "045d4c63ba69924c5f4b3011f9b51f547d4953eb",
+      "summary": "OPAQUE‑Nets provide a framework that learns to solve prescriptive analytics queries by encoding MILPs as graphs and training constrained neural networks.",
+      "detail": "The approach adds a polytope projection layer to a graph neural network, aiming to speed up query optimization for large, latency‑sensitive mixed‑integer linear programs.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.27067v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-16T17:54:57+00:00",
+          "points": null,
+          "score": 8.5,
+          "id": "4e5dce42be8e8f7c13989ca032276e5eb5983bd4",
+          "summary": "MolmoWeb2 offers open visual web agents ranging from 2B to 27B parameters, with the 27B model achieving 75.3% on Online-Mind2Web and solving 46.0% of Odysseys tasks.",
+          "detail": "The agents are fully open, allowing inspection of training data and reinforcement learning pipelines. MolmoWeb2-27B matches proprietary GPT-6.2 Astra and Fable 5.2 performance while the smallest model runs on consumer hardware. The release includes detailed analysis of data, harness design, and fine‑tuning stages.",
+          "key_points": [
+            "27B model",
+            "75.3% Online-Mind2Web",
+            "8GB GPU for 2B"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+          "url": "https://arxiv.org/abs/2612.27115v1",
+          "source": "arXiv cs.CV",
+          "section": "ai-ml",
+          "published": "2026-12-16T18:20:35+00:00",
+          "points": null,
+          "score": 8.0,
+          "id": "f231beb380ed352404c8881d323c09e75c52ed91",
+          "summary": "ThinkMorph-MiHa is a single multimodal model that learns both visual imagination and tool‑use routes and can switch between them when one fails.",
+          "detail": "Training presents both routes on the same questions, decoupling route choice from dataset bias. A small fraction of trajectories are forced to change routes, encouraging mutual reinforcement. This unified approach aims to improve robustness across diverse visual reasoning tasks.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+          "url": "https://arxiv.org/abs/2612.27110v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-16T18:16:10+00:00",
+          "points": null,
+          "score": 8.0,
+          "id": "0fbc67dad009018cd251459afc35608381db1608",
+          "summary": "NIFTSy is a privacy‑aware, training‑free framework that synthesizes structured tabular columns with a differentially private Gaussian copula and generates free‑text columns via few‑shot LLM prompting.",
+          "detail": "The modular design separates structured data generation from free‑text synthesis, reducing privacy risk while keeping costs low. Retrieved examples guide the LLM to match desired length, vocabulary, and style. The approach avoids exposing sensitive records during training or inference.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "A Framework for Anonymizing Unstructured Data",
+          "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-17T00:30:37+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "5a24afdabc98c83ae3174d62b65a560a2cfb669c",
+          "summary": "Meta describes a suite of transformation techniques that dramatically lower identifiability of unstructured text, making re‑identification risk very low.",
+          "detail": "The methods focus on reducing personal data traces without destroying textual utility, targeting both external attackers and internal reverse‑engineering attempts. The blog outlines practical guidelines for deploying these techniques in production pipelines.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/A-Framework-For-Anonymizing-Unstructured-Data-1.png",
+          "related": {
+            "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+            "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+            "date": "2026-12-14",
+            "id": "05d8df10861dbb50afc5e4566d01a33073881376"
+          }
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "source": "deepmind blog",
+          "section": "ai-ml",
+          "published": "2026-12-16T16:00:35+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "23695ecd0b830734f6ab9a0c3f2b76ddc7fbea3a",
+          "summary": "DeepMind announces Gemini Titanium as a new system aimed at advancing frontier cyber‑defense capabilities.",
+          "detail": "The brief mentions Gemini Titanium’s role in strengthening defensive AI but provides no technical specifics. The announcement signals DeepMind’s continued investment in security‑focused research.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+          "related": {
+            "title": "Gemini Decision 2: A frontier decision model",
+            "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+            "date": "2026-12-16",
+            "id": "547eb3e54a832c108f7de01eb7743e6369c614b7"
+          }
+        },
+        {
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "source": "Anthropic",
+          "section": "ai-ml",
+          "published": null,
+          "points": null,
+          "score": 3.0,
+          "id": "73cb4416c8e9f4445363520f02f779f707cfd008",
+          "summary": "Anthropic reports a partnership with Arm to evolve the Model Hardware Standard for future AI models.",
+          "detail": "The collaboration seeks to align hardware design with the needs of large language models, aiming for better performance and efficiency. Details on specifications or timelines were not disclosed.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+          "related": {
+            "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+            "date": "2026-12-07",
+            "id": "cf520d8e4c1379545c2fdb08bda308fab34694b7"
+          }
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "source": "deepmind blog",
+          "section": "ai-ml",
+          "published": "2026-12-16T20:03:38+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "057414f2b5dcbfa76a9113a6cf1eb526e75fd583",
+          "summary": "DeepMind released Gemini Live 1 and Gemini Live Duplex 1, extending its conversational AI models with real‑time interaction capabilities.",
+          "detail": "The new variants aim to improve latency and fluidity in multi‑turn dialogues, building on the Gemini family architecture. They are positioned as a step toward more natural, continuous conversations without requiring explicit turn‑taking.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+          "related": {}
+        },
+        {
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-16T12:20:44+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "19e31c1d63ba9b9d7bce8dfe232973f5597378ab",
+          "summary": "Hugging Face announced a Memo Series blog to share internal research, engineering practices, and product updates.",
+          "detail": "The series will publish short posts covering topics such as model optimization, dataset curation, and community tooling. It is intended for developers and researchers who follow Hugging Face developments closely.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Model: BILGEM-AI/Bilge-9B-base",
+          "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-07-17T13:46:01.000Z",
+          "points": 615,
+          "score": 1.5,
+          "id": "58ae5cc91aa29f313197ee03ec3ba5f76c522b56",
+          "summary": "The BilgEM‑AI Bilge‑9B‑base model on Hugging Face has reached 6,670 downloads and 615 likes.",
+          "detail": "Bilge‑9B‑base is a 9‑billion‑parameter text‑generation model targeting Turkish language tasks. It is listed under the HF trending models and is available under a permissive license for research and commercial use.",
+          "key_points": [
+            "6,670 downloads",
+            "615 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/BILGEM-AI/Bilge-9B-base.png",
+          "related": {}
+        },
+        {
+          "title": "Model: Cloudflare/clef-2",
+          "url": "https://huggingface.co/Cloudflare/clef-2",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-08T22:06:42.000Z",
+          "points": 482,
+          "score": 1.5,
+          "id": "2a8ecb857ec436555ca86fbfbe811b9a4ab9d2b4",
+          "summary": "Cloudflare's clef-2 image‑text‑to‑text model on Hugging Face has been downloaded 2,855 times and received 482 likes.",
+          "detail": "clef-2 is designed to generate textual descriptions from images, supporting multimodal applications. The model is part of Cloudflare's open‑source AI offerings and is released under an Apache‑2.0 license.",
+          "key_points": [
+            "2,855 downloads",
+            "482 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Cloudflare/clef-2.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "A Gentle Introduction to Xenomai (Sigma Star)",
+          "url": "https://lwn.net/Articles/1114418/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-16T15:07:32+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "1c8fc7c57014244a5ae7e5240a223fa66a044e07",
+          "summary": "The Sigma Star blog article explains how Xenomai adds a Cobalt realtime kernel alongside Linux, sharing hardware and using an interrupt pipeline.",
+          "detail": "Xenomai allows existing Linux applications to run with deterministic timing by delegating real‑time tasks to Cobalt while preserving standard Linux APIs. The interrupt pipeline arbitrates which kernel handles each interrupt, enabling mixed‑mode operation without a separate OS.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Wednesday",
+          "url": "https://lwn.net/Articles/1114412/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-16T13:59:48+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "7f90fcdff6228071a457d2ee8eb60f7e093452c6",
+          "summary": "Multiple Linux distributions released security updates on Wednesday, including a Linux 6.12 kernel for Debian and numerous package patches across AlmaLinux, Fedora, and others.",
+          "detail": "The updates address CVEs in libraries such as libexpat and graphics stacks, as well as kernel‑level fixes. Administrators are advised to apply the patches promptly to mitigate potential exploits.",
+          "key_points": [
+            "Linux 6.12 kernel",
+            "Debian updates",
+            "AlmaLinux patches"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] LWN.net Weekly Edition for December 17, 2026",
+          "url": "https://lwn.net/Articles/1112856/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-17T00:15:32+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "8f1996a451e2dbe4e60aa871b1f7ce2133b73649",
+          "summary": "LWN.net Weekly Edition for December 17, 2026 covers openSUSE governance, high memory removal, Python late-bound arguments, BPF cancellation, heterogenous scheduling, plus security briefs and announcements.",
+          "detail": "The edition aggregates multiple short items, including updates to shadow-utils, Home Assistant, OpenWrt policy, and a new Kdenlive 26.12 release, as well as community news like Fedora elections.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] Late-bound argument defaults for Python",
+          "url": "https://lwn.net/Articles/1112333/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-16T15:53:02+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "1a768d7eb86490f120179cf1da783a959822a28e",
+          "summary": "PEP 671, proposing runtime evaluation of Python function argument defaults, has been updated and reposted for discussion at the end of November.",
+          "detail": "The original proposal appeared five years ago and sparked debate about a broader deferred‑computation model, but it stalled; the author has now refreshed the draft to address earlier concerns.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Cyberdeck Hides Inside Polly Pocket",
+          "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-16T18:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "4551822758ccbc669a614b85ef25d25c09d42b67",
+          "summary": "A cyberdeck has been built inside a Polly Pocket toy, leveraging the miniature form factor of the 1980s‑era product.",
+          "detail": "The project demonstrates extreme miniaturization for portable computing, though details on specifications or capabilities are not provided in the brief excerpt.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg",
+          "related": {}
+        },
+        {
+          "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
+          "url": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-16T21:00:02+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "c5a517ddb62bce8e548012ed0aead78d3115b41c",
+          "summary": "FLOSS Weekly Episode 885 features a conversation with Lukas Sénicourt about Renart, a UI for designing and managing data flows.",
+          "detail": "Renart includes a sandbox environment for handling diverse data sources, and the episode also touches on broader topics in open‑source tooling and community practices.",
+          "key_points": [
+            "Episode 885"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "PruneFS: Regeneration-Aware Filesystem Checkpointing for Coding Agents",
+          "url": "https://arxiv.org/abs/2612.26545v1",
+          "source": "arXiv cs.OS",
+          "section": "cs-research",
+          "published": "2026-12-16T13:20:34+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "0231ee1bdec933ff273f394130790fb1c9fd46e9",
+          "summary": "PruneFS introduces regeneration‑aware checkpointing for coding‑agent workspaces, extending OverlayFS to avoid storing reproducible files.",
+          "detail": "By distinguishing files that can be regenerated (e.g., build artifacts) from those that must be persisted, PruneFS reduces storage overhead while keeping tools transparent to the agent.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks",
+          "url": "https://arxiv.org/abs/2612.26405v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-16T11:38:57+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "045d4c63ba69924c5f4b3011f9b51f547d4953eb",
+          "summary": "OPAQUE‑Nets provide a framework that learns to solve prescriptive analytics queries by encoding MILPs as graphs and training constrained neural networks.",
+          "detail": "The approach adds a polytope projection layer to a graph neural network, aiming to speed up query optimization for large, latency‑sensitive mixed‑integer linear programs.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+          "url": "https://arxiv.org/abs/2612.26616v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-16T14:04:34+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "869f8a1965f3bea1acb3d7c06661acc06fc20e81",
+          "summary": "CP-KV Sharding introduces page-orthogonal persistent KV sharding for context parallelism, reducing redundancy across GPU HBM, host cache, and transfer layers.",
+          "detail": "The design uses consensus‑free block striping with block size 16 to unify MLA latent KV, DSA index_k, and MTP draft states without altering radix prefix trees. It addresses limitations of prior sharding and SGLang broadcasts, enabling better scaling for long‑context LLM serving.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+            "url": "https://arxiv.org/abs/2612.22688v1",
+            "date": "2026-12-15",
+            "id": "334780f6fc59c86b72ae626c48b04b9d0ca53052"
+          }
+        },
+        {
+          "title": "EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
+          "url": "https://arxiv.org/abs/2612.26085v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-16T07:52:29+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "6b1a5ac81212451656937b047fe970c00b0ace34",
+          "summary": "EvoDP provides capacity‑safe admission and high prefix reuse for disaggregated LLM serving by scheduling decode ranks based on locality and resource constraints.",
+          "detail": "The scheduler gates admission against asynchronous worker capacity, scores preferred ranks, and coordinates cross‑rank spill with queue‑head protection. Evaluations were run on GLM‑5.3 using 40 H200 GPUs across three prefill and two decode nodes.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+            "url": "https://arxiv.org/abs/2612.11196v1",
+            "date": "2026-12-08",
+            "id": "2b61cb7c24e1eee0617cd5057548df6c48801ea2"
+          }
+        },
+        {
+          "title": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+          "url": "https://arxiv.org/abs/2612.26614v1",
+          "source": "arXiv cs.LG",
+          "section": "cs-research",
+          "published": "2026-12-16T14:03:20+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "7ed25925c3c35e49d8eefe228b9074cd31c6e03b",
+          "summary": "The paper argues federated systems should separate data contributors for training from observers of inference decisions to keep decisions private.",
+          "detail": "It reviews how federated learning constraints shaped optimization, communication, and privacy, and extends the discussion to foundation models where data owners and compute providers differ. A time‑to‑quality objective is proposed for training, and inference privacy is analyzed in terms of decision‑level information leakage.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Foundations of State Replication Without a Change Log",
+          "url": "https://arxiv.org/abs/2612.25885v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-16T04:45:49+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "2f475e73b6a1b81d486122e9c43dcdc505f0e364",
+          "summary": "The work formalizes state replication without a change log, requiring replicas to catch up once their served view stabilizes.",
+          "detail": "It analyzes paginated scans under a source query budget to initialize, repair, and continuously sync replicas when only ordinary reads are available. The approach avoids long‑lived snapshots and provides bounded catch‑up times.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 2001,
+          "score": 2.0,
+          "id": "a760bdf224d238bce222aec7f4d202c55a806e75",
+          "summary": "Zaneris/passenger is an open‑source IDE for C# and .NET built with Avalonia, supporting Windows, macOS, and Linux.",
+          "detail": "Features include a Roslyn‑powered editor, built‑in debugger with Hot Reload, CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/ce07aa96d4824d4c832d09c15bbf4304cc27d2352b34a5c7c4212ac207887cf9/Zaneris/passenger",
+          "related": {}
+        },
+        {
+          "title": "Zie619/n8n-workflows",
+          "url": "https://github.com/Zie619/n8n-workflows",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 57565,
+          "score": 2.0,
+          "id": "242ad80794f5dca1c92ed858ad7b0309e45f78c5",
+          "summary": "Zie619/n8n-workflows is a GitHub repository collecting publicly available n8n workflow definitions.",
+          "detail": "The repo aggregates workflows found on the n8n site and elsewhere, providing a ready‑made library for users to import and adapt.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/6ebd957795d764114aa5352bcb8e95bed14c3a155a05edc62cfdc37196b076d3/Zie619/n8n-workflows",
+          "related": {}
+        },
+        {
+          "title": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 40621,
+          "score": 2.0,
+          "id": "369731e9ece2dde66d8704b6a9f8bb8bcf3c5e72",
+          "summary": "Trivy scans containers, Kubernetes, code repositories, and cloud environments for vulnerabilities, misconfigurations, secrets, and generates SBOMs.",
+          "detail": "The tool integrates with CI pipelines and supports multiple output formats, helping teams automate security checks across diverse platforms. It is open-source and maintained by Aqua Security, offering community-driven updates.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://avatars.githubusercontent.com/u/12783832?s=400&v=4",
+          "related": {}
+        },
+        {
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 64888,
+          "score": 2.0,
+          "id": "be23179984c787ed373ac31a4ae1e4d57e2eaf91",
+          "summary": "Openpilot provides an operating system that upgrades driver assistance features for over 300 supported car models.",
+          "detail": "Developed by comma.ai, the system runs on commodity hardware and leverages Python for rapid development. It enables features like adaptive cruise control and lane centering, and is continuously updated via OTA releases.",
+          "key_points": [
+            "300+ cars"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/74627617/c844cfba-1158-4aa9-9b48-ee3700fb5177",
+          "related": {}
+        },
+        {
+          "title": "google-research/timesfm",
+          "url": "https://github.com/google-research/timesfm",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 36457,
+          "score": 2.0,
+          "id": "28dd3b77bf23ab2bd42aea3ebaf40c19cc8bbff2",
+          "summary": "TimesFM is a pretrained foundation model from Google Research for time‑series forecasting tasks.",
+          "detail": "The model is released under an open license and can be fine‑tuned on domain‑specific datasets, aiming to improve accuracy across varied forecasting horizons. It complements existing statistical methods by leveraging large‑scale pretraining.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/9416d264a2de144d2a7a98678414a49ee803ea3a4541e0bf62d4455a3f59b076/google-research/timesfm",
+          "related": {}
+        },
+        {
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 109196,
+          "score": 2.0,
+          "id": "8898dc1fb352feb74bc1d4ed3953354a1dd7997d",
+          "summary": "Hyperframes is an open‑source AI video editor that generates and edits videos using Claude Code, Codex, or a free Studio app, outputting HTML and MP4 files.",
+          "detail": "The project allows users to script video creation with natural language prompts, integrating AI models for content generation. It targets creators seeking rapid prototyping without traditional video editing software.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
