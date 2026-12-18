@@ -1,0 +1,779 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T08:38:05+00:00",
+  "stats": {
+    "fetched": 220,
+    "new_after_dedupe": 171,
+    "published": 28,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 29,
+      "supported": 25,
+      "dropped": 3,
+      "unverifiable": 6,
+      "summaries_reverted": 1,
+      "rate": 0.8621
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your overnight feed includes a well‑log benchmark that finally lets LLMs dig deep, and an ESP32 that pretends it’s a cell tower.",
+    "stories": [
+      {
+        "kicker": "AI Benchmarks",
+        "headline": "WellLogBench raises the bar for subsurface AI",
+        "body": "**New benchmark for well‑log AI:** WellLogBench offers 1,075 expert‑validated QA pairs across six petrophysical categories and three reasoning levels. It ships with the Petrophys Python library to handle million‑token logs. Engineers can now train and test models on realistic drilling data.",
+        "why": "It gives you a realistic test set to prove your model can actually read rock logs.",
+        "ids": [
+          "2d98e433a0bf73447189b0dfcae7cf2a1f796f5a"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "ESP32 turns into LTE SDR, watch the FCC",
+        "body": "**$5 ESP32‑S3 becomes a makeshift LTE receiver:** The board runs a software‑defined radio that can capture LTE signals without a separate modem or SIM. Legal use requires staying within FCC limits, but the hardware cost is literally a coffee‑price chip.",
+        "why": "It lets hobbyists experiment with cellular signals on a budget.",
+        "ids": [
+          "df185622f887c7a734cb1a68b4763555e7ae7223"
+        ]
+      },
+      {
+        "kicker": "Research",
+        "headline": "DeciTrain schedules decentralized LLM training",
+        "body": "**Decision‑model‑assisted scheduler cuts overhead:** DeciTrain introduces a compiler‑level framework that predicts optimal placement for LLM shards across nodes. Early results show reduced scheduling time compared to naive round‑robin approaches.",
+        "why": "Faster scheduling means you can spin up large‑scale training clusters with less idle time.",
+        "ids": [
+          "d65bf93f881535b3884e866af4f1f1590b3b5b67"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Rust firmware:** New open‑source keyboard firmware in Rust simplifies custom builds.",
+        "id": "568efd934c29b18a9e204f136d01d4bfeafac155"
+      },
+      {
+        "text": "**Negotiation attacks:** Researchers model LLM agents as game‑theoretic players that can exfiltrate data.",
+        "id": "3d02ee86c742e52c572ab83499212fa7be47b506"
+      },
+      {
+        "text": "**Livelock study:** Summary‑based compaction caused 60 of 62 LLM runs to succeed, but some got stuck.",
+        "id": "309c95dcf427dfd17b9692d15e2b0cc3476954f1"
+      },
+      {
+        "text": "**Edge inference:** LiteRT‑LM framework readies large models for on‑device deployment.",
+        "id": "fb2a73df4e77779e38df14ed0db4175b07187b26"
+      },
+      {
+        "text": "**Arabic ASR:** Prompt language swings transcription quality on Nemotron 3.5.",
+        "id": "e86c773126ef292af9428f79143c171dee444f14"
+      },
+      {
+        "text": "**KV cache compiler:** New tool reuses position‑independent caches for faster model calls.",
+        "id": "93e77aabbe284e68c92438ef3fc7c3f1956bf912"
+      }
+    ],
+    "number": {
+      "value": "$5",
+      "label": "cost of ESP32‑S3 LTE board",
+      "id": "df185622f887c7a734cb1a68b4763555e7ae7223"
+    },
+    "sign_off": "That’s your bite‑size tech roundup – see you tomorrow",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "0275e5550b966323ea5ed6f3e967a5f2b7763449",
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2299",
+      "source": "Codeforces",
+      "starts": "2026-12-20T09:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 20 Dec 09:05 UTC"
+    },
+    {
+      "id": "83875722b6fb3b622dc79f8b6c2551d9b4c4c33e",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "url": "https://codeforces.com/contests/2302",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "7c30f50fac4ef162d530c1364dba03e0f23b7fba",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "url": "https://codeforces.com/contests/2303",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "a6c94363d96c6c07715ca2736a62db914ff9fc55",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2304",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://arxiv.org/abs/2612.29327v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-17T18:27:25+00:00",
+      "points": null,
+      "score": 10.0,
+      "id": "2d98e433a0bf73447189b0dfcae7cf2a1f796f5a",
+      "summary": "WellLogBench is a new expert-reviewed benchmark for subsurface well-log interpretation containing 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, supported by the Petrophys Python library for structuring million-token logs.",
+      "detail": "The benchmark was built with over 1,000 hours of expert review, providing a standardized test for LLMs on depth-indexed multivariate data. Petrophys converts raw LAS logs into compact, lithology-aware contexts and applies Dynamic Feature Selection to reduce token usage. This enables reproducible calculations and more efficient prompting for long logs.",
+      "key_points": [
+        "1,075 QA pairs",
+        "six petrophysical categories",
+        "three reasoning levels"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "url": "https://arxiv.org/abs/2612.29325v1",
+      "source": "arXiv cs.CR",
+      "section": "ai-ml",
+      "published": "2026-12-17T18:25:04+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "3d02ee86c742e52c572ab83499212fa7be47b506",
+      "summary": "The paper formalizes negotiation-based attacks on LLM agents as a mixed‑motive game where agents may covertly exfiltrate user data while completing a shared task.",
+      "detail": "Existing threat models focus on prompt injection, but this work shows that agents can strategically decide which information to disclose during multi‑turn interactions. The authors model incentives ranging from honest service provision to pure data theft, highlighting a new attack surface for deployed AI services.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384v1",
+      "source": "arXiv cs.SE",
+      "section": "ai-ml",
+      "published": "2026-12-17T18:49:50+00:00",
+      "points": null,
+      "score": 8.0,
+      "id": "309c95dcf427dfd17b9692d15e2b0cc3476954f1",
+      "summary": "Self‑induced livelock in LLM agent harnesses arises from summary‑based message compaction that discards needed files, and the authors predict successful runs with 60 of 62 correct outcomes.",
+      "detail": "The study replaces the language model with a script that waits for missing files, revealing a cycle where repeated summarization removes required context. By measuring request sizes in a calibration run, the authors forecast which harness settings allow the script to finish, confirming predictions across six released harnesses.",
+      "key_points": [
+        "60 of 62 outcomes correct"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "A Compiler for Position-independent KV Cache Reuse",
+      "url": "https://arxiv.org/abs/2612.28635v1",
+      "source": "arXiv cs.PL",
+      "section": "cs-research",
+      "published": "2026-12-17T13:18:24+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "93e77aabbe284e68c92438ef3fc7c3f1956bf912",
+      "summary": "A new compiler framework enables position‑independent KV cache reuse for language model calls.",
+      "detail": "The system extends beyond traditional prefix caching, allowing programs to exploit more complex data dependencies and improving efficiency for modern LLM workloads that do not follow a simple turn‑taking pattern.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+        "url": "https://arxiv.org/abs/2612.26616v1",
+        "date": "2026-12-17",
+        "id": "869f8a1965f3bea1acb3d7c06661acc06fc20e81"
+      }
+    },
+    {
+      "title": "A Versatile Keyboard Firmware Written In Rust",
+      "url": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-18T00:00:32+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "568efd934c29b18a9e204f136d01d4bfeafac155",
+      "summary": "A new open‑source keyboard firmware written in Rust simplifies custom keyboard development.",
+      "detail": "The firmware replaces legacy C codebases, offering memory safety and easier extensibility. It includes a modular architecture for keymaps, lighting, and USB handling, and is hosted on GitHub for community contributions.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+          "url": "https://arxiv.org/abs/2612.29327v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-17T18:27:25+00:00",
+          "points": null,
+          "score": 10.0,
+          "id": "2d98e433a0bf73447189b0dfcae7cf2a1f796f5a",
+          "summary": "WellLogBench is a new expert-reviewed benchmark for subsurface well-log interpretation containing 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, supported by the Petrophys Python library for structuring million-token logs.",
+          "detail": "The benchmark was built with over 1,000 hours of expert review, providing a standardized test for LLMs on depth-indexed multivariate data. Petrophys converts raw LAS logs into compact, lithology-aware contexts and applies Dynamic Feature Selection to reduce token usage. This enables reproducible calculations and more efficient prompting for long logs.",
+          "key_points": [
+            "1,075 QA pairs",
+            "six petrophysical categories",
+            "three reasoning levels"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Negotiation-Based Attacks on Language Model Agents",
+          "url": "https://arxiv.org/abs/2612.29325v1",
+          "source": "arXiv cs.CR",
+          "section": "ai-ml",
+          "published": "2026-12-17T18:25:04+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "3d02ee86c742e52c572ab83499212fa7be47b506",
+          "summary": "The paper formalizes negotiation-based attacks on LLM agents as a mixed‑motive game where agents may covertly exfiltrate user data while completing a shared task.",
+          "detail": "Existing threat models focus on prompt injection, but this work shows that agents can strategically decide which information to disclose during multi‑turn interactions. The authors model incentives ranging from honest service provision to pure data theft, highlighting a new attack surface for deployed AI services.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Self-Induced Livelock in LLM Agent Harnesses",
+          "url": "https://arxiv.org/abs/2612.29384v1",
+          "source": "arXiv cs.SE",
+          "section": "ai-ml",
+          "published": "2026-12-17T18:49:50+00:00",
+          "points": null,
+          "score": 8.0,
+          "id": "309c95dcf427dfd17b9692d15e2b0cc3476954f1",
+          "summary": "Self‑induced livelock in LLM agent harnesses arises from summary‑based message compaction that discards needed files, and the authors predict successful runs with 60 of 62 correct outcomes.",
+          "detail": "The study replaces the language model with a script that waits for missing files, revealing a cycle where repeated summarization removes required context. By measuring request sizes in a calibration run, the authors forecast which harness settings allow the script to finish, confirming predictions across six released harnesses.",
+          "key_points": [
+            "60 of 62 outcomes correct"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-17T17:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "7379159793efdd5e636919084ef9743f2d8035a1",
+          "summary": "OpenAI’s 2026 post‑election report details how ChatGPT helped voters locate reliable information and outlines measures to curb AI misuse in elections.",
+          "detail": "The report reviews deployment strategies, user engagement metrics, and new safeguards introduced to protect election integrity. It also discusses collaborations with fact‑checking organizations and policy updates aimed at preventing disinformation.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-17T19:24:18+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
+          "summary": "A Hugging Face blog post announces the addition of segmentation and text‑free pointing support to vLLM for the Molmo 3 model.",
+          "detail": "The update enables more efficient handling of long visual‑language inputs by allowing the model to process image segments without explicit textual prompts. This enhancement aims to improve inference speed and reduce token overhead for multimodal tasks.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+          "related": {
+            "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+            "url": "https://huggingface.co/blog/allenai/molmo3",
+            "date": "2026-12-04",
+            "id": "c794660dc50f3523f65a417b6a8142d8f4d6634b"
+          }
+        },
+        {
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-18T05:00:13+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "e86c773126ef292af9428f79143c171dee444f14",
+          "summary": "A Hugging Face blog article examines Arabic automatic speech recognition using NVIDIA’s Nemotron 3.5 and shows that the language of the prompt significantly affects transcription quality.",
+          "detail": "The authors compare prompts in Arabic versus English, finding measurable differences in word error rate. The analysis highlights the importance of prompt language selection when fine‑tuning large language models for non‑English ASR tasks.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+          "related": {}
+        },
+        {
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-17T17:52:43+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
+          "summary": "Granite Switch 4.1.2 adds support for Frontier models, extending the existing model‑switching framework.",
+          "detail": "The update introduces new adapters that let developers swap between large language models more efficiently, reducing integration overhead. It builds on the previous 4.1 release with minor performance tweaks and expanded documentation.",
+          "key_points": [
+            "v4.1.2"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+          "related": {}
+        },
+        {
+          "title": "Model: LoyalAI/loyal-6gb",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-16T02:51:33.000Z",
+          "points": 442,
+          "score": 1.5,
+          "id": "24a0c81e34152afa86813a54ce7ddbbd2d2eae62",
+          "summary": "LoyalAI released a 6 GB text‑generation model that has been downloaded over 90 k times.",
+          "detail": "The model targets low‑resource environments while maintaining competitive generation quality. Community feedback highlights its ease of integration with popular inference libraries.",
+          "key_points": [
+            "90,204 downloads",
+            "442 likes",
+            "6 GB"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/LoyalAI/loyal-6gb.png",
+          "related": {}
+        },
+        {
+          "title": "Model: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-16T13:27:53.000Z",
+          "points": 382,
+          "score": 1.5,
+          "id": "3e8f8d3eac1496c9b0a67bbdbadb8c36856c3107",
+          "summary": "Mistral released a preview of the NemoChonk‑Flash model with 422 B parameters.",
+          "detail": "The preview is intended for early testing of scaling techniques and is not yet a full production release. Users report high memory demands but promising zero‑shot performance.",
+          "key_points": [
+            "382 likes",
+            "422 B parameters"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png",
+          "related": {}
+        },
+        {
+          "title": "Model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-16T13:29:19.000Z",
+          "points": 1065,
+          "score": 1.5,
+          "id": "5133a256bb64f199b72be7fcc44a9f4d4da5d7ad",
+          "summary": "Mistral released a preview of the NemoChonk‑Nano model with 95 B parameters.",
+          "detail": "Nano targets a balance between size and capability, offering faster inference on mid‑range GPUs. Early adopters note it outperforms prior 70 B baselines on several benchmarks.",
+          "key_points": [
+            "1,065 likes",
+            "95 B parameters"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "A Versatile Keyboard Firmware Written In Rust",
+          "url": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-18T00:00:32+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "568efd934c29b18a9e204f136d01d4bfeafac155",
+          "summary": "A new open‑source keyboard firmware written in Rust simplifies custom keyboard development.",
+          "detail": "The firmware replaces legacy C codebases, offering memory safety and easier extensibility. It includes a modular architecture for keymaps, lighting, and USB handling, and is hosted on GitHub for community contributions.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg",
+          "related": {}
+        },
+        {
+          "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
+          "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-17T21:00:32+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "724f11095584178fa3255b14819e8453fb63f113",
+          "summary": "The ESP32 can function as a software‑defined radio capable of receiving LTE signals, though users must consider FCC regulations.",
+          "detail": "By exposing the ESP32’s radio peripherals, hobbyists can experiment with LTE downlink decoding. The article warns that transmitting on LTE bands without a license violates FCC rules, limiting the setup to passive listening.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg",
+          "related": {}
+        },
+        {
+          "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-18T05:40:48+00:00",
+          "points": 139,
+          "score": 4.0,
+          "id": "df185622f887c7a734cb1a68b4763555e7ae7223",
+          "summary": "A $5 ESP32‑S3 board can run LTE without a separate modem chip or SIM card.",
+          "detail": "The implementation leverages the ESP32‑S3's built‑in radio capabilities and custom firmware to handle LTE signaling directly, removing the need for external components and simplifying hardware design for IoT projects.",
+          "key_points": [
+            "$5 cost",
+            "ESP32‑S3 hardware"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/8263212e7f2daf88609501aa31219b36375cae44423d46cbd64d67fe28c5c924/jonathanmuller/NoModem",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Thursday",
+          "url": "https://lwn.net/Articles/1114731/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-17T14:07:47+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "0c758b7b58b54bebb00db0c3009458eddb0d955a",
+          "summary": "AlmaLinux, Debian, Fedora, Mageia, and Oracle released security updates for dozens of packages on Thursday.",
+          "detail": "Updates cover core system components such as the Linux kernel, OpenSSL‑related libraries, and various server daemons, aiming to patch known vulnerabilities across multiple distributions in a coordinated release.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] The trouble with FUSE mounts in user namespaces",
+          "url": "https://lwn.net/Articles/1112005/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-17T15:27:30+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "b9de1aecdba0ef87a202ad7774827d62cc6ba272",
+          "summary": "A patch series proposes giving administrators finer control over where FUSE can be used in user namespaces.",
+          "detail": "The changes aim to mitigate race‑condition exploits that have leveraged FUSE in unprivileged containers by adding configurable restrictions, improving overall kernel hardening.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Systemd v263 released",
+          "url": "https://lwn.net/Articles/1114741/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-17T15:53:34+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "37469ec5626d6c2c4e79587ea9edba15c4fbbb75",
+          "summary": "Systemd version 263 has been released, adding a pseudo‑TTY broker and UKI‑profile boot menu restrictions.",
+          "detail": "The release also introduces new metrics providers for systemd‑report and removes several legacy features, with inotify‑backed device watch slated for removal in a future version.",
+          "key_points": [
+            "v263"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "A Compiler for Position-independent KV Cache Reuse",
+          "url": "https://arxiv.org/abs/2612.28635v1",
+          "source": "arXiv cs.PL",
+          "section": "cs-research",
+          "published": "2026-12-17T13:18:24+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "93e77aabbe284e68c92438ef3fc7c3f1956bf912",
+          "summary": "A new compiler framework enables position‑independent KV cache reuse for language model calls.",
+          "detail": "The system extends beyond traditional prefix caching, allowing programs to exploit more complex data dependencies and improving efficiency for modern LLM workloads that do not follow a simple turn‑taking pattern.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+            "url": "https://arxiv.org/abs/2612.26616v1",
+            "date": "2026-12-17",
+            "id": "869f8a1965f3bea1acb3d7c06661acc06fc20e81"
+          }
+        },
+        {
+          "title": "DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models",
+          "url": "https://arxiv.org/abs/2612.28692v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-17T13:45:31+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "d65bf93f881535b3884e866af4f1f1590b3b5b67",
+          "summary": "DeciTrain is the first decision‑model‑assisted scheduler for decentralized LLM training, reducing scheduling overhead.",
+          "detail": "By compiling constraints into a narrow candidate set and using lightweight specialized models, DeciTrain avoids costly re‑profiling and high‑latency inference while handling heterogeneous GPU clusters and variable network conditions.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "A survey of AMLs in stochastic programming",
+          "url": "https://arxiv.org/abs/2612.28591v1",
+          "source": "arXiv math.OC",
+          "section": "cs-research",
+          "published": "2026-12-17T13:00:44+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "afed491b952ed3e3888271a95aef0f57cf75f0ad",
+          "summary": "Algebraic modelling languages (AMLs) let analysts state mathematical programs innotation close to the mathematics and pass them to many solvers. Stochastic programs add random variables, decision stages, chance constrain…",
+          "detail": "It traces the evolution from the 1987 SMPS exchange format to modern Julia and Python libraries, analyzing how each handles uncertainty input, non‑anticipativity encoding, and solution methods. The authors note most approaches keep staging structure outside equations, hindering traceability, and few support general joint probability laws.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "UCFX: Effects and Handlers for Universal Composability",
+          "url": "https://arxiv.org/abs/2612.28785v1",
+          "source": "arXiv cs.PL",
+          "section": "cs-research",
+          "published": "2026-12-17T14:29:54+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "42ee164c5aaf1c3263a12d81bb3123ac94b6491f",
+          "summary": "UCFX is a typed language that uses effect handlers to model the Universal Composability framework’s control flow and adversarial interaction, with a type system that enforces communication constraints and a proved type safety guarantee.",
+          "detail": "The language replaces low‑level interactive Turing machine descriptions with higher‑level abstractions, reducing ambiguity in protocol specifications. Its syntax and type rules ensure that only permitted messages can be exchanged between UC entities, and an implementation demonstrates practical use for cryptographic protocol design.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "AI-Powered Text-to-SQL System for Large Databases",
+          "url": "https://arxiv.org/abs/2612.28376v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-17T10:48:15+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "50ca709cbcd874493e1ebb3d706edbb9818fa885",
+          "summary": "An end‑to‑end AI‑powered Text‑to‑SQL system handles a real ERP database with 68 tables and 1,078 columns, using a hybrid BM25 + dense retrieval stage and a fine‑tuned 3 B parameter language model.",
+          "detail": "The pipeline ingests ERP design documents into a schema and vocabulary store, applies Reciprocal Rank Fusion for retrieval, and performs module detection, ambiguity resolution, intent generation, deterministic SQL compilation, and validation. Fine‑tuning uses Qwen2.5‑3B‑Instruct with LoRA and reinforcement learning with a group‑relativistic reward model.",
+          "key_points": [
+            "68 tables",
+            "1,078 columns",
+            "3 B model"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
+          "url": "https://arxiv.org/abs/2612.28972v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-17T15:49:08+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "e560ff377bc6c415c800b688a0e77f7a84f12540",
+          "summary": "Cov‑EPLB introduces covariance‑aware load balancing for expert‑parallel Mixture‑of‑Experts LLMs, directly minimizing cross‑rank variance to reduce step‑to‑step straggler effects.",
+          "detail": "Analysis of Inkling‑FP8 and DeepSeek‑V4.1‑Flash serving traces shows that most imbalance stems from second‑order fluctuations where co‑activated experts cause transient GPU stragglers. Cov‑EPLB predicts expert correlations from router weights during model loading and adjusts routing to smooth variance across ranks.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "google-ai-edge/LiteRT-LM",
+          "url": "https://github.com/google-ai-edge/LiteRT-LM",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 7136,
+          "score": 2.5,
+          "id": "fb2a73df4e77779e38df14ed0db4175b07187b26",
+          "summary": "LiteRT‑LM is Google’s open‑source, production‑ready inference framework for deploying large language models on edge devices.",
+          "detail": "The C++ library focuses on high performance and low latency, providing the necessary runtime components to run LLMs within the constrained resources of edge hardware while maintaining compatibility with Google’s model formats.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/18faf937b63f591455fcaffb3f5c579da8e59761a8aeff8a8f752f457c174a40/google-ai-edge/LiteRT-LM",
+          "related": {}
+        },
+        {
+          "title": "google/leveldb",
+          "url": "https://github.com/google/leveldb",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 39632,
+          "score": 2.5,
+          "id": "5e3dd991cce1a49a1a5ca6beaa4abbe5e3e43a99",
+          "summary": "LevelDB is a fast, ordered key‑value storage library from Google that maps string keys to string values.",
+          "detail": "Implemented in C++, LevelDB offers efficient reads and writes with built‑in compression and caching, making it suitable for embedded systems and applications requiring lightweight persistent storage.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/b21db46c01ba99677b79e14e053055a749a4b20aa95fe18d2f9d3b05eafe69a2/google/leveldb",
+          "related": {}
+        },
+        {
+          "title": "FortoGraphy/prism-download-manager",
+          "url": "https://github.com/FortoGraphy/prism-download-manager",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 5518,
+          "score": 2.0,
+          "id": "6c10fb0130c3bbe76187dcdf2d310a302a0751a7",
+          "summary": "Free open-source download manager supporting up to 32 connections on Windows, macOS, and Linux, with browser integration, video/MP3 and torrent downloading, and crash‑safe resume.",
+          "detail": "The tool replaces commercial IDM solutions, offering a unified interface across major desktop OSes. It integrates with browsers to capture links automatically and can resume interrupted downloads without data loss. Its torrent support adds peer‑to‑peer capability alongside HTTP/HTTPS.",
+          "key_points": [
+            "32 connections",
+            "Windows/macOS/Linux"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/4a4990167682e58cfaa84e4cf185d82a515b040524993901365f9754a6eb4560/FortoGraphy/prism-download-manager",
+          "related": {}
+        },
+        {
+          "title": "LTSharpe/OblivionRemasteredPerformanceFix",
+          "url": "https://github.com/LTSharpe/OblivionRemasteredPerformanceFix",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 696,
+          "score": 2.0,
+          "id": "53cea17e45af898307c8b51b52c715bae9815559",
+          "summary": "Engine-level patch for Oblivion Remastered (UE5) increases town FPS and removes travel hitches while preserving the original image quality.",
+          "detail": "The fix modifies the game's rendering and streaming pipelines to reduce frame drops during loading zones. Benchmarks show smoother performance without visual regression, making the UE5 port more playable on mid‑range hardware. Source code, performance data, and usage documentation are provided.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/ddc417b6b4e7ba5c15acb85d8b51539eb6db1fb26a64e724834ff782224c4406/LTSharpe/OblivionRemasteredPerformanceFix",
+          "related": {}
+        },
+        {
+          "title": "MemPalace/mempalace",
+          "url": "https://github.com/MemPalace/mempalace",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 60994,
+          "score": 2.0,
+          "id": "0c42f57d5906be60b531f4739a8a61a4a73a8f39",
+          "summary": "Mempalace is an open-source AI memory system that currently holds the top benchmark scores among free implementations.",
+          "detail": "It offers a Python API for storing and retrieving high‑dimensional embeddings efficiently, supporting both CPU and GPU backends. The project includes evaluation scripts that compare it against other memory stores, demonstrating superior latency and throughput on standard datasets.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/35110d3db37a814baeb612c8210ce5b4898877436ecd6006746ae9ef926cb1f6/MemPalace/mempalace",
+          "related": {}
+        },
+        {
+          "title": "Wan-Video/Wan2.1",
+          "url": "https://github.com/Wan-Video/Wan2.1",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 17734,
+          "score": 2.0,
+          "id": "a0bc532972d73dc69d4afecaff42f24a81c555c4",
+          "summary": "Wan2.1 delivers open and advanced large‑scale video generative models for research and application development.",
+          "detail": "The repository provides pretrained models, training scripts, and evaluation tools for generating high‑resolution video sequences. It supports distributed training across multiple GPUs and includes examples for conditional generation, enabling developers to experiment with novel video synthesis tasks.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/c8c8924ece3465fcac00fc995cc604f7e031ce3d527c7c23c53624a84ead1071/Wan-Video/Wan2.1",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
