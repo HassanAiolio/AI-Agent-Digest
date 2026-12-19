@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T08:19:37+00:00",
+  "stats": {
+    "fetched": 144,
+    "new_after_dedupe": 95,
+    "published": 19,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 16,
+      "supported": 15,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 1,
+      "rate": 0.9375
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. OpenAI dropped two UI upgrades while Linux patched a dozen packages.",
+    "stories": [
+      {
+        "kicker": "AI UI",
+        "headline": "ChatGPT gets an Intelligent UI layer",
+        "body": "**New response pipeline:** OpenAI introduced a server‑side compiler and client runtime that let ChatGPT render answers with native UI components. The format lets developers embed buttons, tables, and graphs without extra code.",
+        "why": "Engineers can build richer chat experiences without reinventing front‑end glue.",
+        "ids": [
+          "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5"
+        ]
+      },
+      {
+        "kicker": "Video AI",
+        "headline": "GPT‑Live adds full‑duplex video",
+        "body": "**Simultaneous sight and sound:** GPT‑Live‑1.2 now accepts live video input while speaking back, turning the model into a two‑way visual assistant. The API mirrors the same capability for developers.",
+        "why": "Your apps can process webcam streams and respond in real time, cutting latency loops.",
+        "ids": [
+          "3aeade938fbaf241e01abdb78a72c496f2c8f83a"
+        ]
+      },
+      {
+        "kicker": "Security",
+        "headline": "Friday security patches hit Linux distros",
+        "body": "**Dozens of fixes:** LWN reports updates across multiple distributions covering the kernel, MariaDB, Node.js, and Redis. The patches close known vulnerabilities and improve package hygiene.",
+        "why": "Staying patched prevents attackers from exploiting stale services you might be running.",
+        "ids": [
+          "f042f2edd6794758d4751693d74978d841966472"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Agentic library:** dify lets teams build RAG pipelines and agentic workflows in Python, deployable anywhere.",
+        "id": "da3220666e74d3ef259b72b7b219c08ad88072e7"
+      },
+      {
+        "text": "**Router flaw:** Stock MediaTek Wi‑Fi firmware can let anyone join the network without a password.",
+        "id": "367bdad6b387cf13f3d2d9c616e7a9af1d8c51f2"
+      },
+      {
+        "text": "**Mint LTS:** Linux Mint 27 ships Cinnamon 6.8 and will receive updates through 2031.",
+        "id": "52608fc41c3ffe9b3cf3c4987555e56714774bd9"
+      },
+      {
+        "text": "**3‑D model:** apple/FLiTo converts images to 3‑D shapes, gathering 460 likes on Hugging Face.",
+        "id": "5d22a5e8a6802646af269736187e841fbe8206da"
+      },
+      {
+        "text": "**Rust in Bluetooth:** BlueZ work moves to Meson and adds Rust modules, per Nocera.",
+        "id": "a4e008a3696b13304d3d5a3947891accfc90f828"
+      },
+      {
+        "text": "**Cross‑platform UI:** nsh offers a Rust UI framework for iOS, Android, macOS, Windows, Linux, and web from one codebase.",
+        "id": "bf1f25564769a90c92f3ac8d409129e2f236791f"
+      }
+    ],
+    "number": {
+      "value": "30B",
+      "label": "parameter count of Meta's Muse‑Glimmer‑1.5 model",
+      "id": "53dcb33cbd442c72ea19fe8157a2bbe71c57ca6f"
+    },
+    "sign_off": "Catch you tomorrow – same time, same code.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "0275e5550b966323ea5ed6f3e967a5f2b7763449",
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2299",
+      "source": "Codeforces",
+      "starts": "2026-12-20T09:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 20 Dec 09:05 UTC"
+    },
+    {
+      "id": "83875722b6fb3b622dc79f8b6c2551d9b4c4c33e",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "url": "https://codeforces.com/contests/2302",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "7c30f50fac4ef162d530c1364dba03e0f23b7fba",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "url": "https://codeforces.com/contests/2303",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "a6c94363d96c6c07715ca2736a62db914ff9fc55",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2304",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "openai blog",
+      "section": "ai-ml",
+      "published": "2026-12-18T11:30:00+00:00",
+      "points": null,
+      "score": 5.0,
+      "id": "7937d54a3be5daec3de13cfff543576a1791928e",
+      "summary": "OpenAI tracks human oversight by measuring how often researchers detect Codex-generated experiment designs.",
+      "detail": "The measurement focuses on decision points where Codex suggests experimental setups and records researcher identification rates. This data aims to quantify oversight effectiveness and inform future safety protocols.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "related": {
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "date": "2026-12-16",
+        "id": "3234257a61f6ade9537f02e07bc2c8cece293070"
+      }
+    },
+    {
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1115133/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-18T14:20:01+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "f042f2edd6794758d4751693d74978d841966472",
+      "summary": "Security updates were released for multiple Linux distributions covering dozens of packages including kernel, MariaDB, Node.js, and Redis.",
+      "detail": "AlmaLinux, Debian, Fedora, Slackware, and SUSE each published patches for a range of components such as cockpit-appstream, php8.2, python-urllib3, and gcc13. Administrators should apply the updates promptly to mitigate known vulnerabilities.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "source": "GitHub trending · python",
+      "section": "repos",
+      "published": null,
+      "points": 163320,
+      "score": 3.5,
+      "id": "da3220666e74d3ef259b72b7b219c08ad88072e7",
+      "summary": "dify is a Python library that lets teams build agentic workflows and RAG pipelines in a shared workspace, deployable on cloud, VPC, or self‑hosted environments.",
+      "detail": "It bundles model and tool integrations to avoid rebuilding infrastructure for each project, aiming to streamline the move from prototype to production. The platform supports collaborative editing and versioning of AI‑driven applications.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://repository-images.githubusercontent.com/626805178/6616f28b-ae4c-44e6-8b4c-e3c3396315e9",
+      "related": {}
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "section": "ai-ml",
+      "published": null,
+      "points": null,
+      "score": 3.0,
+      "id": "64dacc568130ade295736ab3ce9bb3d5eb62d5a9",
+      "summary": "Anthropic announced an expansion of its AI research safeguards.",
+      "detail": "The announcement outlines new policies intended to reduce risks in AI development, though specific measures were not detailed in the brief.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "related": {
+        "title": "Advancing the Model Hardware Standard with Arm",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "date": "2026-12-17",
+        "id": "73cb4416c8e9f4445363520f02f779f707cfd008"
+      }
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "openai blog",
+      "section": "ai-ml",
+      "published": "2026-12-18T08:00:00+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+      "summary": "OpenAI built an Intelligent UI for ChatGPT using a new response format, server‑side compiler, client runtime, and native renderers.",
+      "detail": "The architecture separates content generation from presentation, allowing dynamic UI components to be defined by the model and rendered efficiently on client devices.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-18T11:30:00+00:00",
+          "points": null,
+          "score": 5.0,
+          "id": "7937d54a3be5daec3de13cfff543576a1791928e",
+          "summary": "OpenAI tracks human oversight by measuring how often researchers detect Codex-generated experiment designs.",
+          "detail": "The measurement focuses on decision points where Codex suggests experimental setups and records researcher identification rates. This data aims to quantify oversight effectiveness and inform future safety protocols.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+          "related": {
+            "title": "The judgement bubble",
+            "url": "https://openai.com/index/the-judgement-bubble",
+            "date": "2026-12-16",
+            "id": "3234257a61f6ade9537f02e07bc2c8cece293070"
+          }
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Anthropic",
+          "section": "ai-ml",
+          "published": null,
+          "points": null,
+          "score": 3.0,
+          "id": "64dacc568130ade295736ab3ce9bb3d5eb62d5a9",
+          "summary": "Anthropic announced an expansion of its AI research safeguards.",
+          "detail": "The announcement outlines new policies intended to reduce risks in AI development, though specific measures were not detailed in the brief.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+          "related": {
+            "title": "Advancing the Model Hardware Standard with Arm",
+            "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+            "date": "2026-12-17",
+            "id": "73cb4416c8e9f4445363520f02f779f707cfd008"
+          }
+        },
+        {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-18T08:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+          "summary": "OpenAI built an Intelligent UI for ChatGPT using a new response format, server‑side compiler, client runtime, and native renderers.",
+          "detail": "The architecture separates content generation from presentation, allowing dynamic UI components to be defined by the model and rendered efficiently on client devices.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-18T08:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "3aeade938fbaf241e01abdb78a72c496f2c8f83a",
+          "summary": "GPT‑Live‑1.2 adds full‑duplex video capability to ChatGPT and the OpenAI API, enabling simultaneous visual input and spoken response.",
+          "detail": "The model can process shared video frames while maintaining a live audio conversation, expanding interactive use cases such as tutoring and remote assistance.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Model: apple/FLiTo",
+          "url": "https://huggingface.co/apple/FLiTo",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-14T20:22:01.000Z",
+          "points": 460,
+          "score": 1.5,
+          "id": "5d22a5e8a6802646af269736187e841fbe8206da",
+          "summary": "The apple/FLiTo model on Hugging Face converts images to 3D representations and has received 460 likes.",
+          "detail": "FLiTo is listed under the image‑to‑3D task, indicating it generates 3‑dimensional outputs from 2‑D inputs, and its popularity reflects community interest.",
+          "key_points": [
+            "460 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FLiTo.png",
+          "related": {}
+        },
+        {
+          "title": "Model: meta-models/Muse-Glimmer-1.5-30B",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-10T21:32:05.000Z",
+          "points": 432,
+          "score": 1.5,
+          "id": "53dcb33cbd442c72ea19fe8157a2bbe71c57ca6f",
+          "summary": "Meta's Muse‑Glimmer‑1.5‑30B model supports image‑text‑to‑text generation, with 3 downloads and 432 likes on Hugging Face.",
+          "detail": "The 30‑billion‑parameter model is positioned for multimodal tasks, converting visual and textual prompts into textual outputs, though adoption remains low.",
+          "key_points": [
+            "3 downloads",
+            "432 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/meta-models/Muse-Glimmer-1.5-30B.png",
+          "related": {}
+        },
+        {
+          "title": "Model: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-14T13:00:05.000Z",
+          "points": 453,
+          "score": 1.5,
+          "id": "46af374f558405ee40886121544cc5a89f941d82",
+          "summary": "image-text-to-text · 1,274,213 downloads · 453 likes",
+          "detail": "The model supports image-to-text and text-to-text tasks and is part of the trending models list on Hugging Face, indicating strong community interest. It is distributed in the GGUF format for efficient inference on compatible hardware.",
+          "key_points": [
+            "1,274,213 downloads",
+            "453 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/DeepSeek-V4.1-Flash-1214-GGUF.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Security updates for Friday",
+          "url": "https://lwn.net/Articles/1115133/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-18T14:20:01+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "f042f2edd6794758d4751693d74978d841966472",
+          "summary": "Security updates were released for multiple Linux distributions covering dozens of packages including kernel, MariaDB, Node.js, and Redis.",
+          "detail": "AlmaLinux, Debian, Fedora, Slackware, and SUSE each published patches for a range of components such as cockpit-appstream, php8.2, python-urllib3, and gcc13. Administrators should apply the updates promptly to mitigate known vulnerabilities.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+          "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-18T15:00:11+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "367bdad6b387cf13f3d2d9c616e7a9af1d8c51f2",
+          "summary": "Stock firmware on routers with MediaTek Wi‑Fi chipsets can allow anyone in range to join the network without a password.",
+          "detail": "The vulnerability stems from insecure default configurations in the Wi‑Fi driver. Users are advised to replace stock firmware with a hardened alternative or apply vendor patches where available.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg",
+          "related": {}
+        },
+        {
+          "title": "Linux Mint 27 released",
+          "url": "https://lwn.net/Articles/1115134/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-18T14:35:11+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "52608fc41c3ffe9b3cf3c4987555e56714774bd9",
+          "summary": "Linux Mint 27 \"Adrien\" is a long‑term‑support release that will receive updates through 2031 and ships Cinnamon 6.8.",
+          "detail": "The release adds a new calendar app called Clockenstein, restores hibernation support, and includes several system‑administration tools. It continues Mint's focus on user‑friendly desktop experience.",
+          "key_points": [
+            "LTS until 2031",
+            "Cinnamon 6.8"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Nocera: BlueZ news 2026",
+          "url": "https://lwn.net/Articles/1115151/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-18T19:36:24+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "a4e008a3696b13304d3d5a3947891accfc90f828",
+          "summary": "Bastien Nocera outlined recent BlueZ work, including migration to Meson, documentation upgrades, and plans to integrate Rust code.",
+          "detail": "The blog also mentions efforts to expand the maintainer circle and create dedicated Slack channels for core contributors, aiming to modernize development practices and improve community contributions.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] Git prepares for its 3.0 release",
+          "url": "https://lwn.net/Articles/1113183/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-18T14:53:37+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "73fae637cedd6eec032da5a495e13c828401d97d",
+          "summary": "Git v2.98.0 release candidate was announced on December 15, preparing for the upcoming 3.0 release with SHA‑256 as the default hash.",
+          "detail": "The candidate introduces several new features and groundwork for version 3.0, which will shift the default commit hash algorithm to SHA‑256, a change that may require ecosystem adjustments.",
+          "key_points": [
+            "v2.98.0 RC",
+            "Dec 15"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It",
+          "url": "https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-19T00:00:54+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "310a6438d3eddbd831e30a40ff14296becea8654",
+          "summary": "A hobbyist wired a Honda CRV to remotely control a PowerWheels toy Jeep, turning the car into a large‑scale controller for the toy.",
+          "detail": "The project required interfacing the vehicle's CAN bus with the toy's radio receiver, providing hands‑on experience with automotive electronics and low‑level communication protocols. It demonstrates how consumer hardware can be repurposed for educational robotics.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2018/03/selfdriving.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 163320,
+          "score": 3.5,
+          "id": "da3220666e74d3ef259b72b7b219c08ad88072e7",
+          "summary": "dify is a Python library that lets teams build agentic workflows and RAG pipelines in a shared workspace, deployable on cloud, VPC, or self‑hosted environments.",
+          "detail": "It bundles model and tool integrations to avoid rebuilding infrastructure for each project, aiming to streamline the move from prototype to production. The platform supports collaborative editing and versioning of AI‑driven applications.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://repository-images.githubusercontent.com/626805178/6616f28b-ae4c-44e6-8b4c-e3c3396315e9",
+          "related": {}
+        },
+        {
+          "title": "NVIDIA/physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 3899,
+          "score": 2.5,
+          "id": "2e785fd10fb07289669d41acaa3083bcc27fc8a7",
+          "summary": "PhysicsNeMo is an open‑source framework for developing, training, and deploying cutting‑edge Physics‑AI models.",
+          "detail": "The library provides modular components for simulating physical systems and integrating them with neural networks, facilitating research at the intersection of scientific computing and machine learning. It targets both academic and industry use cases.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/de6a17ea9e43c43fc4f34face404e1d95daa6d7321dd1d4b74e345a334314577/NVIDIA/physicsnemo",
+          "related": {}
+        },
+        {
+          "title": "elalish/manifold",
+          "url": "https://github.com/elalish/manifold",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 2513,
+          "score": 2.5,
+          "id": "df6d0fbef4973b758c4154246c02133f0857cbfd",
+          "summary": "Manifold is a C++ geometry library focused on topological robustness for computational geometry tasks.",
+          "detail": "It offers data structures and algorithms that maintain consistency under degenerate inputs, helping developers avoid numerical instability in mesh processing, CAD, and simulation pipelines.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/cff5f43f8a6db42dff880460008ac016ff13be006bbb6c23507f43fd37dd99e4/elalish/manifold",
+          "related": {}
+        },
+        {
+          "title": "longbridge/nsh",
+          "url": "https://github.com/longbridge/nsh",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 5135,
+          "score": 2.5,
+          "id": "bf1f25564769a90c92f3ac8d409129e2f236791f",
+          "summary": "Native Shell (nsh) is a Rust‑based UI framework that targets iOS, Android, macOS, Windows, Linux, and the web with a single codebase.",
+          "detail": "By leveraging Rust's safety guarantees, nsh aims to provide native performance and a unified API across platforms, reducing the need for separate native implementations.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1419211419/26f4ca90-926b-46de-b898-7127696eb3fe",
+          "related": {}
+        },
+        {
+          "title": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 15339,
+          "score": 2.0,
+          "id": "519ff9d3faffb4888b2c51d0e8edd87a5c8cda06",
+          "summary": "HexStrike AI MCP Agents is a Python server that lets LLMs like Claude, GPT, and Copilot control over 150 cybersecurity tools for automated pentesting and vulnerability discovery.",
+          "detail": "The system bridges large language models with real‑world offensive security utilities, enabling autonomous scanning, exploitation, and reporting workflows. It is positioned for bug bounty automation and security research labs.",
+          "key_points": [
+            "150+ tools"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/85a4221b53d2cfd8ab9a57e036934dc2f3db1ea2e7306a2fbad9d47dfbe40fab/0x4m4/hexstrike-ai",
+          "related": {}
+        },
+        {
+          "title": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 40277,
+          "score": 2.0,
+          "id": "4541bab6d9308e7455cc9f4603150387f297e5b5",
+          "summary": "Vibe-Trading is a Python-based personal trading agent repository that appeared on GitHub trending.",
+          "detail": "The project provides code for building an automated trading assistant that users can customize for their own strategies. It is written in Python, making it accessible to developers familiar with the language. Being trending suggests recent community interest, though no specific version or license details are provided in the source text.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/bc02a80145540655f23c2a2f30974f123fbf3c5b2622dfec1236abcefaab4aac/HKUDS/Vibe-Trading",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
