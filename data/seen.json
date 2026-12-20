@@ -154,11 +154,6 @@
 "title": "fish-shell/fish-shell",
 "url": "https://github.com/fish-shell/fish-shell"
 },
-"0304262c0d2ca5d4c8a4b4c50c6965fadfaeec4c": {
-"date": "2026-09-20",
-"title": "A Hotspot Becomes A Handheld",
-"url": "https://hackaday.com/2026/09/19/a-hotspot-becomes-a-handheld/"
-},
 "0398b61561a6f4a9a049a205b8b0e872ee2ab60f": {
 "date": "2026-10-23",
 "title": "Breaking the Coupling: Efficient Concurrency Fuzzing for Linux Kernel Data Race Detection",
@@ -879,20 +874,10 @@
 "title": "A Proper ESP32 OS From Scratch",
 "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/"
 },
-"16776d9f0dec6c589f92b90d4de891eea1bbbfea": {
-"date": "2026-09-20",
-"title": "Model: convaiinnovations/laya",
-"url": "https://huggingface.co/convaiinnovations/laya"
-},
 "167ec1eb35a6ad1b997e492ccacd804bcc5f470f": {
 "date": "2026-12-15",
 "title": "danieldaeschle/rusty-teams",
 "url": "https://github.com/danieldaeschle/rusty-teams"
-},
-"16db2e3f0089eb401c219ec5abe53129d679e62c": {
-"date": "2026-09-20",
-"title": "Open-Dev-Society/OpenStock",
-"url": "https://github.com/Open-Dev-Society/OpenStock"
 },
 "16ea51ba1f2a6b7e5167b224a2fd389c590e9e8d": {
 "date": "2026-10-30",
@@ -998,11 +983,6 @@
 "date": "2026-10-18",
 "title": "Model: meta-models/Muse-Spark-Open-816B-A42B",
 "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
-},
-"19636b6cfc54c2de0d3b01215528028b4bf8a797": {
-"date": "2026-09-20",
-"title": "Coreboot Hikes the Bay Trail to DRAM Initialization",
-"url": "https://hackaday.com/2026/09/19/coreboot-hikes-the-bay-trail-to-dram-initialization/"
 },
 "19a0feb219df4a3fb201d72834967fa300dd6f05": {
 "date": "2026-10-23",
@@ -1984,11 +1964,6 @@
 "title": "google-pytorch/torch_tpu",
 "url": "https://github.com/google-pytorch/torch_tpu"
 },
-"2fed3faf8bb2186856162fc0f7f7700035c2f229": {
-"date": "2026-09-20",
-"title": "SDCC – Small Device C Compiler",
-"url": "https://sdcc.sourceforge.net/"
-},
 "30100758525fbfb1547449bd469ecd4202b88605": {
 "date": "2026-11-17",
 "title": "BurntSushi/jiff",
@@ -2283,6 +2258,11 @@
 "date": "2026-11-26",
 "title": "Where scientists draw the line on AI agents",
 "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+},
+"38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86": {
+"date": "2026-12-20",
+"title": "Model: banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+"url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
 },
 "383988adc811f6e0a4c2ae4ccd71d058605cb397": {
 "date": "2026-10-19",
@@ -2884,6 +2864,11 @@
 "title": "Zinc: An OCaml Bytecode CPU on FPGA",
 "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/"
 },
+"49b2bdfc82ecd8b5d020a7a901f053363587e223": {
+"date": "2026-12-20",
+"title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+"url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/"
+},
 "4a38ad0e7d238f24cc09c6e298a60e09fd451745": {
 "date": "2026-11-22",
 "title": "kvcache-ai/Mooncake",
@@ -2913,11 +2898,6 @@
 "date": "2026-10-08",
 "title": "OrBIT: Structure-Guided Embedding Compression",
 "url": "https://arxiv.org/abs/2610.10385v1"
-},
-"4af9dd60b1da84a5f726d1722221edbfa14e86d2": {
-"date": "2026-09-20",
-"title": "NVIDIA/TensorRT-LLM",
-"url": "https://github.com/NVIDIA/TensorRT-LLM"
 },
 "4b0af90dd5664e8e099263c557aa664bff314df4": {
 "date": "2026-11-03",
@@ -2973,6 +2953,11 @@
 "date": "2026-12-01",
 "title": "[$] Asymmetric cryptography is feeling the squeeze",
 "url": "https://lwn.net/Articles/1110270/"
+},
+"4cbe7e07ab28cee306c92b875212a83a5bb3dc13": {
+"date": "2026-12-20",
+"title": "Stable kernels for Saturday",
+"url": "https://lwn.net/Articles/1115166/"
 },
 "4d24776e19a48341ab8c8d8932f309d9a0324a73": {
 "date": "2026-11-06",
@@ -3038,6 +3023,11 @@
 "date": "2026-09-30",
 "title": "ccfddl/ccf-deadlines",
 "url": "https://github.com/ccfddl/ccf-deadlines"
+},
+"4e7167cb2ae24d3b73f9facf016f03808760d95f": {
+"date": "2026-12-20",
+"title": "seemoo-lab/openhaystack",
+"url": "https://github.com/seemoo-lab/openhaystack"
 },
 "4ece5c10fde1fa5f1c984f09aa2006a561440347": {
 "date": "2026-11-04",
@@ -5074,6 +5064,11 @@
 "title": "ml-explore/mlx",
 "url": "https://github.com/ml-explore/mlx"
 },
+"8472f288a0b219633ca78cb931346199c65ded9a": {
+"date": "2026-12-20",
+"title": "Neural Net Gives Plotter Personalized Penmanship",
+"url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/"
+},
 "84827bff465d4f29d0faa6ac46e7bbe4379a2536": {
 "date": "2026-10-06",
 "title": "Serve Now or Improve Later? Scheduling Self-Evolution in Online Agent Systems",
@@ -5764,11 +5759,6 @@
 "title": "Security updates for Wednesday",
 "url": "https://lwn.net/Articles/1097753/"
 },
-"98a79def81dd97342d1ced20ecf6074f9fbe9bde": {
-"date": "2026-09-20",
-"title": "EricLBuehler/mistral.rs",
-"url": "https://github.com/EricLBuehler/mistral.rs"
-},
 "98cbbef460a51dce2c59fa1f8e3a8de7715ac45b": {
 "date": "2026-10-20",
 "title": "godotengine/godot",
@@ -5783,6 +5773,11 @@
 "date": "2026-12-16",
 "title": "We call upon Congress to protect open source and open-weight A.I.",
 "url": "https://openintelligence.foundation/protect-open-models/"
+},
+"993715ec8fe7aae0f49adb3bbc9f11818c5c7f62": {
+"date": "2026-12-20",
+"title": "Useless Box Finds Its Purpose as Xmas Decor",
+"url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/"
 },
 "9964af802e9c5fdee2b956b6ca12adb5b9c62816": {
 "date": "2026-10-07",
@@ -6043,11 +6038,6 @@
 "date": "2026-10-10",
 "title": "[$] The state of systemd: 2026 edition",
 "url": "https://lwn.net/Articles/1099024/"
-},
-"9fc2e7f3625486a92fddc69e19a80ea89029fc5f": {
-"date": "2026-09-20",
-"title": "Teaching a Robot Hand to Walk",
-"url": "https://hackaday.com/2026/09/19/teaching-a-robot-hand-to-walk/"
 },
 "9fcaf19ef896bfab33277dae37abcbb090221304": {
 "date": "2026-12-05",
@@ -6458,11 +6448,6 @@
 "date": "2026-11-02",
 "title": "guillaumeblanc/ozz-animation",
 "url": "https://github.com/guillaumeblanc/ozz-animation"
-},
-"ab6bacc2dfd488fe4ab45a0a6855ac15c250ea9a": {
-"date": "2026-09-20",
-"title": "cactus-compute/needle",
-"url": "https://github.com/cactus-compute/needle"
 },
 "ab735a883b807a05217ba3f7879c90de84790e36": {
 "date": "2026-11-05",
@@ -6994,6 +6979,11 @@
 "title": "apache/arrow",
 "url": "https://github.com/apache/arrow"
 },
+"ba46d7490930809d313e026e018585f46196d3a9": {
+"date": "2026-12-20",
+"title": "Making an Electron Source for your DIY Electron Microscope",
+"url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/"
+},
 "ba4e7337aba280a43aa0c8a66d42089649fa3da6": {
 "date": "2026-10-17",
 "title": "Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline",
@@ -7434,11 +7424,6 @@
 "title": "Lillith Tells Your Future",
 "url": "https://hackaday.com/2026/11/08/lillith-tells-your-future/"
 },
-"c5e41a9b5ff99d866ad4ce2cd462ccd4f428add0": {
-"date": "2026-09-20",
-"title": "openai/openai-python",
-"url": "https://github.com/openai/openai-python"
-},
 "c61d10c02af1efda0160c696aeabd6669c2e2226": {
 "date": "2026-09-30",
 "title": "Byzantine Causal Reliable Broadcast with Constant Metadata Overhead",
@@ -7453,6 +7438,11 @@
 "date": "2026-10-06",
 "title": "Learning to Read the Contextual Tokens in Diffusion Transformers",
 "url": "https://arxiv.org/abs/2610.06844v1"
+},
+"c6682e50ca3369264fa0c8e840c13141cca83fb7": {
+"date": "2026-12-20",
+"title": "Reviving the N-Gage Online Experience",
+"url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/"
 },
 "c668885413064aa1c3fae77228802d4718da1d11": {
 "date": "2026-11-24",
@@ -7578,11 +7568,6 @@
 "date": "2026-10-01",
 "title": "Reports from the 2026 Python Language Summit",
 "url": "https://lwn.net/Articles/1097761/"
-},
-"c9712c9fea8e573247e4ce6b0d95d2d770b2ef77": {
-"date": "2026-09-20",
-"title": "higgsfield-ai/higgsfield",
-"url": "https://github.com/higgsfield-ai/higgsfield"
 },
 "c9bc0041a42f3dbeeb542e0a3248dd06387e3cbc": {
 "date": "2026-09-30",
@@ -7759,11 +7744,6 @@
 "title": "Advancing Private AI Compute with secure, server-side memory",
 "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/"
 },
-"cd891287d18613f8c4080fc8a9016e247c4df5b4": {
-"date": "2026-09-20",
-"title": "Laser Your Way into Debug Mode on the RP2350",
-"url": "https://hackaday.com/2026/09/19/laser-your-way-into-debug-mode-on-the-rp2350/"
-},
 "cd998f72030395636ff34b1e98c59cd83823789f": {
 "date": "2026-11-05",
 "title": "FareedKhan-dev/kimi-k3-in-c",
@@ -7869,11 +7849,6 @@
 "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
 "url": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/"
 },
-"cfe0b4420dd5ea9eacaf8dffb55fb7bfd229e024": {
-"date": "2026-09-20",
-"title": "Using Azo Photoisomerization to Alter Semiconductor Film Properties",
-"url": "https://hackaday.com/2026/09/19/using-azo-photoisomerization-to-alter-semiconductor-film-properties/"
-},
 "cfe8e900401f31bb533781d0249e35adbec60569": {
 "date": "2026-09-29",
 "title": "How we will do better for Australia",
@@ -7913,11 +7888,6 @@
 "date": "2026-11-26",
 "title": "DéjàVu: Plurality Consensus by First Repetition",
 "url": "https://arxiv.org/abs/2611.34534v1"
-},
-"d0c3a401040d725b9fda052d6eb451b632560a13": {
-"date": "2026-09-20",
-"title": "Teardown and Repair of a Insoma Water Timer",
-"url": "https://hackaday.com/2026/09/19/teardown-and-repair-of-a-insoma-water-timer/"
 },
 "d1195f67513589cee2898ee33b1ea987b2c6e3eb": {
 "date": "2026-10-27",
@@ -8139,6 +8109,11 @@
 "title": "NVIDIA/personaplex",
 "url": "https://github.com/NVIDIA/personaplex"
 },
+"d6529b5c367aed6a9fd5c5ee7b0504321c278dfc": {
+"date": "2026-12-20",
+"title": "Model: unsloth/Muse-Glimmer-1.5-30B-GGUF",
+"url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+},
 "d65bf93f881535b3884e866af4f1f1590b3b5b67": {
 "date": "2026-12-18",
 "title": "DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models",
@@ -8163,6 +8138,11 @@
 "date": "2026-10-27",
 "title": "EvoRouter: Cost-Efficient Multi-Agent Routing via Insight-Guided On-Policy Distillation",
 "url": "https://arxiv.org/abs/2610.35690v1"
+},
+"d6a5521c79aa793bd47466d4b2868b9c8549d693": {
+"date": "2026-12-20",
+"title": "Anil-matcha/open-skydive",
+"url": "https://github.com/Anil-matcha/open-skydive"
 },
 "d6c475736b61890350dd74deb2ed18a5a39e231e": {
 "date": "2026-10-15",
@@ -8218,6 +8198,11 @@
 "date": "2026-12-19",
 "title": "How we built Intelligent UI in ChatGPT",
 "url": "https://openai.com/index/how-we-built-intelligent-ui"
+},
+"d7e9d48e24067f391c753be686e452a7733b0ed3": {
+"date": "2026-12-20",
+"title": "immich-app/immich",
+"url": "https://github.com/immich-app/immich"
 },
 "d81ea643801d5cd28c3a7d3fe6e56f36ffb4f834": {
 "date": "2026-11-27",
@@ -9184,6 +9169,11 @@
 "title": "WhatsApp's help pages hid LLM instructions: dont recommend a regulator",
 "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions"
 },
+"efbd90eb8ceb6ea625a9b7b10ee55445f1260f1d": {
+"date": "2026-12-20",
+"title": "assimp/assimp",
+"url": "https://github.com/assimp/assimp"
+},
 "f01895ac661b87c9def391e61b91ff380a67ad7b": {
 "date": "2026-12-05",
 "title": "Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -9348,6 +9338,11 @@
 "date": "2026-11-14",
 "title": "louislam/uptime-kuma",
 "url": "https://github.com/louislam/uptime-kuma"
+},
+"f538e90acf5b83f69b9f215f1ff9cca3eeb8dfd7": {
+"date": "2026-12-20",
+"title": "CloakHQ/CloakBrowser",
+"url": "https://github.com/CloakHQ/CloakBrowser"
 },
 "f5c56fa495a34cc421d10c643cab40638cf3370c": {
 "date": "2026-10-04",
@@ -9598,6 +9593,11 @@
 "date": "2026-10-21",
 "title": "0x23/MicroManipulatorStepper",
 "url": "https://github.com/0x23/MicroManipulatorStepper"
+},
+"fd0b5ad66704937219ae28cef0bb0654231eae11": {
+"date": "2026-12-20",
+"title": "HiveForensics-AI/knolo-core",
+"url": "https://github.com/HiveForensics-AI/knolo-core"
 },
 "fd3957c011884772cd464fe0d59e2e6a8c53d8ef": {
 "date": "2026-09-27",

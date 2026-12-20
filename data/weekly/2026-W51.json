@@ -1,0 +1,171 @@
+{
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "title": "Agents, Benchmarks, and Open‑Source Surge",
+  "intro": "This week the AI world kept polishing its agents while the community rolled out fresh benchmarks and a wave of open‑source tools. Engineers got new numbers to brag about and more hardware hacks to tinker with.",
+  "themes": [
+    {
+      "headline": "LLM agents go deeper",
+      "body": "**Lead‑in:** From negotiation‑based attacks to self‑induced livelocks, researchers are probing the limits of autonomous LLM agents. New frameworks like AtomHarness and ReSight show how to trim calls and add vision, while MolmoWeb2 pushes visual web agents to 27 B parameters. The trend highlights both capability gains and emerging failure modes.",
+      "items": [
+        {
+          "id": "3d02ee86c742e52c572ab83499212fa7be47b506",
+          "title": "Negotiation-Based Attacks on Language Model Agents",
+          "url": "https://arxiv.org/abs/2612.29325v1",
+          "date": "2026-12-18",
+          "source": "arXiv cs.CR",
+          "section": "AI & ML"
+        },
+        {
+          "id": "309c95dcf427dfd17b9692d15e2b0cc3476954f1",
+          "title": "Self-Induced Livelock in LLM Agent Harnesses",
+          "url": "https://arxiv.org/abs/2612.29384v1",
+          "date": "2026-12-18",
+          "source": "arXiv cs.SE",
+          "section": "AI & ML"
+        },
+        {
+          "id": "ef9f45ea8157f86d4a74dfe310145890ab7e6877",
+          "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+          "url": "https://arxiv.org/abs/2612.22959v1",
+          "date": "2026-12-15",
+          "source": "arXiv cs.RO",
+          "section": "AI & ML"
+        },
+        {
+          "id": "982a80a3a6d764a69f935bd0eb4a932f535627b8",
+          "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+          "url": "https://arxiv.org/abs/2612.25148v1",
+          "date": "2026-12-16",
+          "source": "arXiv cs.CV",
+          "section": "AI & ML"
+        },
+        {
+          "id": "4e5dce42be8e8f7c13989ca032276e5eb5983bd4",
+          "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.27067v1",
+          "date": "2026-12-17",
+          "source": "arXiv cs.AI",
+          "section": "AI & ML"
+        }
+      ]
+    },
+    {
+      "headline": "New benchmarks stress LLMs",
+      "body": "**Lead‑in:** A suite of domain‑specific benchmarks surfaced, from WellLogBench’s 1,075 petrophysics QA pairs to AMS‑LayoutBench’s analog circuit layouts and PL‑Bench’s 100 type‑system proofs. These tests expose how model size, reasoning depth, and mismatch affect success rates, giving engineers concrete targets for improvement.",
+      "items": [
+        {
+          "id": "2d98e433a0bf73447189b0dfcae7cf2a1f796f5a",
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+          "url": "https://arxiv.org/abs/2612.29327v1",
+          "date": "2026-12-18",
+          "source": "arXiv cs.CL",
+          "section": "AI & ML"
+        },
+        {
+          "id": "9671f901f1bd85e9d55f293f3d75727230c82b88",
+          "title": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+          "url": "https://arxiv.org/abs/2612.24915v1",
+          "date": "2026-12-16",
+          "source": "arXiv cs.AR",
+          "section": "AI & ML"
+        },
+        {
+          "id": "cccff230f360df44cd18978560e96bab4e47b3c0",
+          "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
+          "url": "https://arxiv.org/abs/2612.24169v1",
+          "date": "2026-12-16",
+          "source": "arXiv cs.PL",
+          "section": "CS research"
+        }
+      ]
+    },
+    {
+      "headline": "Open‑source hardware and kernel updates",
+      "body": "**Lead‑in:** The embedded scene buzzed with Rust‑based keyboard firmware, ESP32 hacks for air‑quality monitoring and LTE SDR, and a flood of Linux kernel patches involving over 3,400 developers. Meanwhile, trending repos like dify, immich, and knolo‑core give engineers ready‑made stacks for agentic workflows and media handling.",
+      "items": [
+        {
+          "id": "568efd934c29b18a9e204f136d01d4bfeafac155",
+          "title": "A Versatile Keyboard Firmware Written In Rust",
+          "url": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+          "date": "2026-12-18",
+          "source": "hackaday",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "724f11095584178fa3255b14819e8453fb63f113",
+          "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
+          "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
+          "date": "2026-12-18",
+          "source": "hackaday",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "ee5caac6111d64531b1340828a3e96fc2e47f039",
+          "title": "Kernel prepatch 7.4-rc7",
+          "url": "https://lwn.net/Articles/1113256/",
+          "date": "2026-12-14",
+          "source": "lwn",
+          "section": "Embedded & systems"
+        },
+        {
+          "id": "da3220666e74d3ef259b72b7b219c08ad88072e7",
+          "title": "langgenius/dify",
+          "url": "https://github.com/langgenius/dify",
+          "date": "2026-12-19",
+          "source": "GitHub trending · python",
+          "section": "Trending repos"
+        },
+        {
+          "id": "d7e9d48e24067f391c753be686e452a7733b0ed3",
+          "title": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "date": "2026-12-20",
+          "source": "GitHub trending",
+          "section": "Trending repos"
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "1,075",
+      "label": "QA pairs in the WellLogBench subsurface benchmark",
+      "item": {
+        "id": "2d98e433a0bf73447189b0dfcae7cf2a1f796f5a",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "url": "https://arxiv.org/abs/2612.29327v1",
+        "date": "2026-12-18",
+        "source": "arXiv cs.CL",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "27B",
+      "label": "Parameters of MolmoWeb2’s top visual web agent",
+      "item": {
+        "id": "4e5dce42be8e8f7c13989ca032276e5eb5983bd4",
+        "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.27067v1",
+        "date": "2026-12-17",
+        "source": "arXiv cs.AI",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "3,463",
+      "label": "Developers contributing to the 7.4‑rc7 kernel prepatch",
+      "item": {
+        "id": "ee5caac6111d64531b1340828a3e96fc2e47f039",
+        "title": "Kernel prepatch 7.4-rc7",
+        "url": "https://lwn.net/Articles/1113256/",
+        "date": "2026-12-14",
+        "source": "lwn",
+        "section": "Embedded & systems"
+      }
+    }
+  ],
+  "watch": "Next week keep an eye on how the new LLM agent benchmarks influence model training pipelines and whether the emerging hardware hacks translate into production‑grade tools.",
+  "item_count": 162
+}

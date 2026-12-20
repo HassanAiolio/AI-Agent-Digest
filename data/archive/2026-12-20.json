@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:34:20+00:00",
+  "stats": {
+    "fetched": 125,
+    "new_after_dedupe": 76,
+    "published": 14,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 10,
+      "supported": 10,
+      "dropped": 0,
+      "unverifiable": 0,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Linux shipped five patch releases while the AI crowd chased a 35‑billion‑parameter model.",
+    "stories": [
+      {
+        "kicker": "Embedded",
+        "headline": "Five Linux stable kernels land Saturday",
+        "body": "**Patch parade:** LWN reports Linux stable updates 7.3.10, 6.18.69, 6.12.123, 6.6.166, and 6.1.196, each bundling critical fixes for drivers and core subsystems.",
+        "why": "Staying on a stable kernel avoids surprise regressions in production environments.",
+        "ids": [
+          "4cbe7e07ab28cee306c92b875212a83a5bb3dc13"
+        ]
+      },
+      {
+        "kicker": "AI & ML",
+        "headline": "Qwen4 35B model tops Hugging Face downloads",
+        "body": "**Heavy‑weight release:** The Qwen4‑35B‑A3B‑Fable‑5‑Coding‑Distilled GGUF model hit 468,812 downloads, showcasing demand for large‑scale coding assistants.",
+        "why": "Engineers can fine‑tune a ready‑made 35‑billion‑parameter model for code generation without training from scratch.",
+        "ids": [
+          "38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86"
+        ]
+      },
+      {
+        "kicker": "Trending repos",
+        "headline": "Immich climbs GitHub trending list",
+        "body": "**Self‑hosted media hub:** Immich, a high‑performance photo and video manager, surged in GitHub stars, signaling strong community interest in private media stacks.",
+        "why": "You get fast, on‑premise media handling without third‑party cloud fees.",
+        "ids": [
+          "d7e9d48e24067f391c753be686e452a7733b0ed3"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**AI agents:** knolo‑core offers a framework for verifiable knowledge exchange without a vector DB.",
+        "id": "fd0b5ad66704937219ae28cef0bb0654231eae11"
+      },
+      {
+        "text": "**3D import:** Assimp now supports over 40 formats, easing asset pipelines.",
+        "id": "efbd90eb8ceb6ea625a9b7b10ee55445f1260f1d"
+      },
+      {
+        "text": "**Bluetooth trackers:** OpenHaystack lets you build custom Find My accessories.",
+        "id": "4e7167cb2ae24d3b73f9facf016f03808760d95f"
+      },
+      {
+        "text": "**Stealth browsing:** CloakBrowser passes 50+ fingerprint tests, dodging bot blocks.",
+        "id": "f538e90acf5b83f69b9f215f1ff9cca3eeb8dfd7"
+      },
+      {
+        "text": "**DIY 5G:** Hackaday shows a private 5G network on consumer hardware.",
+        "id": "49b2bdfc82ecd8b5d020a7a901f053363587e223"
+      },
+      {
+        "text": "**Plotter penmanship:** A neural net drives a plotter to write your name.",
+        "id": "8472f288a0b219633ca78cb931346199c65ded9a"
+      }
+    ],
+    "number": {
+      "value": "35B",
+      "label": "parameter count of the Qwen4 model",
+      "id": "38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86"
+    },
+    "sign_off": "That’s your two‑minute tech sprint. See you tomorrow",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "0275e5550b966323ea5ed6f3e967a5f2b7763449",
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contests/2299",
+      "source": "Codeforces",
+      "starts": "2026-12-20T09:05:00+00:00",
+      "detail": "ICPC contest, 5.0h, starts Sun 20 Dec 09:05 UTC"
+    },
+    {
+      "id": "83875722b6fb3b622dc79f8b6c2551d9b4c4c33e",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "url": "https://codeforces.com/contests/2302",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "7c30f50fac4ef162d530c1364dba03e0f23b7fba",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "url": "https://codeforces.com/contests/2303",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "a6c94363d96c6c07715ca2736a62db914ff9fc55",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2304",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    },
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Stable kernels for Saturday",
+      "url": "https://lwn.net/Articles/1115166/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-19T20:00:46+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "4cbe7e07ab28cee306c92b875212a83a5bb3dc13",
+      "summary": "Linux stable kernel updates 7.3.10, 6.18.69, 6.12.123, 6.6.166, and 6.1.196 were released, each containing important fixes.",
+      "detail": "These point releases address security regressions, driver regressions, and performance regressions identified since the previous stable versions. Users of long‑term support kernels are encouraged to upgrade to benefit from the patches. The updates continue the regular LTS maintenance cadence.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Five stable kernels for Monday",
+        "url": "https://lwn.net/Articles/1113853/",
+        "date": "2026-12-14",
+        "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+      }
+    },
+    {
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 122520,
+      "score": 3.0,
+      "id": "d7e9d48e24067f391c753be686e452a7733b0ed3",
+      "summary": "immich is a high‑performance self‑hosted solution for managing photos and videos, now trending on GitHub.",
+      "detail": "The repository offers fast indexing, web UI, and mobile apps, targeting users who want privacy‑preserving media storage without relying on cloud services, and it supports modern image formats and transcoding.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd",
+      "related": {}
+    },
+    {
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 562,
+      "score": 2.5,
+      "id": "fd0b5ad66704937219ae28cef0bb0654231eae11",
+      "summary": "knolo‑core provides an open‑framework for AI agents to exchange verifiable knowledge images without a vector database.",
+      "detail": "The system packages knowledge into portable digests that can be mounted locally via MCP, enabling deterministic, local‑first AI workflows and proof of data usage, aimed at reducing reliance on external storage.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/85f6ac717f74515bcc657a8c2c01b9056f8dc3707f3fb7f94814ad95ee05135b/HiveForensics-AI/knolo-core",
+      "related": {}
+    },
+    {
+      "title": "assimp/assimp",
+      "url": "https://github.com/assimp/assimp",
+      "source": "GitHub trending · c++",
+      "section": "repos",
+      "published": null,
+      "points": 13399,
+      "score": 2.5,
+      "id": "efbd90eb8ceb6ea625a9b7b10ee55445f1260f1d",
+      "summary": "Assimp is the official Open‑Asset‑Importer‑Library, supporting import of over 40 3D file formats into a unified data structure.",
+      "detail": "The C++ library is widely used in graphics pipelines to simplify asset handling, offering conversion, post‑processing, and scene graph generation for developers across game and visualization projects.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://repository-images.githubusercontent.com/648332/68d2de00-8a2e-11ea-88d3-9522b54e0897",
+      "related": {}
+    },
+    {
+      "title": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 15083,
+      "score": 2.5,
+      "id": "4e7167cb2ae24d3b73f9facf016f03808760d95f",
+      "summary": "OpenHaystack lets users create custom Bluetooth trackers that integrate with Apple's Find My network.",
+      "detail": "The framework provides tools to generate device identifiers and broadcast signals compatible with Apple's crowd‑sourced location service, enabling DIY alternatives to commercial AirTags.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/8253ce42a53368ebcb322cf52c8c8469fe39babceece9dc26eb4fbf0358e484a/seemoo-lab/openhaystack",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Model: banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-08T09:53:44.000Z",
+          "points": 547,
+          "score": 1.5,
+          "id": "38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86",
+          "summary": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled is a 35‑billion‑parameter GGUF model with 468,812 downloads and 547 likes on Hugging Face.",
+          "detail": "The model is optimized for coding tasks and distributed as a GGUF file for efficient inference on consumer GPUs. It builds on the Qwen4 architecture and includes an A3B fine‑tuning stage. The popularity metrics indicate strong community interest despite its large size.",
+          "key_points": [
+            "468,812 downloads",
+            "547 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF.png",
+          "related": {}
+        },
+        {
+          "title": "Model: unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-18T22:10:22.000Z",
+          "points": 377,
+          "score": 1.5,
+          "id": "d6529b5c367aed6a9fd5c5ee7b0504321c278dfc",
+          "summary": "unsloth/Muse-Glimmer-1.5-30B-GGUF is a 30‑billion‑parameter image‑to‑text model with 134,024 downloads and 377 likes on Hugging Face.",
+          "detail": "This GGUF model targets multimodal generation, converting images into textual descriptions. It uses the Muse‑Glimmer architecture, a variant of the Muse family tuned for higher fidelity. The download count shows growing adoption for lightweight multimodal pipelines.",
+          "key_points": [
+            "134,024 downloads",
+            "377 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Muse-Glimmer-1.5-30B-GGUF.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Stable kernels for Saturday",
+          "url": "https://lwn.net/Articles/1115166/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-19T20:00:46+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "4cbe7e07ab28cee306c92b875212a83a5bb3dc13",
+          "summary": "Linux stable kernel updates 7.3.10, 6.18.69, 6.12.123, 6.6.166, and 6.1.196 were released, each containing important fixes.",
+          "detail": "These point releases address security regressions, driver regressions, and performance regressions identified since the previous stable versions. Users of long‑term support kernels are encouraged to upgrade to benefit from the patches. The updates continue the regular LTS maintenance cadence.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Five stable kernels for Monday",
+            "url": "https://lwn.net/Articles/1113853/",
+            "date": "2026-12-14",
+            "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+          }
+        },
+        {
+          "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+          "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-20T00:00:30+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "49b2bdfc82ecd8b5d020a7a901f053363587e223",
+          "summary": "Hackaday article describes building a private, self‑hosted 5G network using consumer‑grade hardware.",
+          "detail": "The guide walks through assembling a 5G core, radio units, and SIM provisioning on off‑the‑shelf PCs and SDRs. It emphasizes open‑source software stacks and low‑cost components, making experimental cellular research accessible. Security and regulatory compliance are highlighted as key considerations.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+          "related": {}
+        },
+        {
+          "title": "Making an Electron Source for your DIY Electron Microscope",
+          "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-19T15:00:41+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "ba46d7490930809d313e026e018585f46196d3a9",
+          "summary": "Hackaday piece explains how to construct an electron source for a DIY electron microscope.",
+          "detail": "The tutorial covers vacuum chamber preparation, cathode selection, and basic electron optics needed for imaging. It shows that a functional microscope can be assembled with inexpensive parts and modest tooling. The article also discusses safety precautions when handling high voltages.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg",
+          "related": {}
+        },
+        {
+          "title": "Neural Net Gives Plotter Personalized Penmanship",
+          "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-19T21:00:09+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "8472f288a0b219633ca78cb931346199c65ded9a",
+          "summary": "Hackaday story details a neural‑net‑controlled plotter named Dactus that generates personalized handwriting.",
+          "detail": "The system trains a lightweight neural network on a user's pen strokes and drives a 2‑axis plotter to reproduce the style. It demonstrates real‑time adaptation and can be used for custom signatures or artistic lettering. The project showcases the blend of AI with classic CNC hardware.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg",
+          "related": {}
+        },
+        {
+          "title": "Reviving the N-Gage Online Experience",
+          "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-20T06:00:33+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "c6682e50ca3369264fa0c8e840c13141cca83fb7",
+          "summary": "Hackaday revisits Sega's N‑Gage online service, recalling its two‑decade history as a technology‑focused console competitor.",
+          "detail": "The piece reflects on how Sega emphasized hardware capabilities to differentiate its consoles, and it examines the legacy of the N‑Gage's online features within the broader console market.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Useless Box Finds Its Purpose as Xmas Decor",
+          "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-20T03:00:33+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "993715ec8fe7aae0f49adb3bbc9f11818c5c7f62",
+          "summary": "A useless box has been repurposed as a decorative Christmas item, adding seasonal flair to the classic hobby project.",
+          "detail": "The article describes how makers integrate festive lighting and ornaments into the box's design, turning the novelty switch mechanism into a holiday centerpiece while preserving its original surprise function.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 122520,
+          "score": 3.0,
+          "id": "d7e9d48e24067f391c753be686e452a7733b0ed3",
+          "summary": "immich is a high‑performance self‑hosted solution for managing photos and videos, now trending on GitHub.",
+          "detail": "The repository offers fast indexing, web UI, and mobile apps, targeting users who want privacy‑preserving media storage without relying on cloud services, and it supports modern image formats and transcoding.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd",
+          "related": {}
+        },
+        {
+          "title": "HiveForensics-AI/knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 562,
+          "score": 2.5,
+          "id": "fd0b5ad66704937219ae28cef0bb0654231eae11",
+          "summary": "knolo‑core provides an open‑framework for AI agents to exchange verifiable knowledge images without a vector database.",
+          "detail": "The system packages knowledge into portable digests that can be mounted locally via MCP, enabling deterministic, local‑first AI workflows and proof of data usage, aimed at reducing reliance on external storage.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/85f6ac717f74515bcc657a8c2c01b9056f8dc3707f3fb7f94814ad95ee05135b/HiveForensics-AI/knolo-core",
+          "related": {}
+        },
+        {
+          "title": "assimp/assimp",
+          "url": "https://github.com/assimp/assimp",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 13399,
+          "score": 2.5,
+          "id": "efbd90eb8ceb6ea625a9b7b10ee55445f1260f1d",
+          "summary": "Assimp is the official Open‑Asset‑Importer‑Library, supporting import of over 40 3D file formats into a unified data structure.",
+          "detail": "The C++ library is widely used in graphics pipelines to simplify asset handling, offering conversion, post‑processing, and scene graph generation for developers across game and visualization projects.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://repository-images.githubusercontent.com/648332/68d2de00-8a2e-11ea-88d3-9522b54e0897",
+          "related": {}
+        },
+        {
+          "title": "seemoo-lab/openhaystack",
+          "url": "https://github.com/seemoo-lab/openhaystack",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 15083,
+          "score": 2.5,
+          "id": "4e7167cb2ae24d3b73f9facf016f03808760d95f",
+          "summary": "OpenHaystack lets users create custom Bluetooth trackers that integrate with Apple's Find My network.",
+          "detail": "The framework provides tools to generate device identifiers and broadcast signals compatible with Apple's crowd‑sourced location service, enabling DIY alternatives to commercial AirTags.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/8253ce42a53368ebcb322cf52c8c8469fe39babceece9dc26eb4fbf0358e484a/seemoo-lab/openhaystack",
+          "related": {}
+        },
+        {
+          "title": "Anil-matcha/open-skydive",
+          "url": "https://github.com/Anil-matcha/open-skydive",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 4318,
+          "score": 2.0,
+          "id": "d6a5521c79aa793bd47466d4b2868b9c8549d693",
+          "summary": "Open-source voice-and-screen agent for macOS that executes commands spoken to it.",
+          "detail": "The project provides a Python-based interface that captures voice input and translates it into screen actions on a Mac. It aims to streamline hands‑free interaction, integrating with macOS accessibility features. No additional metrics or licensing details are provided.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/716944423/31b39fbe-8580-4854-ba63-0ec7a4a3a1e8",
+          "related": {}
+        },
+        {
+          "title": "CloakHQ/CloakBrowser",
+          "url": "https://github.com/CloakHQ/CloakBrowser",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 36218,
+          "score": 2.0,
+          "id": "f538e90acf5b83f69b9f215f1ff9cca3eeb8dfd7",
+          "summary": "Stealth Chromium browser that evades bot detection, passing over 50 fingerprint tests as a Playwright drop‑in.",
+          "detail": "CloakBrowser modifies Chromium at the source level to mask typical automation fingerprints, allowing it to be used as a direct replacement for Playwright in testing pipelines. It targets environments where bot detection blocks standard headless browsers, but no performance or licensing specifics are disclosed.",
+          "key_points": [
+            "50+ tests passed"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/de36c4f29083a67d9a546de89339c046fe32b17729d94f79ef7d43b3207d63f8/CloakHQ/CloakBrowser",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
