@@ -154,6 +154,11 @@
 "title": "fish-shell/fish-shell",
 "url": "https://github.com/fish-shell/fish-shell"
 },
+"034013e7bb1d1d1a80ff434ddae47ed39802a803": {
+"date": "2026-12-21",
+"title": "Model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+"url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+},
 "0398b61561a6f4a9a049a205b8b0e872ee2ab60f": {
 "date": "2026-10-23",
 "title": "Breaking the Coupling: Efficient Concurrency Fuzzing for Linux Kernel Data Race Detection",
@@ -493,11 +498,6 @@
 "date": "2026-10-13",
 "title": "OCP Summit 2026: Powering AI with Open Innovations in Scale-Up, Scale-Out, and Scale-Across Networks",
 "url": "https://engineering.fb.com/2026/10/12/open-source/ocp-summit-2026-powering-ai-with-open-innovations-in-scale-up-scale-out-and-scale-across-networks/"
-},
-"0d35f176f626ce08f844e4c3fad30c9411139726": {
-"date": "2026-09-21",
-"title": "Model: Qwen/Qwen-Image-2.1",
-"url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
 },
 "0d5a3d618258a2deda2b22d52bd5a7b918b012d0": {
 "date": "2026-12-09",
@@ -934,6 +934,11 @@
 "title": "pipeshub-ai/pipeshub-ai",
 "url": "https://github.com/pipeshub-ai/pipeshub-ai"
 },
+"18443fd954f7c9451f8d0452a668ee50df2aa4dd": {
+"date": "2026-12-21",
+"title": "The 7.4 kernel has been released",
+"url": "https://lwn.net/Articles/1115143/"
+},
 "1847a4bc56a0f66fc701cd8d8c51b3de4ac58244": {
 "date": "2026-11-04",
 "title": "github/copilot-cli",
@@ -973,6 +978,11 @@
 "date": "2026-11-02",
 "title": "LizardByte/Sunshine",
 "url": "https://github.com/LizardByte/Sunshine"
+},
+"18e837bfee9a72c7c7e9d9fd45497b5b5cc3da74": {
+"date": "2026-12-21",
+"title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+"url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/"
 },
 "19244c7aa2063fd3d4e1eb3724d79665ede4b949": {
 "date": "2026-11-03",
@@ -1018,6 +1028,11 @@
 "date": "2026-12-11",
 "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
 "url": "https://twitter.com/superalesha/status/2130956967006908910"
+},
+"1a00e618dace750694dadaa4fc2150af03210bb3": {
+"date": "2026-12-21",
+"title": "livekit/agents",
+"url": "https://github.com/livekit/agents"
 },
 "1a01afe6b15e252e51cafbc5b74a8c1016d07957": {
 "date": "2026-12-13",
@@ -1213,11 +1228,6 @@
 "date": "2026-11-12",
 "title": "In Memoriam: Tim Peters 1952–2026",
 "url": "https://lwn.net/Articles/1106901/"
-},
-"1e3b0d6f60fe7489299945c36628a908864c08a0": {
-"date": "2026-09-21",
-"title": "Kernel prepatch 7.3-rc4",
-"url": "https://lwn.net/Articles/1095491/"
 },
 "1e9b6f11b0691f80a125378d9bd3712d6df0b559": {
 "date": "2026-12-11",
@@ -1568,11 +1578,6 @@
 "date": "2026-11-04",
 "title": "Accelerating engineering for the physical world",
 "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world"
-},
-"270775a81d760f60f69a71dcb3f9a90fa9e7c4dc": {
-"date": "2026-09-21",
-"title": "HelixDB/helix-db",
-"url": "https://github.com/HelixDB/helix-db"
 },
 "270fd4bc90e87b3f1f0fcdfa9ad08965ae17b396": {
 "date": "2026-09-24",
@@ -2494,6 +2499,11 @@
 "title": "Model: kandinskylab/Kandinsky-ImageSR-2.0",
 "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
 },
+"3fac066aaba6696bb0752e55e0e8859b27ba8259": {
+"date": "2026-12-21",
+"title": "pytest-dev/pytest",
+"url": "https://github.com/pytest-dev/pytest"
+},
 "3ffc776f8596e65fcb3d1200331d75d0fa563ff4": {
 "date": "2026-12-04",
 "title": "Imbad0202/academic-research-skills",
@@ -2709,15 +2719,15 @@
 "title": "Modelling Shared-Space Coordination in mCRL2: a Bach-to-mCRL2 Translation Framework",
 "url": "https://arxiv.org/abs/2609.37726v1"
 },
+"45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82": {
+"date": "2026-12-21",
+"title": "Stable kernel for Sunday with one fix",
+"url": "https://lwn.net/Articles/1115194/"
+},
 "45d53ae466660bd029da656d7c4a8766b4666ff2": {
 "date": "2026-10-04",
 "title": "FTL: A new operating system for clouds",
 "url": "https://ftl-os.org/"
-},
-"4609711d6398baad02acc1177bbc868fb4b777ad": {
-"date": "2026-09-21",
-"title": "BuilderIO/agent-native",
-"url": "https://github.com/BuilderIO/agent-native"
 },
 "46130f49b5452940d68e99850aa699275e43105a": {
 "date": "2026-10-30",
@@ -3189,6 +3199,11 @@
 "title": "Expanding OpenAI Academy with new learning paths",
 "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths"
 },
+"534d6a6393a8c64abac26a269cd1f6e64c271d77": {
+"date": "2026-12-21",
+"title": "ZimengXiong/PancakeSlicer",
+"url": "https://github.com/ZimengXiong/PancakeSlicer"
+},
 "534de9595e7db5530677289a5ee82abcdf08bc16": {
 "date": "2026-09-23",
 "title": "Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine and Crash Faults",
@@ -3638,11 +3653,6 @@
 "date": "2026-12-03",
 "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
 "url": "https://arxiv.org/abs/2612.02432v1"
-},
-"5ed55b5273671d75f515f2536bff1eb0adb2d8d6": {
-"date": "2026-09-21",
-"title": "Model: AlexWortega/openjev",
-"url": "https://huggingface.co/AlexWortega/openjev"
 },
 "5ee571392114e5c63610af53c439dc98384a5678": {
 "date": "2026-10-19",
@@ -4884,11 +4894,6 @@
 "title": "Homebrewed SLMs: Autoregressive and Masked Diffusion Language Models Built at Home for Portuguese",
 "url": "https://arxiv.org/abs/2610.40533v1"
 },
-"7f49695274730471b34c97b66ee2dd31d7019827": {
-"date": "2026-09-21",
-"title": "A Bandpass Filter Pulls In The Signals",
-"url": "https://hackaday.com/2026/09/20/a-bandpass-filter-pulls-in-the-signals/"
-},
 "7f54199f24ceec73f9bb1374f9def4cabc66910c": {
 "date": "2026-12-09",
 "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -5149,11 +5154,6 @@
 "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
 "url": "https://arxiv.org/abs/2612.13444v1"
 },
-"87087c9f05b2c197d70a071a0f50b49272c12dcd": {
-"date": "2026-09-21",
-"title": "Reviving TEMPEST Attacks with an Injected Signal",
-"url": "https://hackaday.com/2026/09/20/reviving-tempest-attacks-with-an-injected-signal/"
-},
 "872cf8e087270b8e7946f1c5630e25c81710495a": {
 "date": "2026-11-11",
 "title": "Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning",
@@ -5163,6 +5163,11 @@
 "date": "2026-12-07",
 "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
 "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/"
+},
+"87476cc8599cee5d271a287d6554e7b87d928636": {
+"date": "2026-12-21",
+"title": "ARMSX2/ARMSX3",
+"url": "https://github.com/ARMSX2/ARMSX3"
 },
 "876f4401e17e3a1112895d8a67b25d11a43c510f": {
 "date": "2026-10-13",
@@ -5229,6 +5234,11 @@
 "title": "XM-Sparse: High-Throughput Sparse-Attention LLM Serving over Scale-up Memory Pools",
 "url": "https://arxiv.org/abs/2611.22280v1"
 },
+"8901dfb1efe931a457364b1e797f3131c6236143": {
+"date": "2026-12-21",
+"title": "Model: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+"url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
+},
 "890deafd3bffb06a1db9d351f22359697ebc5edb": {
 "date": "2026-10-19",
 "title": "Off-Grid Refrigeration Using Fire and Salt",
@@ -5248,6 +5258,11 @@
 "date": "2026-10-21",
 "title": "5 GHz Drone Video, With An ESP32",
 "url": "https://hackaday.com/2026/10/20/5-ghz-drone-video-with-an-esp32/"
+},
+"893f1851f049e1792ab7d12893934f1ddf1b23ea": {
+"date": "2026-12-21",
+"title": "A Web Browser From Scratch, In 6000 Lines Of C",
+"url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/"
 },
 "89548319214b1f9a3b155170c0781a3381df0347": {
 "date": "2026-12-07",
@@ -5334,11 +5349,6 @@
 "title": "Gemini 4 Argon for Robotics",
 "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/"
 },
-"8b44e097971826e25f9254e0310f5b06478bec18": {
-"date": "2026-09-21",
-"title": "Making a Copper-Oxide Photodetector from Scratch",
-"url": "https://hackaday.com/2026/09/20/making-a-copper-oxide-photodetector-from-scratch/"
-},
 "8b660d9f0988f75310eb4bf76007dbd0e6c82644": {
 "date": "2026-11-27",
 "title": "Model: strata-engine/Inkling-2-Mini-Strata",
@@ -5363,11 +5373,6 @@
 "date": "2026-11-01",
 "title": "DIY WiFi Analyzer Sniffs Out Congestion and Coverage Issues, Suggests Fixes",
 "url": "https://hackaday.com/2026/10/31/diy-wifi-analyzer-sniffs-out-congestion-and-coverage-issues-suggests-fixes/"
-},
-"8bfe2a2350a275504fac4d675d34f0500f090ad5": {
-"date": "2026-09-21",
-"title": "Pirate Face Rescues LLM Models from Deletion",
-"url": "https://pirateface.co/"
 },
 "8c33b23b2f5b10ff4a9a3e22bd303e481c828ee8": {
 "date": "2026-11-15",
@@ -5433,11 +5438,6 @@
 "date": "2026-12-17",
 "title": "[$] LWN.net Weekly Edition for December 17, 2026",
 "url": "https://lwn.net/Articles/1112856/"
-},
-"8f2d15a155d184e038cf154eb6a6bc330b84996c": {
-"date": "2026-09-21",
-"title": "pandorafuture/wx-cli",
-"url": "https://github.com/pandorafuture/wx-cli"
 },
 "8f34ee7a019ba39b5cea24d787e1b880e5d7b7a9": {
 "date": "2026-10-20",
@@ -5594,11 +5594,6 @@
 "title": "Meta Networking at the 2026 OCP Global Summit: Open Innovation for Scale-Up, Scale-Out, and Scale-Across AI Networks",
 "url": "https://engineering.fb.com/2026/10/26/open-source/ocp-summit-2026-meta-networking-talks/"
 },
-"94069425511e983376a58fdfdeebaedbd2feb048": {
-"date": "2026-09-21",
-"title": "Reverse Engineering A Sony Car Stereo LCD",
-"url": "https://hackaday.com/2026/09/20/reverse-engineering-a-sony-car-stereo-lcd/"
-},
 "94267eadea719081897c48146a13563ff2a195ea": {
 "date": "2026-12-16",
 "title": "ardia-browser/ardia",
@@ -5743,6 +5738,11 @@
 "date": "2026-12-16",
 "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
 "url": "https://arxiv.org/abs/2612.25148v1"
+},
+"983f23e99302862c6c2d096dc494f5ab1b1a97e4": {
+"date": "2026-12-21",
+"title": "SnailSploit/Claude-Red",
+"url": "https://github.com/SnailSploit/Claude-Red"
 },
 "984223f109f3360b713ad9c5476b160c96fb7faa": {
 "date": "2026-09-30",
@@ -5903,6 +5903,11 @@
 "date": "2026-11-11",
 "title": "figma/mcp-server-guide",
 "url": "https://github.com/figma/mcp-server-guide"
+},
+"9c0b764686eb9e35b51983268a663e91ffd2e227": {
+"date": "2026-12-21",
+"title": "Hackaday Links: December 20, 2026",
+"url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/"
 },
 "9c2a32598f63d48f3bc4af07700e83fec280b349": {
 "date": "2026-11-24",
@@ -6164,11 +6169,6 @@
 "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
 "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/"
 },
-"a43824a34d23f8e732eb0ad2a431661058282de9": {
-"date": "2026-09-21",
-"title": "Model: Comfy-Org/Qwen-Image-2.1",
-"url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
-},
 "a47ff2eccf687aa7ed2629767a05e3bf74430d6d": {
 "date": "2026-11-29",
 "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -6263,11 +6263,6 @@
 "date": "2026-11-14",
 "title": "ChromeDevTools/chrome-devtools-mcp",
 "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-},
-"a6d2899675db312adecc4539b0b8a6f58fa6eee5": {
-"date": "2026-09-21",
-"title": "vercel-labs/json-render",
-"url": "https://github.com/vercel-labs/json-render"
 },
 "a700e1d71183cf9a0a93d3a24a3763ca6d5dcbb7": {
 "date": "2026-10-15",
@@ -6884,6 +6879,11 @@
 "title": "Two stable kernels for Friday",
 "url": "https://lwn.net/Articles/1105899/"
 },
+"b7a2210dc63e0c47f2187127394704f53d82d6ac": {
+"date": "2026-12-21",
+"title": "mistralai/mistral-vibe",
+"url": "https://github.com/mistralai/mistral-vibe"
+},
 "b7a6e8b9a3875109c1bbfeb06861ce0a6b237a9b": {
 "date": "2026-10-15",
 "title": "astral-sh/uv",
@@ -7239,15 +7239,15 @@
 "title": "jamiepine/voicebox",
 "url": "https://github.com/jamiepine/voicebox"
 },
-"c0728193543a8a0ab4e0ed77a21b4a6af0afa8c0": {
-"date": "2026-09-21",
-"title": "FareedKhan-dev/train-llm-from-scratch",
-"url": "https://github.com/FareedKhan-dev/train-llm-from-scratch"
-},
 "c07b1f74d8c172d6f064f966412c7a84b508bb2c": {
 "date": "2026-11-25",
 "title": "pytorch/torchtitan",
 "url": "https://github.com/pytorch/torchtitan"
+},
+"c090e0783de0aa86de2d8dd8c3c9688352793843": {
+"date": "2026-12-21",
+"title": "Camera Lens Changes Shape to Adjust Focus",
+"url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/"
 },
 "c0939b57c855220edae10ad49f59641117255fb0": {
 "date": "2026-11-26",
@@ -8384,6 +8384,11 @@
 "title": "duckdb/duckdb",
 "url": "https://github.com/duckdb/duckdb"
 },
+"dc955f0de454f473c20567f84c48c43ed37dbc40": {
+"date": "2026-12-21",
+"title": "3FS: High Performance Distributed Filesystem",
+"url": "https://github.com/deepseek-ai/3fs"
+},
 "dd66acaed2a04b44cad22fd2bd31d13ed4bc8e27": {
 "date": "2026-09-30",
 "title": "Introducing GPT-6.1 Sol",
@@ -9049,11 +9054,6 @@
 "title": "LifeVal",
 "url": "https://openai.com/index/lifeval"
 },
-"ed4dec6d5fce036d1518f8708f89471754db48b0": {
-"date": "2026-09-21",
-"title": "Hackaday Links: September 20, 2026",
-"url": "https://hackaday.com/2026/09/20/hackaday-links-september-20-2026/"
-},
 "ed5460916a9d72511f14fde5d04a1a5825ba6077": {
 "date": "2026-10-06",
 "title": "3D-Printed Filter Removes Most Microplastics From Water",
@@ -9523,11 +9523,6 @@
 "date": "2026-09-29",
 "title": "PrismLauncher/PrismLauncher",
 "url": "https://github.com/PrismLauncher/PrismLauncher"
-},
-"f9eb2874b13af7972dc6bc3a804a04e7755f9dd8": {
-"date": "2026-09-21",
-"title": "Vita3K/Vita3K",
-"url": "https://github.com/Vita3K/Vita3K"
 },
 "fa14b8f7db4605dfa58d6966f0032b53bc43f042": {
 "date": "2026-10-16",

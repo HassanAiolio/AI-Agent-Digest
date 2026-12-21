@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T08:34:20+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:24:19+00:00",
   "stats": {
-    "fetched": 125,
-    "new_after_dedupe": 76,
-    "published": 14,
+    "fetched": 121,
+    "new_after_dedupe": 77,
+    "published": 15,
     "failed_sources": [],
     "summarizer": "groq",
     "faithfulness": {
-      "checked": 10,
-      "supported": 10,
+      "checked": 19,
+      "supported": 19,
       "dropped": 0,
       "unverifiable": 0,
       "summaries_reverted": 0,
@@ -18,79 +18,67 @@
     "brief": "llm"
   },
   "brief": {
-    "greeting": "Good morning. Linux shipped five patch releases while the AI crowd chased a 35‑billion‑parameter model.",
+    "greeting": "Good morning. Linux dropped a massive release while a new filesystem stole the spotlight.",
     "stories": [
       {
-        "kicker": "Embedded",
-        "headline": "Five Linux stable kernels land Saturday",
-        "body": "**Patch parade:** LWN reports Linux stable updates 7.3.10, 6.18.69, 6.12.123, 6.6.166, and 6.1.196, each bundling critical fixes for drivers and core subsystems.",
-        "why": "Staying on a stable kernel avoids surprise regressions in production environments.",
+        "kicker": "Kernel",
+        "headline": "Linux 7.4 ships with record contributions",
+        "body": "**Record influx of code:** Linux 7.4 arrives with 24,000 non‑merge changesets from 3,500 developers, including 1,000 first‑timers.",
+        "why": "More eyes on the kernel mean faster bug fixes and new features for you.",
         "ids": [
-          "4cbe7e07ab28cee306c92b875212a83a5bb3dc13"
+          "18443fd954f7c9451f8d0452a668ee50df2aa4dd"
         ]
       },
       {
-        "kicker": "AI & ML",
-        "headline": "Qwen4 35B model tops Hugging Face downloads",
-        "body": "**Heavy‑weight release:** The Qwen4‑35B‑A3B‑Fable‑5‑Coding‑Distilled GGUF model hit 468,812 downloads, showcasing demand for large‑scale coding assistants.",
-        "why": "Engineers can fine‑tune a ready‑made 35‑billion‑parameter model for code generation without training from scratch.",
+        "kicker": "Distributed FS",
+        "headline": "3FS promises high‑speed distributed storage",
+        "body": "**Speedy file sharing:** 3FS, a high‑performance distributed filesystem, is drawing attention on Hacker News.",
+        "why": "If you need scalable storage, 3FS could cut latency in your pipelines.",
         "ids": [
-          "38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86"
+          "dc955f0de454f473c20567f84c48c43ed37dbc40"
         ]
       },
       {
-        "kicker": "Trending repos",
-        "headline": "Immich climbs GitHub trending list",
-        "body": "**Self‑hosted media hub:** Immich, a high‑performance photo and video manager, surged in GitHub stars, signaling strong community interest in private media stacks.",
-        "why": "You get fast, on‑premise media handling without third‑party cloud fees.",
+        "kicker": "AI model",
+        "headline": "DeepSeek‑V4.1‑Flash hits 7k downloads",
+        "body": "**Image‑text wizardry:** OpenUncensored’s DeepSeek‑V4.1‑Flash‑1214‑Uncensored model logged 7,677 downloads and 748 likes on Hugging Face.",
+        "why": "A ready‑to‑use multimodal model saves you time building your own pipeline.",
         "ids": [
-          "d7e9d48e24067f391c753be686e452a7733b0ed3"
+          "8901dfb1efe931a457364b1e797f3131c6236143"
         ]
       }
     ],
     "quick_hits": [
       {
-        "text": "**AI agents:** knolo‑core offers a framework for verifiable knowledge exchange without a vector DB.",
-        "id": "fd0b5ad66704937219ae28cef0bb0654231eae11"
+        "text": "**Stable kernel:** 6.18.70 reverts two ping‑breaking commits.",
+        "id": "45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82"
       },
       {
-        "text": "**3D import:** Assimp now supports over 40 formats, easing asset pipelines.",
-        "id": "efbd90eb8ceb6ea625a9b7b10ee55445f1260f1d"
+        "text": "**PancakeSlicer:** 3D‑printing slicer with web UI, Docker images for amd64/arm64.",
+        "id": "534d6a6393a8c64abac26a269cd1f6e64c271d77"
       },
       {
-        "text": "**Bluetooth trackers:** OpenHaystack lets you build custom Find My accessories.",
-        "id": "4e7167cb2ae24d3b73f9facf016f03808760d95f"
+        "text": "**Claude‑Red:** Library of offensive‑security skill definitions for Claude AI.",
+        "id": "983f23e99302862c6c2d096dc494f5ab1b1a97e4"
       },
       {
-        "text": "**Stealth browsing:** CloakBrowser passes 50+ fingerprint tests, dodging bot blocks.",
-        "id": "f538e90acf5b83f69b9f215f1ff9cca3eeb8dfd7"
+        "text": "**Shape‑shifting lens:** New camera lens mimics human eye focus mechanism.",
+        "id": "c090e0783de0aa86de2d8dd8c3c9688352793843"
       },
       {
-        "text": "**DIY 5G:** Hackaday shows a private 5G network on consumer hardware.",
-        "id": "49b2bdfc82ecd8b5d020a7a901f053363587e223"
-      },
-      {
-        "text": "**Plotter penmanship:** A neural net drives a plotter to write your name.",
-        "id": "8472f288a0b219633ca78cb931346199c65ded9a"
+        "text": "**e‑ink Pokémon:** 20,000‑card display on a single e‑ink panel.",
+        "id": "18e837bfee9a72c7c7e9d9fd45497b5b5cc3da74"
       }
     ],
     "number": {
-      "value": "35B",
-      "label": "parameter count of the Qwen4 model",
-      "id": "38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86"
+      "value": "24,000",
+      "label": "non‑merge changesets in Linux 7.4",
+      "id": "18443fd954f7c9451f8d0452a668ee50df2aa4dd"
     },
-    "sign_off": "That’s your two‑minute tech sprint. See you tomorrow",
+    "sign_off": "Enjoy the code, see you tomorrow ;)",
     "generated": "llm"
   },
   "upcoming": [
-    {
-      "id": "0275e5550b966323ea5ed6f3e967a5f2b7763449",
-      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-      "url": "https://codeforces.com/contests/2299",
-      "source": "Codeforces",
-      "starts": "2026-12-20T09:05:00+00:00",
-      "detail": "ICPC contest, 5.0h, starts Sun 20 Dec 09:05 UTC"
-    },
     {
       "id": "83875722b6fb3b622dc79f8b6c2551d9b4c4c33e",
       "title": "Codeforces Round 1142 (Div. 1)",
@@ -142,17 +130,36 @@
   ],
   "highlights": [
     {
-      "title": "Stable kernels for Saturday",
-      "url": "https://lwn.net/Articles/1115166/",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "Hacker News",
+      "section": "cs-research",
+      "published": "2026-12-20T18:22:56+00:00",
+      "points": 282,
+      "score": 4.0,
+      "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+      "summary": "3FS is a high‑performance distributed filesystem discussed on Hacker News.",
+      "detail": "The post provides a brief mention without technical specifications or release details. Interested engineers will need to follow the discussion link for architecture, performance metrics, and deployment guidance.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/b9b654369421d2af2c3217d19180bc1c5c68785dd05c12065fe5337d96897ddc/deepseek-ai/3FS",
+      "related": {}
+    },
+    {
+      "title": "Stable kernel for Sunday with one fix",
+      "url": "https://lwn.net/Articles/1115194/",
       "source": "lwn",
       "section": "embedded",
-      "published": "2026-12-19T20:00:46+00:00",
+      "published": "2026-12-20T17:40:20+00:00",
       "points": null,
-      "score": 3.0,
-      "id": "4cbe7e07ab28cee306c92b875212a83a5bb3dc13",
-      "summary": "Linux stable kernel updates 7.3.10, 6.18.69, 6.12.123, 6.6.166, and 6.1.196 were released, each containing important fixes.",
-      "detail": "These point releases address security regressions, driver regressions, and performance regressions identified since the previous stable versions. Users of long‑term support kernels are encouraged to upgrade to benefit from the patches. The updates continue the regular LTS maintenance cadence.",
-      "key_points": [],
+      "score": 4.0,
+      "id": "45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82",
+      "summary": "Linux maintainer Greg Kroah‑Hartman announced the 6.18.70 stable kernel, which reverts two commits that broke ping functionality.",
+      "detail": "The update addresses regressions introduced in earlier 6.18 point releases, restoring reliable ICMP echo requests. Users experiencing ping failures are advised to upgrade promptly to avoid network diagnostics issues.",
+      "key_points": [
+        "6.18.70"
+      ],
       "tag": "Release",
       "highlight": true,
       "image": "",
@@ -164,71 +171,65 @@
       }
     },
     {
-      "title": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "source": "GitHub trending",
-      "section": "repos",
-      "published": null,
-      "points": 122520,
-      "score": 3.0,
-      "id": "d7e9d48e24067f391c753be686e452a7733b0ed3",
-      "summary": "immich is a high‑performance self‑hosted solution for managing photos and videos, now trending on GitHub.",
-      "detail": "The repository offers fast indexing, web UI, and mobile apps, targeting users who want privacy‑preserving media storage without relying on cloud services, and it supports modern image formats and transcoding.",
-      "key_points": [],
-      "tag": "Repo",
+      "title": "The 7.4 kernel has been released",
+      "url": "https://lwn.net/Articles/1115143/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-20T21:16:49+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "18443fd954f7c9451f8d0452a668ee50df2aa4dd",
+      "summary": "Linux 7.4 kernel released, featuring a record 24,000 non‑merge changesets contributed by 3,500 developers, including 1,000 first‑time contributors.",
+      "detail": "Key new features include close_range() options, lazy preemption and proxy execution in sched‑ext, a steal‑time governor for VMs, enhanced BPF loop verification, and the TCP ROCCET congestion‑control algorithm. The release marks a significant community growth milestone.",
+      "key_points": [
+        "24,000 changesets",
+        "3,500 contributors",
+        "1,000 first‑timers"
+      ],
+      "tag": "Release",
       "highlight": true,
-      "image": "https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd",
-      "related": {}
+      "image": "",
+      "related": {
+        "title": "Five stable kernels for Monday",
+        "url": "https://lwn.net/Articles/1113853/",
+        "date": "2026-12-14",
+        "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+      }
     },
     {
-      "title": "HiveForensics-AI/knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "source": "GitHub trending",
-      "section": "repos",
-      "published": null,
-      "points": 562,
-      "score": 2.5,
-      "id": "fd0b5ad66704937219ae28cef0bb0654231eae11",
-      "summary": "knolo‑core provides an open‑framework for AI agents to exchange verifiable knowledge images without a vector database.",
-      "detail": "The system packages knowledge into portable digests that can be mounted locally via MCP, enabling deterministic, local‑first AI workflows and proof of data usage, aimed at reducing reliance on external storage.",
-      "key_points": [],
-      "tag": "Repo",
-      "highlight": true,
-      "image": "https://opengraph.githubassets.com/85f6ac717f74515bcc657a8c2c01b9056f8dc3707f3fb7f94814ad95ee05135b/HiveForensics-AI/knolo-core",
-      "related": {}
-    },
-    {
-      "title": "assimp/assimp",
-      "url": "https://github.com/assimp/assimp",
+      "title": "ZimengXiong/PancakeSlicer",
+      "url": "https://github.com/ZimengXiong/PancakeSlicer",
       "source": "GitHub trending · c++",
       "section": "repos",
       "published": null,
-      "points": 13399,
-      "score": 2.5,
-      "id": "efbd90eb8ceb6ea625a9b7b10ee55445f1260f1d",
-      "summary": "Assimp is the official Open‑Asset‑Importer‑Library, supporting import of over 40 3D file formats into a unified data structure.",
-      "detail": "The C++ library is widely used in graphics pipelines to simplify asset handling, offering conversion, post‑processing, and scene graph generation for developers across game and visualization projects.",
-      "key_points": [],
+      "points": 1245,
+      "score": 3.0,
+      "id": "534d6a6393a8c64abac26a269cd1f6e64c271d77",
+      "summary": "PancakeSlicer is a self‑hosted 3D‑printing slicer with a web UI, built on OrcaSlicer and supporting non‑planar slicing.",
+      "detail": "The project offers both containerized deployment for amd64 and arm64 architectures and a desktop version, targeting makers who need advanced slicing features without proprietary software. It is listed among GitHub trending C++ repositories.",
+      "key_points": [
+        "Docker amd64/arm64"
+      ],
       "tag": "Repo",
       "highlight": true,
-      "image": "https://repository-images.githubusercontent.com/648332/68d2de00-8a2e-11ea-88d3-9522b54e0897",
+      "image": "https://opengraph.githubassets.com/583803634490bd13dcb4265cc30e98100a09578edf76612b21a12a9b79f6c89c/ZimengXiong/PancakeSlicer",
       "related": {}
     },
     {
-      "title": "seemoo-lab/openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
       "source": "GitHub trending",
       "section": "repos",
       "published": null,
-      "points": 15083,
+      "points": 13179,
       "score": 2.5,
-      "id": "4e7167cb2ae24d3b73f9facf016f03808760d95f",
-      "summary": "OpenHaystack lets users create custom Bluetooth trackers that integrate with Apple's Find My network.",
-      "detail": "The framework provides tools to generate device identifiers and broadcast signals compatible with Apple's crowd‑sourced location service, enabling DIY alternatives to commercial AirTags.",
+      "id": "983f23e99302862c6c2d096dc494f5ab1b1a97e4",
+      "summary": "Claude‑Red is a curated library of offensive‑security skill definitions for the Claude AI system.",
+      "detail": "Each skill is provided as a structured SKILL.md file that guides Claude through specific attack techniques, ranging from SQL injection to exploit development. The repository aims to standardize prompt engineering for security testing.",
       "key_points": [],
       "tag": "Repo",
       "highlight": true,
-      "image": "https://opengraph.githubassets.com/8253ce42a53368ebcb322cf52c8c8469fe39babceece9dc26eb4fbf0358e484a/seemoo-lab/openhaystack",
+      "image": "https://opengraph.githubassets.com/3671eb28c5fdc83513d6f40244586cf85168c5fe1137ab7a8b941d132cadef63/SnailSploit/Claude-Red",
       "related": {}
     }
   ],
@@ -239,43 +240,43 @@
       "tier": 1,
       "items": [
         {
-          "title": "Model: banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-          "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "title": "Model: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
           "source": "HF trending",
           "section": "ai-ml",
-          "published": "2026-12-08T09:53:44.000Z",
-          "points": 547,
+          "published": "2026-12-14T12:56:12.000Z",
+          "points": 748,
           "score": 1.5,
-          "id": "38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86",
-          "summary": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled is a 35‑billion‑parameter GGUF model with 468,812 downloads and 547 likes on Hugging Face.",
-          "detail": "The model is optimized for coding tasks and distributed as a GGUF file for efficient inference on consumer GPUs. It builds on the Qwen4 architecture and includes an A3B fine‑tuning stage. The popularity metrics indicate strong community interest despite its large size.",
+          "id": "8901dfb1efe931a457364b1e797f3131c6236143",
+          "summary": "OpenUncensored released the DeepSeek-V4.1-Flash-1214-Uncensored model for image‑text‑to‑text tasks, accumulating 7,677 downloads and 748 likes on Hugging Face.",
+          "detail": "The model targets multimodal generation, converting images and accompanying text into textual output. It joins the growing catalog of uncensored large language models, offering a flash‑optimized variant for faster inference on compatible hardware.",
           "key_points": [
-            "468,812 downloads",
-            "547 likes"
+            "7,677 downloads",
+            "748 likes"
           ],
           "tag": "Release",
           "highlight": false,
-          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF.png",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored.png",
           "related": {}
         },
         {
-          "title": "Model: unsloth/Muse-Glimmer-1.5-30B-GGUF",
-          "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "title": "Model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
           "source": "HF trending",
           "section": "ai-ml",
-          "published": "2026-12-18T22:10:22.000Z",
-          "points": 377,
+          "published": "2026-12-18T05:31:50.000Z",
+          "points": 544,
           "score": 1.5,
-          "id": "d6529b5c367aed6a9fd5c5ee7b0504321c278dfc",
-          "summary": "unsloth/Muse-Glimmer-1.5-30B-GGUF is a 30‑billion‑parameter image‑to‑text model with 134,024 downloads and 377 likes on Hugging Face.",
-          "detail": "This GGUF model targets multimodal generation, converting images into textual descriptions. It uses the Muse‑Glimmer architecture, a variant of the Muse family tuned for higher fidelity. The download count shows growing adoption for lightweight multimodal pipelines.",
+          "id": "034013e7bb1d1d1a80ff434ddae47ed39802a803",
+          "summary": "Nvidia's Nemotron‑Labs released the Cascade‑3‑30B‑A3B text‑generation model, recorded 4,868 downloads and 544 likes on Hugging Face.",
+          "detail": "The 30‑billion‑parameter model is part of Nvidia's Cascade series, designed for high‑quality text generation across diverse domains. It is available under Nvidia's standard model licensing, enabling both research and commercial use.",
           "key_points": [
-            "134,024 downloads",
-            "377 likes"
+            "4,868 downloads",
+            "544 likes"
           ],
           "tag": "Release",
           "highlight": false,
-          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/Muse-Glimmer-1.5-30B-GGUF.png",
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png",
           "related": {}
         }
       ]
@@ -286,17 +287,19 @@
       "tier": 2,
       "items": [
         {
-          "title": "Stable kernels for Saturday",
-          "url": "https://lwn.net/Articles/1115166/",
+          "title": "Stable kernel for Sunday with one fix",
+          "url": "https://lwn.net/Articles/1115194/",
           "source": "lwn",
           "section": "embedded",
-          "published": "2026-12-19T20:00:46+00:00",
+          "published": "2026-12-20T17:40:20+00:00",
           "points": null,
-          "score": 3.0,
-          "id": "4cbe7e07ab28cee306c92b875212a83a5bb3dc13",
-          "summary": "Linux stable kernel updates 7.3.10, 6.18.69, 6.12.123, 6.6.166, and 6.1.196 were released, each containing important fixes.",
-          "detail": "These point releases address security regressions, driver regressions, and performance regressions identified since the previous stable versions. Users of long‑term support kernels are encouraged to upgrade to benefit from the patches. The updates continue the regular LTS maintenance cadence.",
-          "key_points": [],
+          "score": 4.0,
+          "id": "45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82",
+          "summary": "Linux maintainer Greg Kroah‑Hartman announced the 6.18.70 stable kernel, which reverts two commits that broke ping functionality.",
+          "detail": "The update addresses regressions introduced in earlier 6.18 point releases, restoring reliable ICMP echo requests. Users experiencing ping failures are advised to upgrade promptly to avoid network diagnostics issues.",
+          "key_points": [
+            "6.18.70"
+          ],
           "tag": "Release",
           "highlight": true,
           "image": "",
@@ -308,88 +311,125 @@
           }
         },
         {
-          "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
-          "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+          "title": "The 7.4 kernel has been released",
+          "url": "https://lwn.net/Articles/1115143/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-20T21:16:49+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "18443fd954f7c9451f8d0452a668ee50df2aa4dd",
+          "summary": "Linux 7.4 kernel released, featuring a record 24,000 non‑merge changesets contributed by 3,500 developers, including 1,000 first‑time contributors.",
+          "detail": "Key new features include close_range() options, lazy preemption and proxy execution in sched‑ext, a steal‑time governor for VMs, enhanced BPF loop verification, and the TCP ROCCET congestion‑control algorithm. The release marks a significant community growth milestone.",
+          "key_points": [
+            "24,000 changesets",
+            "3,500 contributors",
+            "1,000 first‑timers"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Five stable kernels for Monday",
+            "url": "https://lwn.net/Articles/1113853/",
+            "date": "2026-12-14",
+            "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+          }
+        },
+        {
+          "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+          "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
           "source": "hackaday",
           "section": "embedded",
-          "published": "2026-12-20T00:00:30+00:00",
+          "published": "2026-12-20T18:00:11+00:00",
           "points": null,
           "score": 1.5,
-          "id": "49b2bdfc82ecd8b5d020a7a901f053363587e223",
-          "summary": "Hackaday article describes building a private, self‑hosted 5G network using consumer‑grade hardware.",
-          "detail": "The guide walks through assembling a 5G core, radio units, and SIM provisioning on off‑the‑shelf PCs and SDRs. It emphasizes open‑source software stacks and low‑cost components, making experimental cellular research accessible. Security and regulatory compliance are highlighted as key considerations.",
-          "key_points": [],
+          "id": "893f1851f049e1792ab7d12893934f1ddf1b23ea",
+          "summary": "A 6000‑line C program implements a functional web browser from scratch.",
+          "detail": "The project demonstrates that a minimal codebase can handle core browser tasks such as HTTP fetching, HTML parsing, and basic rendering, offering a compact reference for low‑resource environments and educational purposes.",
+          "key_points": [
+            "6000 lines of C"
+          ],
           "tag": "News",
           "highlight": false,
-          "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg",
           "related": {}
         },
         {
-          "title": "Making an Electron Source for your DIY Electron Microscope",
-          "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+          "title": "Camera Lens Changes Shape to Adjust Focus",
+          "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
           "source": "hackaday",
           "section": "embedded",
-          "published": "2026-12-19T15:00:41+00:00",
+          "published": "2026-12-20T21:00:56+00:00",
           "points": null,
           "score": 1.5,
-          "id": "ba46d7490930809d313e026e018585f46196d3a9",
-          "summary": "Hackaday piece explains how to construct an electron source for a DIY electron microscope.",
-          "detail": "The tutorial covers vacuum chamber preparation, cathode selection, and basic electron optics needed for imaging. It shows that a functional microscope can be assembled with inexpensive parts and modest tooling. The article also discusses safety precautions when handling high voltages.",
+          "id": "c090e0783de0aa86de2d8dd8c3c9688352793843",
+          "summary": "A new camera lens design changes shape to adjust focus, emulating the human eye's two‑lens system.",
+          "detail": "The adaptive lens reduces the need for multiple precision elements, potentially simplifying optical assemblies and lowering manufacturing costs while maintaining image quality across varying focal distances.",
           "key_points": [],
-          "tag": "News",
+          "tag": "Research",
           "highlight": false,
-          "image": "https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
           "related": {}
         },
         {
-          "title": "Neural Net Gives Plotter Personalized Penmanship",
-          "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+          "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+          "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
           "source": "hackaday",
           "section": "embedded",
-          "published": "2026-12-19T21:00:09+00:00",
+          "published": "2026-12-20T15:00:26+00:00",
           "points": null,
           "score": 1.5,
-          "id": "8472f288a0b219633ca78cb931346199c65ded9a",
-          "summary": "Hackaday story details a neural‑net‑controlled plotter named Dactus that generates personalized handwriting.",
-          "detail": "The system trains a lightweight neural network on a user's pen strokes and drives a 2‑axis plotter to reproduce the style. It demonstrates real‑time adaptation and can be used for custom signatures or artistic lettering. The project showcases the blend of AI with classic CNC hardware.",
-          "key_points": [],
+          "id": "18e837bfee9a72c7c7e9d9fd45497b5b5cc3da74",
+          "summary": "Zeroshot created an electronic Pokémon card that uses an e‑ink display to represent any of the 20,000 cards in the trading card game.",
+          "detail": "The device mimics the look of a physical card while allowing dynamic content changes via the e‑ink screen. It aims to reduce the cost and space needed to collect the full set. The project is presented on Hackaday with a focus on the display technology.",
+          "key_points": [
+            "20,000 cards"
+          ],
           "tag": "News",
           "highlight": false,
-          "image": "https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg",
           "related": {}
         },
         {
-          "title": "Reviving the N-Gage Online Experience",
-          "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+          "title": "Hackaday Links: December 20, 2026",
+          "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/",
           "source": "hackaday",
           "section": "embedded",
-          "published": "2026-12-20T06:00:33+00:00",
+          "published": "2026-12-21T00:00:00+00:00",
           "points": null,
           "score": 1.5,
-          "id": "c6682e50ca3369264fa0c8e840c13141cca83fb7",
-          "summary": "Hackaday revisits Sega's N‑Gage online service, recalling its two‑decade history as a technology‑focused console competitor.",
-          "detail": "The piece reflects on how Sega emphasized hardware capabilities to differentiate its consoles, and it examines the legacy of the N‑Gage's online features within the broader console market.",
+          "id": "9c0b764686eb9e35b51983268a663e91ffd2e227",
+          "summary": "Black & Decker announced a product recall in the December 20, 2026 Hackaday Links roundup.",
+          "detail": "The recall is highlighted as a significant safety notice, though the specific models or reasons are not detailed in the brief excerpt. Readers are directed to the full article for the complete recall information.",
           "key_points": [],
           "tag": "News",
           "highlight": false,
-          "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg",
+          "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
           "related": {}
-        },
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
         {
-          "title": "Useless Box Finds Its Purpose as Xmas Decor",
-          "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/",
-          "source": "hackaday",
-          "section": "embedded",
-          "published": "2026-12-20T03:00:33+00:00",
-          "points": null,
-          "score": 1.5,
-          "id": "993715ec8fe7aae0f49adb3bbc9f11818c5c7f62",
-          "summary": "A useless box has been repurposed as a decorative Christmas item, adding seasonal flair to the classic hobby project.",
-          "detail": "The article describes how makers integrate festive lighting and ornaments into the box's design, turning the novelty switch mechanism into a holiday centerpiece while preserving its original surprise function.",
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-20T18:22:56+00:00",
+          "points": 282,
+          "score": 4.0,
+          "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+          "summary": "3FS is a high‑performance distributed filesystem discussed on Hacker News.",
+          "detail": "The post provides a brief mention without technical specifications or release details. Interested engineers will need to follow the discussion link for architecture, performance metrics, and deployment guidance.",
           "key_points": [],
-          "tag": "News",
-          "highlight": false,
-          "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png",
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/b9b654369421d2af2c3217d19180bc1c5c68785dd05c12065fe5337d96897ddc/deepseek-ai/3FS",
           "related": {}
         }
       ]
@@ -400,107 +440,107 @@
       "tier": 5,
       "items": [
         {
-          "title": "immich-app/immich",
-          "url": "https://github.com/immich-app/immich",
-          "source": "GitHub trending",
-          "section": "repos",
-          "published": null,
-          "points": 122520,
-          "score": 3.0,
-          "id": "d7e9d48e24067f391c753be686e452a7733b0ed3",
-          "summary": "immich is a high‑performance self‑hosted solution for managing photos and videos, now trending on GitHub.",
-          "detail": "The repository offers fast indexing, web UI, and mobile apps, targeting users who want privacy‑preserving media storage without relying on cloud services, and it supports modern image formats and transcoding.",
-          "key_points": [],
-          "tag": "Repo",
-          "highlight": true,
-          "image": "https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd",
-          "related": {}
-        },
-        {
-          "title": "HiveForensics-AI/knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "GitHub trending",
-          "section": "repos",
-          "published": null,
-          "points": 562,
-          "score": 2.5,
-          "id": "fd0b5ad66704937219ae28cef0bb0654231eae11",
-          "summary": "knolo‑core provides an open‑framework for AI agents to exchange verifiable knowledge images without a vector database.",
-          "detail": "The system packages knowledge into portable digests that can be mounted locally via MCP, enabling deterministic, local‑first AI workflows and proof of data usage, aimed at reducing reliance on external storage.",
-          "key_points": [],
-          "tag": "Repo",
-          "highlight": true,
-          "image": "https://opengraph.githubassets.com/85f6ac717f74515bcc657a8c2c01b9056f8dc3707f3fb7f94814ad95ee05135b/HiveForensics-AI/knolo-core",
-          "related": {}
-        },
-        {
-          "title": "assimp/assimp",
-          "url": "https://github.com/assimp/assimp",
+          "title": "ZimengXiong/PancakeSlicer",
+          "url": "https://github.com/ZimengXiong/PancakeSlicer",
           "source": "GitHub trending · c++",
           "section": "repos",
           "published": null,
-          "points": 13399,
-          "score": 2.5,
-          "id": "efbd90eb8ceb6ea625a9b7b10ee55445f1260f1d",
-          "summary": "Assimp is the official Open‑Asset‑Importer‑Library, supporting import of over 40 3D file formats into a unified data structure.",
-          "detail": "The C++ library is widely used in graphics pipelines to simplify asset handling, offering conversion, post‑processing, and scene graph generation for developers across game and visualization projects.",
-          "key_points": [],
+          "points": 1245,
+          "score": 3.0,
+          "id": "534d6a6393a8c64abac26a269cd1f6e64c271d77",
+          "summary": "PancakeSlicer is a self‑hosted 3D‑printing slicer with a web UI, built on OrcaSlicer and supporting non‑planar slicing.",
+          "detail": "The project offers both containerized deployment for amd64 and arm64 architectures and a desktop version, targeting makers who need advanced slicing features without proprietary software. It is listed among GitHub trending C++ repositories.",
+          "key_points": [
+            "Docker amd64/arm64"
+          ],
           "tag": "Repo",
           "highlight": true,
-          "image": "https://repository-images.githubusercontent.com/648332/68d2de00-8a2e-11ea-88d3-9522b54e0897",
+          "image": "https://opengraph.githubassets.com/583803634490bd13dcb4265cc30e98100a09578edf76612b21a12a9b79f6c89c/ZimengXiong/PancakeSlicer",
           "related": {}
         },
         {
-          "title": "seemoo-lab/openhaystack",
-          "url": "https://github.com/seemoo-lab/openhaystack",
+          "title": "SnailSploit/Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
           "source": "GitHub trending",
           "section": "repos",
           "published": null,
-          "points": 15083,
+          "points": 13179,
           "score": 2.5,
-          "id": "4e7167cb2ae24d3b73f9facf016f03808760d95f",
-          "summary": "OpenHaystack lets users create custom Bluetooth trackers that integrate with Apple's Find My network.",
-          "detail": "The framework provides tools to generate device identifiers and broadcast signals compatible with Apple's crowd‑sourced location service, enabling DIY alternatives to commercial AirTags.",
+          "id": "983f23e99302862c6c2d096dc494f5ab1b1a97e4",
+          "summary": "Claude‑Red is a curated library of offensive‑security skill definitions for the Claude AI system.",
+          "detail": "Each skill is provided as a structured SKILL.md file that guides Claude through specific attack techniques, ranging from SQL injection to exploit development. The repository aims to standardize prompt engineering for security testing.",
           "key_points": [],
           "tag": "Repo",
           "highlight": true,
-          "image": "https://opengraph.githubassets.com/8253ce42a53368ebcb322cf52c8c8469fe39babceece9dc26eb4fbf0358e484a/seemoo-lab/openhaystack",
+          "image": "https://opengraph.githubassets.com/3671eb28c5fdc83513d6f40244586cf85168c5fe1137ab7a8b941d132cadef63/SnailSploit/Claude-Red",
           "related": {}
         },
         {
-          "title": "Anil-matcha/open-skydive",
-          "url": "https://github.com/Anil-matcha/open-skydive",
+          "title": "livekit/agents",
+          "url": "https://github.com/livekit/agents",
           "source": "GitHub trending · python",
           "section": "repos",
           "published": null,
-          "points": 4318,
-          "score": 2.0,
-          "id": "d6a5521c79aa793bd47466d4b2868b9c8549d693",
-          "summary": "Open-source voice-and-screen agent for macOS that executes commands spoken to it.",
-          "detail": "The project provides a Python-based interface that captures voice input and translates it into screen actions on a Mac. It aims to streamline hands‑free interaction, integrating with macOS accessibility features. No additional metrics or licensing details are provided.",
+          "points": 15932,
+          "score": 2.5,
+          "id": "1a00e618dace750694dadaa4fc2150af03210bb3",
+          "summary": "A framework for building realtime voice AI agents 🤖🎙️📹",
+          "detail": "A framework for building realtime voice AI agents 🤖🎙️📹",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/bb43df063b1a382f4c838f85b70dccede7a283954026e15171273b95100d4f00/livekit/agents",
+          "related": {}
+        },
+        {
+          "title": "mistralai/mistral-vibe",
+          "url": "https://github.com/mistralai/mistral-vibe",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 5691,
+          "score": 2.5,
+          "id": "b7a2210dc63e0c47f2187127394704f53d82d6ac",
+          "summary": "Mistral released a minimal command‑line interface coding agent named mistral‑vibe.",
+          "detail": "The tool provides a lightweight environment for writing and executing code snippets directly from the terminal, targeting developers who need quick prototyping without heavyweight IDEs.",
           "key_points": [],
           "tag": "Repo",
           "highlight": false,
-          "image": "https://repository-images.githubusercontent.com/716944423/31b39fbe-8580-4854-ba63-0ec7a4a3a1e8",
+          "image": "https://avatars.githubusercontent.com/u/132372032?s=400&v=4",
           "related": {}
         },
         {
-          "title": "CloakHQ/CloakBrowser",
-          "url": "https://github.com/CloakHQ/CloakBrowser",
+          "title": "pytest-dev/pytest",
+          "url": "https://github.com/pytest-dev/pytest",
           "source": "GitHub trending · python",
           "section": "repos",
           "published": null,
-          "points": 36218,
-          "score": 2.0,
-          "id": "f538e90acf5b83f69b9f215f1ff9cca3eeb8dfd7",
-          "summary": "Stealth Chromium browser that evades bot detection, passing over 50 fingerprint tests as a Playwright drop‑in.",
-          "detail": "CloakBrowser modifies Chromium at the source level to mask typical automation fingerprints, allowing it to be used as a direct replacement for Playwright in testing pipelines. It targets environments where bot detection blocks standard headless browsers, but no performance or licensing specifics are disclosed.",
-          "key_points": [
-            "50+ tests passed"
-          ],
+          "points": 14964,
+          "score": 2.5,
+          "id": "3fac066aaba6696bb0752e55e0e8859b27ba8259",
+          "summary": "The pytest framework offers a simple API for small tests while scaling to complex functional testing.",
+          "detail": "Its fixture system and rich plugin ecosystem let engineers organize test suites, parametrize inputs, and integrate with CI pipelines, making it a common choice for Python projects of any size.",
+          "key_points": [],
           "tag": "Repo",
           "highlight": false,
-          "image": "https://opengraph.githubassets.com/de36c4f29083a67d9a546de89339c046fe32b17729d94f79ef7d43b3207d63f8/CloakHQ/CloakBrowser",
+          "image": "https://opengraph.githubassets.com/36b9464ddfc8a3e1d7c98e6db361f63458398dd530f7a815d17a05185a026c32/pytest-dev/pytest",
+          "related": {}
+        },
+        {
+          "title": "ARMSX2/ARMSX3",
+          "url": "https://github.com/ARMSX2/ARMSX3",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 1267,
+          "score": 2.0,
+          "id": "87476cc8599cee5d271a287d6554e7b87d928636",
+          "summary": "ARMSX3 is an Android port of the RPCS3 PlayStation 3 emulator for ARM64 devices.",
+          "detail": "Developed by a founder of ARMSX2, the project adapts the emulator to run on modern smartphones and tablets, extending console emulation to mobile hardware.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1325238447/30e3780f-bace-4aff-8540-03414d824ae0",
           "related": {}
         }
       ]

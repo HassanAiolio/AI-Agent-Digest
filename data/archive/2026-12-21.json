@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:24:19+00:00",
+  "stats": {
+    "fetched": 121,
+    "new_after_dedupe": 77,
+    "published": 15,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 19,
+      "supported": 19,
+      "dropped": 0,
+      "unverifiable": 0,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Linux dropped a massive release while a new filesystem stole the spotlight.",
+    "stories": [
+      {
+        "kicker": "Kernel",
+        "headline": "Linux 7.4 ships with record contributions",
+        "body": "**Record influx of code:** Linux 7.4 arrives with 24,000 non‑merge changesets from 3,500 developers, including 1,000 first‑timers.",
+        "why": "More eyes on the kernel mean faster bug fixes and new features for you.",
+        "ids": [
+          "18443fd954f7c9451f8d0452a668ee50df2aa4dd"
+        ]
+      },
+      {
+        "kicker": "Distributed FS",
+        "headline": "3FS promises high‑speed distributed storage",
+        "body": "**Speedy file sharing:** 3FS, a high‑performance distributed filesystem, is drawing attention on Hacker News.",
+        "why": "If you need scalable storage, 3FS could cut latency in your pipelines.",
+        "ids": [
+          "dc955f0de454f473c20567f84c48c43ed37dbc40"
+        ]
+      },
+      {
+        "kicker": "AI model",
+        "headline": "DeepSeek‑V4.1‑Flash hits 7k downloads",
+        "body": "**Image‑text wizardry:** OpenUncensored’s DeepSeek‑V4.1‑Flash‑1214‑Uncensored model logged 7,677 downloads and 748 likes on Hugging Face.",
+        "why": "A ready‑to‑use multimodal model saves you time building your own pipeline.",
+        "ids": [
+          "8901dfb1efe931a457364b1e797f3131c6236143"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Stable kernel:** 6.18.70 reverts two ping‑breaking commits.",
+        "id": "45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82"
+      },
+      {
+        "text": "**PancakeSlicer:** 3D‑printing slicer with web UI, Docker images for amd64/arm64.",
+        "id": "534d6a6393a8c64abac26a269cd1f6e64c271d77"
+      },
+      {
+        "text": "**Claude‑Red:** Library of offensive‑security skill definitions for Claude AI.",
+        "id": "983f23e99302862c6c2d096dc494f5ab1b1a97e4"
+      },
+      {
+        "text": "**Shape‑shifting lens:** New camera lens mimics human eye focus mechanism.",
+        "id": "c090e0783de0aa86de2d8dd8c3c9688352793843"
+      },
+      {
+        "text": "**e‑ink Pokémon:** 20,000‑card display on a single e‑ink panel.",
+        "id": "18e837bfee9a72c7c7e9d9fd45497b5b5cc3da74"
+      }
+    ],
+    "number": {
+      "value": "24,000",
+      "label": "non‑merge changesets in Linux 7.4",
+      "id": "18443fd954f7c9451f8d0452a668ee50df2aa4dd"
+    },
+    "sign_off": "Enjoy the code, see you tomorrow ;)",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "83875722b6fb3b622dc79f8b6c2551d9b4c4c33e",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "url": "https://codeforces.com/contests/2302",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "7c30f50fac4ef162d530c1364dba03e0f23b7fba",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "url": "https://codeforces.com/contests/2303",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "a6c94363d96c6c07715ca2736a62db914ff9fc55",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2304",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    },
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "Hacker News",
+      "section": "cs-research",
+      "published": "2026-12-20T18:22:56+00:00",
+      "points": 282,
+      "score": 4.0,
+      "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+      "summary": "3FS is a high‑performance distributed filesystem discussed on Hacker News.",
+      "detail": "The post provides a brief mention without technical specifications or release details. Interested engineers will need to follow the discussion link for architecture, performance metrics, and deployment guidance.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/b9b654369421d2af2c3217d19180bc1c5c68785dd05c12065fe5337d96897ddc/deepseek-ai/3FS",
+      "related": {}
+    },
+    {
+      "title": "Stable kernel for Sunday with one fix",
+      "url": "https://lwn.net/Articles/1115194/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-20T17:40:20+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82",
+      "summary": "Linux maintainer Greg Kroah‑Hartman announced the 6.18.70 stable kernel, which reverts two commits that broke ping functionality.",
+      "detail": "The update addresses regressions introduced in earlier 6.18 point releases, restoring reliable ICMP echo requests. Users experiencing ping failures are advised to upgrade promptly to avoid network diagnostics issues.",
+      "key_points": [
+        "6.18.70"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Five stable kernels for Monday",
+        "url": "https://lwn.net/Articles/1113853/",
+        "date": "2026-12-14",
+        "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+      }
+    },
+    {
+      "title": "The 7.4 kernel has been released",
+      "url": "https://lwn.net/Articles/1115143/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-20T21:16:49+00:00",
+      "points": null,
+      "score": 4.0,
+      "id": "18443fd954f7c9451f8d0452a668ee50df2aa4dd",
+      "summary": "Linux 7.4 kernel released, featuring a record 24,000 non‑merge changesets contributed by 3,500 developers, including 1,000 first‑time contributors.",
+      "detail": "Key new features include close_range() options, lazy preemption and proxy execution in sched‑ext, a steal‑time governor for VMs, enhanced BPF loop verification, and the TCP ROCCET congestion‑control algorithm. The release marks a significant community growth milestone.",
+      "key_points": [
+        "24,000 changesets",
+        "3,500 contributors",
+        "1,000 first‑timers"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Five stable kernels for Monday",
+        "url": "https://lwn.net/Articles/1113853/",
+        "date": "2026-12-14",
+        "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+      }
+    },
+    {
+      "title": "ZimengXiong/PancakeSlicer",
+      "url": "https://github.com/ZimengXiong/PancakeSlicer",
+      "source": "GitHub trending · c++",
+      "section": "repos",
+      "published": null,
+      "points": 1245,
+      "score": 3.0,
+      "id": "534d6a6393a8c64abac26a269cd1f6e64c271d77",
+      "summary": "PancakeSlicer is a self‑hosted 3D‑printing slicer with a web UI, built on OrcaSlicer and supporting non‑planar slicing.",
+      "detail": "The project offers both containerized deployment for amd64 and arm64 architectures and a desktop version, targeting makers who need advanced slicing features without proprietary software. It is listed among GitHub trending C++ repositories.",
+      "key_points": [
+        "Docker amd64/arm64"
+      ],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/583803634490bd13dcb4265cc30e98100a09578edf76612b21a12a9b79f6c89c/ZimengXiong/PancakeSlicer",
+      "related": {}
+    },
+    {
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 13179,
+      "score": 2.5,
+      "id": "983f23e99302862c6c2d096dc494f5ab1b1a97e4",
+      "summary": "Claude‑Red is a curated library of offensive‑security skill definitions for the Claude AI system.",
+      "detail": "Each skill is provided as a structured SKILL.md file that guides Claude through specific attack techniques, ranging from SQL injection to exploit development. The repository aims to standardize prompt engineering for security testing.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/3671eb28c5fdc83513d6f40244586cf85168c5fe1137ab7a8b941d132cadef63/SnailSploit/Claude-Red",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Model: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-14T12:56:12.000Z",
+          "points": 748,
+          "score": 1.5,
+          "id": "8901dfb1efe931a457364b1e797f3131c6236143",
+          "summary": "OpenUncensored released the DeepSeek-V4.1-Flash-1214-Uncensored model for image‑text‑to‑text tasks, accumulating 7,677 downloads and 748 likes on Hugging Face.",
+          "detail": "The model targets multimodal generation, converting images and accompanying text into textual output. It joins the growing catalog of uncensored large language models, offering a flash‑optimized variant for faster inference on compatible hardware.",
+          "key_points": [
+            "7,677 downloads",
+            "748 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored.png",
+          "related": {}
+        },
+        {
+          "title": "Model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-18T05:31:50.000Z",
+          "points": 544,
+          "score": 1.5,
+          "id": "034013e7bb1d1d1a80ff434ddae47ed39802a803",
+          "summary": "Nvidia's Nemotron‑Labs released the Cascade‑3‑30B‑A3B text‑generation model, recorded 4,868 downloads and 544 likes on Hugging Face.",
+          "detail": "The 30‑billion‑parameter model is part of Nvidia's Cascade series, designed for high‑quality text generation across diverse domains. It is available under Nvidia's standard model licensing, enabling both research and commercial use.",
+          "key_points": [
+            "4,868 downloads",
+            "544 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Stable kernel for Sunday with one fix",
+          "url": "https://lwn.net/Articles/1115194/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-20T17:40:20+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82",
+          "summary": "Linux maintainer Greg Kroah‑Hartman announced the 6.18.70 stable kernel, which reverts two commits that broke ping functionality.",
+          "detail": "The update addresses regressions introduced in earlier 6.18 point releases, restoring reliable ICMP echo requests. Users experiencing ping failures are advised to upgrade promptly to avoid network diagnostics issues.",
+          "key_points": [
+            "6.18.70"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Five stable kernels for Monday",
+            "url": "https://lwn.net/Articles/1113853/",
+            "date": "2026-12-14",
+            "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+          }
+        },
+        {
+          "title": "The 7.4 kernel has been released",
+          "url": "https://lwn.net/Articles/1115143/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-20T21:16:49+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "18443fd954f7c9451f8d0452a668ee50df2aa4dd",
+          "summary": "Linux 7.4 kernel released, featuring a record 24,000 non‑merge changesets contributed by 3,500 developers, including 1,000 first‑time contributors.",
+          "detail": "Key new features include close_range() options, lazy preemption and proxy execution in sched‑ext, a steal‑time governor for VMs, enhanced BPF loop verification, and the TCP ROCCET congestion‑control algorithm. The release marks a significant community growth milestone.",
+          "key_points": [
+            "24,000 changesets",
+            "3,500 contributors",
+            "1,000 first‑timers"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Five stable kernels for Monday",
+            "url": "https://lwn.net/Articles/1113853/",
+            "date": "2026-12-14",
+            "id": "d8526be2e8c1128ad91b1c21a4bd4367e6727fc0"
+          }
+        },
+        {
+          "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+          "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-20T18:00:11+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "893f1851f049e1792ab7d12893934f1ddf1b23ea",
+          "summary": "A 6000‑line C program implements a functional web browser from scratch.",
+          "detail": "The project demonstrates that a minimal codebase can handle core browser tasks such as HTTP fetching, HTML parsing, and basic rendering, offering a compact reference for low‑resource environments and educational purposes.",
+          "key_points": [
+            "6000 lines of C"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Camera Lens Changes Shape to Adjust Focus",
+          "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-20T21:00:56+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "c090e0783de0aa86de2d8dd8c3c9688352793843",
+          "summary": "A new camera lens design changes shape to adjust focus, emulating the human eye's two‑lens system.",
+          "detail": "The adaptive lens reduces the need for multiple precision elements, potentially simplifying optical assemblies and lowering manufacturing costs while maintaining image quality across varying focal distances.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
+          "related": {}
+        },
+        {
+          "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+          "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-20T15:00:26+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "18e837bfee9a72c7c7e9d9fd45497b5b5cc3da74",
+          "summary": "Zeroshot created an electronic Pokémon card that uses an e‑ink display to represent any of the 20,000 cards in the trading card game.",
+          "detail": "The device mimics the look of a physical card while allowing dynamic content changes via the e‑ink screen. It aims to reduce the cost and space needed to collect the full set. The project is presented on Hackaday with a focus on the display technology.",
+          "key_points": [
+            "20,000 cards"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg",
+          "related": {}
+        },
+        {
+          "title": "Hackaday Links: December 20, 2026",
+          "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-21T00:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "9c0b764686eb9e35b51983268a663e91ffd2e227",
+          "summary": "Black & Decker announced a product recall in the December 20, 2026 Hackaday Links roundup.",
+          "detail": "The recall is highlighted as a significant safety notice, though the specific models or reasons are not detailed in the brief excerpt. Readers are directed to the full article for the complete recall information.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-20T18:22:56+00:00",
+          "points": 282,
+          "score": 4.0,
+          "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+          "summary": "3FS is a high‑performance distributed filesystem discussed on Hacker News.",
+          "detail": "The post provides a brief mention without technical specifications or release details. Interested engineers will need to follow the discussion link for architecture, performance metrics, and deployment guidance.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/b9b654369421d2af2c3217d19180bc1c5c68785dd05c12065fe5337d96897ddc/deepseek-ai/3FS",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "ZimengXiong/PancakeSlicer",
+          "url": "https://github.com/ZimengXiong/PancakeSlicer",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 1245,
+          "score": 3.0,
+          "id": "534d6a6393a8c64abac26a269cd1f6e64c271d77",
+          "summary": "PancakeSlicer is a self‑hosted 3D‑printing slicer with a web UI, built on OrcaSlicer and supporting non‑planar slicing.",
+          "detail": "The project offers both containerized deployment for amd64 and arm64 architectures and a desktop version, targeting makers who need advanced slicing features without proprietary software. It is listed among GitHub trending C++ repositories.",
+          "key_points": [
+            "Docker amd64/arm64"
+          ],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/583803634490bd13dcb4265cc30e98100a09578edf76612b21a12a9b79f6c89c/ZimengXiong/PancakeSlicer",
+          "related": {}
+        },
+        {
+          "title": "SnailSploit/Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 13179,
+          "score": 2.5,
+          "id": "983f23e99302862c6c2d096dc494f5ab1b1a97e4",
+          "summary": "Claude‑Red is a curated library of offensive‑security skill definitions for the Claude AI system.",
+          "detail": "Each skill is provided as a structured SKILL.md file that guides Claude through specific attack techniques, ranging from SQL injection to exploit development. The repository aims to standardize prompt engineering for security testing.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/3671eb28c5fdc83513d6f40244586cf85168c5fe1137ab7a8b941d132cadef63/SnailSploit/Claude-Red",
+          "related": {}
+        },
+        {
+          "title": "livekit/agents",
+          "url": "https://github.com/livekit/agents",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 15932,
+          "score": 2.5,
+          "id": "1a00e618dace750694dadaa4fc2150af03210bb3",
+          "summary": "A framework for building realtime voice AI agents 🤖🎙️📹",
+          "detail": "A framework for building realtime voice AI agents 🤖🎙️📹",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/bb43df063b1a382f4c838f85b70dccede7a283954026e15171273b95100d4f00/livekit/agents",
+          "related": {}
+        },
+        {
+          "title": "mistralai/mistral-vibe",
+          "url": "https://github.com/mistralai/mistral-vibe",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 5691,
+          "score": 2.5,
+          "id": "b7a2210dc63e0c47f2187127394704f53d82d6ac",
+          "summary": "Mistral released a minimal command‑line interface coding agent named mistral‑vibe.",
+          "detail": "The tool provides a lightweight environment for writing and executing code snippets directly from the terminal, targeting developers who need quick prototyping without heavyweight IDEs.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://avatars.githubusercontent.com/u/132372032?s=400&v=4",
+          "related": {}
+        },
+        {
+          "title": "pytest-dev/pytest",
+          "url": "https://github.com/pytest-dev/pytest",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 14964,
+          "score": 2.5,
+          "id": "3fac066aaba6696bb0752e55e0e8859b27ba8259",
+          "summary": "The pytest framework offers a simple API for small tests while scaling to complex functional testing.",
+          "detail": "Its fixture system and rich plugin ecosystem let engineers organize test suites, parametrize inputs, and integrate with CI pipelines, making it a common choice for Python projects of any size.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/36b9464ddfc8a3e1d7c98e6db361f63458398dd530f7a815d17a05185a026c32/pytest-dev/pytest",
+          "related": {}
+        },
+        {
+          "title": "ARMSX2/ARMSX3",
+          "url": "https://github.com/ARMSX2/ARMSX3",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 1267,
+          "score": 2.0,
+          "id": "87476cc8599cee5d271a287d6554e7b87d928636",
+          "summary": "ARMSX3 is an Android port of the RPCS3 PlayStation 3 emulator for ARM64 devices.",
+          "detail": "Developed by a founder of ARMSX2, the project adapts the emulator to run on modern smartphones and tablets, extending console emulation to mobile hardware.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1325238447/30e3780f-bace-4aff-8540-03414d824ae0",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
