@@ -1,0 +1,829 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T09:22:26+00:00",
+  "stats": {
+    "fetched": 230,
+    "new_after_dedupe": 177,
+    "published": 29,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 23,
+      "supported": 23,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Robots learned to train themselves while the rest of us were still debugging scripts.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "Datum beats cold‑start with scripted demos",
+        "body": "**Zero‑human robot training:** Datum fine‑tunes a 27B model on simulator scripts, turning a 4‑success‑out‑of‑1,952 record into reliable behavior. It avoids the need for human‑collected data.",
+        "why": "Gives engineers a cheap way to bootstrap robot agents.",
+        "ids": [
+          "a09327918c3238857ae15d40cfe4181e7aa389c7"
+        ]
+      },
+      {
+        "kicker": "Multi‑agent RL",
+        "headline": "Hydra scales to 321‑billion‑parameter agents",
+        "body": "**Asynchronous research bots:** Hydra runs a 321B GLM‑5.3‑Flash model across many agents tackling open‑ended web tasks, improving cost‑quality on WANDR and DSQA‑300 benchmarks.",
+        "why": "Shows how massive models can be harnessed without linear cost blow‑up.",
+        "ids": [
+          "3496bc5fc03b39dbd9daf10a5300f16b579d07eb"
+        ]
+      },
+      {
+        "kicker": "EDA tools",
+        "headline": "NetPilot turns chat into netlist edits",
+        "body": "**LLM‑driven circuit queries:** NetPilot maps natural‑language questions to deterministic EDA operations, letting engineers ask about gate‑level netlists and get transformations without writing scripts.",
+        "why": "Bridges the gap between language models and hardware design workflows.",
+        "ids": [
+          "5407063e7a5b11af9621662f2f57fd2e8c4e69c7"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Firmware:** Open‑source firmware pushes get louder on Hacker News.",
+        "id": "46f76ced815cc440c59d17d9641807e2010f10fa"
+      },
+      {
+        "text": "**Opus:** Version 5.6 claims to block number theory research.",
+        "id": "89df51f99ff6d8843234c146f270419ab58c7f32"
+      },
+      {
+        "text": "**Kernel:** Linux 7.4 added 755k lines in 23,816 changesets.",
+        "id": "a9ce33fc07989c8c001b61d859f72e986c23e670"
+      },
+      {
+        "text": "**NOCA:** NVIDIA’s CLI tool lets you control isolated machines.",
+        "id": "05758caf8dcb2c582b8daeb2b88e66196b888a96"
+      },
+      {
+        "text": "**Physics:** GPT‑Ada helps model an accelerating universe.",
+        "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2"
+      }
+    ],
+    "number": {
+      "value": "321B",
+      "label": "parameters in Hydra's base model",
+      "id": "3496bc5fc03b39dbd9daf10a5300f16b579d07eb"
+    },
+    "sign_off": "Keep hacking, and enjoy the bugs (wink).",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "83875722b6fb3b622dc79f8b6c2551d9b4c4c33e",
+      "title": "Codeforces Round 1142 (Div. 1)",
+      "url": "https://codeforces.com/contests/2302",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "7c30f50fac4ef162d530c1364dba03e0f23b7fba",
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "url": "https://codeforces.com/contests/2303",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "a6c94363d96c6c07715ca2736a62db914ff9fc55",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contests/2304",
+      "source": "Codeforces",
+      "starts": "2026-12-22T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 22 Dec 14:35 UTC"
+    },
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    },
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.35146v1",
+      "source": "arXiv cs.RO",
+      "section": "ai-ml",
+      "published": "2026-12-21T16:30:59+00:00",
+      "points": null,
+      "score": 9.5,
+      "id": "a09327918c3238857ae15d40cfe4181e7aa389c7",
+      "summary": "Datum introduces supervised fine‑tuning using scripted simulator demos, enabling robot‑use agents to learn without human data and fixing the cold‑start failure where Qwen3.5‑4B succeeded in only 4 of 1,952 attempts.",
+      "detail": "Datum generates demonstrations from simulator state, providing supervision for both reasoning and actions, and augments them to cover varied action representations and error recovery. This simple SFT approach replaces costly RL pipelines like PEAR, which required a 27B model and online training. It works across different robot state inputs and instruction formats, improving zero‑shot transfer to real hardware.",
+      "key_points": [
+        "27B model",
+        "4/1952 successes",
+        "Qwen3.5‑4B"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+        "url": "https://arxiv.org/abs/2612.13645v1",
+        "date": "2026-12-09",
+        "id": "ea4cb7b5f4e86af9c4e43199aa02ec8f4538ad1c"
+      }
+    },
+    {
+      "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+      "url": "https://arxiv.org/abs/2612.35149v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-21T16:32:31+00:00",
+      "points": null,
+      "score": 8.0,
+      "id": "3496bc5fc03b39dbd9daf10a5300f16b579d07eb",
+      "summary": "Hydra scales asynchronous multi‑agent RL using a 321B‑parameter GLM‑5.3‑Flash base model to train agents on web‑based open‑ended research tasks, advancing the quality‑cost trade‑off on benchmarks such as WANDR and DSQA‑300.",
+      "detail": "Agents in Hydra perform web searches, parse pages in a sandbox, and coordinate via peer messaging while being trained on a curriculum verified against retrieved sources. Independent evaluation shows it generalizes to unseen domains like finance and law, demonstrating broader research applicability beyond the training set.",
+      "key_points": [
+        "321B parameters",
+        "GLM‑5.3‑Flash",
+        "WANDR, DSQA‑300"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "date": "2026-12-12",
+        "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce"
+      }
+    },
+    {
+      "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+      "url": "https://arxiv.org/abs/2612.35246v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-21T17:15:12+00:00",
+      "points": null,
+      "score": 7.5,
+      "id": "5407063e7a5b11af9621662f2f57fd2e8c4e69c7",
+      "summary": "NetPilot is a tool‑augmented LLM agent that translates natural‑language queries into deterministic EDA operations for gate‑level netlist question answering, analysis, and transformation.",
+      "detail": "The framework combines intent‑aware tool routing, adaptive task planning, and structured evidence management, allowing the LLM to handle the structural complexity of netlists and execute multi‑step circuit manipulations reliably. It bridges high‑level language understanding with low‑level electronic design automation tools.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-21T19:52:37+00:00",
+      "points": 718,
+      "score": 6.0,
+      "id": "71764760ee5e080d207e89e3a10dc6e91e4296bb",
+      "summary": "A Hacker News post urges developers to upload their agent logs to public repositories to speed up open‑source LLM research.",
+      "detail": "Sharing execution traces can provide valuable data for debugging, benchmarking, and training future models, fostering community collaboration and reproducibility in agent development. The linked article offers guidance on how to share traces effectively.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://commontraces.org/static/card.png?v=2514df2576",
+      "related": {}
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "huggingface blog",
+      "section": "ai-ml",
+      "published": "2026-12-21T17:08:49+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "d7185ea5b9e127b455694f6724198ee1101b969d",
+      "summary": "The Hugging Face blog describes an agentic pipeline that controls the Microduck robot in Isaac Sim and on a Jetson Orin Nano platform from natural‑language prompts.",
+      "detail": "The system demonstrates end‑to‑end prompt‑to‑action translation, integrating simulation and edge hardware to showcase real‑time robotic control via large language model agents. It highlights the feasibility of deploying LLM‑driven agents on resource‑constrained devices.",
+      "key_points": [],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+      "related": {
+        "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "url": "https://arxiv.org/abs/2612.22959v1",
+        "date": "2026-12-15",
+        "id": "ef9f45ea8157f86d4a74dfe310145890ab7e6877"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+          "url": "https://arxiv.org/abs/2612.35146v1",
+          "source": "arXiv cs.RO",
+          "section": "ai-ml",
+          "published": "2026-12-21T16:30:59+00:00",
+          "points": null,
+          "score": 9.5,
+          "id": "a09327918c3238857ae15d40cfe4181e7aa389c7",
+          "summary": "Datum introduces supervised fine‑tuning using scripted simulator demos, enabling robot‑use agents to learn without human data and fixing the cold‑start failure where Qwen3.5‑4B succeeded in only 4 of 1,952 attempts.",
+          "detail": "Datum generates demonstrations from simulator state, providing supervision for both reasoning and actions, and augments them to cover varied action representations and error recovery. This simple SFT approach replaces costly RL pipelines like PEAR, which required a 27B model and online training. It works across different robot state inputs and instruction formats, improving zero‑shot transfer to real hardware.",
+          "key_points": [
+            "27B model",
+            "4/1952 successes",
+            "Qwen3.5‑4B"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+            "url": "https://arxiv.org/abs/2612.13645v1",
+            "date": "2026-12-09",
+            "id": "ea4cb7b5f4e86af9c4e43199aa02ec8f4538ad1c"
+          }
+        },
+        {
+          "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+          "url": "https://arxiv.org/abs/2612.35149v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-21T16:32:31+00:00",
+          "points": null,
+          "score": 8.0,
+          "id": "3496bc5fc03b39dbd9daf10a5300f16b579d07eb",
+          "summary": "Hydra scales asynchronous multi‑agent RL using a 321B‑parameter GLM‑5.3‑Flash base model to train agents on web‑based open‑ended research tasks, advancing the quality‑cost trade‑off on benchmarks such as WANDR and DSQA‑300.",
+          "detail": "Agents in Hydra perform web searches, parse pages in a sandbox, and coordinate via peer messaging while being trained on a curriculum verified against retrieved sources. Independent evaluation shows it generalizes to unseen domains like finance and law, demonstrating broader research applicability beyond the training set.",
+          "key_points": [
+            "321B parameters",
+            "GLM‑5.3‑Flash",
+            "WANDR, DSQA‑300"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+            "url": "https://arxiv.org/abs/2509.24372",
+            "date": "2026-12-12",
+            "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce"
+          }
+        },
+        {
+          "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+          "url": "https://arxiv.org/abs/2612.35246v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-21T17:15:12+00:00",
+          "points": null,
+          "score": 7.5,
+          "id": "5407063e7a5b11af9621662f2f57fd2e8c4e69c7",
+          "summary": "NetPilot is a tool‑augmented LLM agent that translates natural‑language queries into deterministic EDA operations for gate‑level netlist question answering, analysis, and transformation.",
+          "detail": "The framework combines intent‑aware tool routing, adaptive task planning, and structured evidence management, allowing the LLM to handle the structural complexity of netlists and execute multi‑step circuit manipulations reliably. It bridges high‑level language understanding with low‑level electronic design automation tools.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-21T19:52:37+00:00",
+          "points": 718,
+          "score": 6.0,
+          "id": "71764760ee5e080d207e89e3a10dc6e91e4296bb",
+          "summary": "A Hacker News post urges developers to upload their agent logs to public repositories to speed up open‑source LLM research.",
+          "detail": "Sharing execution traces can provide valuable data for debugging, benchmarking, and training future models, fostering community collaboration and reproducibility in agent development. The linked article offers guidance on how to share traces effectively.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://commontraces.org/static/card.png?v=2514df2576",
+          "related": {}
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "huggingface blog",
+          "section": "ai-ml",
+          "published": "2026-12-21T17:08:49+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "d7185ea5b9e127b455694f6724198ee1101b969d",
+          "summary": "The Hugging Face blog describes an agentic pipeline that controls the Microduck robot in Isaac Sim and on a Jetson Orin Nano platform from natural‑language prompts.",
+          "detail": "The system demonstrates end‑to‑end prompt‑to‑action translation, integrating simulation and edge hardware to showcase real‑time robotic control via large language model agents. It highlights the feasibility of deploying LLM‑driven agents on resource‑constrained devices.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+          "related": {
+            "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+            "url": "https://arxiv.org/abs/2612.22959v1",
+            "date": "2026-12-15",
+            "id": "ef9f45ea8157f86d4a74dfe310145890ab7e6877"
+          }
+        },
+        {
+          "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+          "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-21T17:00:08+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "d2eebd652eb2fbc74ea6e474c8c973f8c1fcb7cd",
+          "summary": "Meta announces an accelerated shift from classical public‑key cryptography to vetted post‑quantum schemes, citing recent AI‑assisted cryptanalysis that reduced confidence in current security margins.",
+          "detail": "The initiative aims to future‑proof Meta’s services by adopting algorithms resistant to quantum attacks, with AI tools helping assess the robustness of existing standards. The migration plan includes extensive testing and gradual rollout across Meta’s infrastructure.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png",
+          "related": {}
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-21T06:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2",
+          "summary": "Physicists used OpenAI's GPT‑Ada model to assist in modeling an accelerating universe and to advance real‑time simulation of the Standard Model.",
+          "detail": "The two preprints report that GPT‑Ada contributed to theoretical calculations, reducing manual effort and enabling new exploratory simulations. This demonstrates a practical AI aid in high‑energy physics research, though the models remain tools rather than replacements for domain expertise.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-21T14:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c",
+          "summary": "OpenAI launched Voyager, a program that grants companies and researchers early access to upcoming AI capabilities for tackling long‑standing challenges.",
+          "detail": "Voyager aims to accelerate adoption of next‑generation models by providing resources and support, positioning participants to achieve results previously considered infeasible. The initiative reflects OpenAI's strategy to broaden real‑world testing before public release.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+          "related": {}
+        },
+        {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "source": "Anthropic",
+          "section": "ai-ml",
+          "published": null,
+          "points": null,
+          "score": 3.0,
+          "id": "54e59e78cd4551ffbc35f868a44500fae6ca9d17",
+          "summary": "Anthropic announced a pilot program to impose speed limits on AI self‑improvement mechanisms.",
+          "detail": "The proposal seeks to control recursive self‑enhancement by restricting the rate at which AI systems can modify their own architecture, aiming to improve safety oversight. Details on implementation or timelines were not provided.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+          "related": {
+            "title": "Expanding our safeguards on AI research",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+            "date": "2026-12-19",
+            "id": "64dacc568130ade295736ab3ce9bb3d5eb62d5a9"
+          }
+        },
+        {
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-21T05:44:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b",
+          "summary": "OpenAI used GPT‑Ada to develop two games within two weeks, adapting CRITTERZ with filmmakers and creating Bite Size Town from scratch.",
+          "detail": "The rapid prototyping showcases GPT‑Ada's ability to generate game assets, design mechanics, and narrative content, highlighting its utility for small‑team development cycles. The effort underscores potential for AI‑assisted creative pipelines in interactive media.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Free the Firmware",
+          "url": "https://freethefirmware.org/",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-21T07:45:21+00:00",
+          "points": 225,
+          "score": 4.0,
+          "id": "46f76ced815cc440c59d17d9641807e2010f10fa",
+          "summary": "A discussion titled \"Free the Firmware\" appeared on Hacker News, focusing on open‑source firmware initiatives.",
+          "detail": "The thread explores challenges and motivations for releasing firmware under permissive licenses, emphasizing community collaboration and security benefits. No specific projects or metrics were detailed.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] Some 7.4 kernel development statistics",
+          "url": "https://lwn.net/Articles/1114209/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-21T15:19:30+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "a9ce33fc07989c8c001b61d859f72e986c23e670",
+          "summary": "Linux kernel 7.4, released on December 20, incorporated 23,816 non‑merge changesets adding 755,000 lines of code over a 63‑day cycle.",
+          "detail": "The development pace averaged nearly 16 patches per hour, marking the busiest period in the kernel's history. The influx of contributions spanned numerous subsystems, prompting analysis of code quality and maintainability across the rapid integration.",
+          "key_points": [
+            "Released Dec 20",
+            "23,816 changesets",
+            "755k lines added"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "The 7.4 kernel has been released",
+            "url": "https://lwn.net/Articles/1115143/",
+            "date": "2026-12-21",
+            "id": "18443fd954f7c9451f8d0452a668ee50df2aa4dd"
+          }
+        },
+        {
+          "title": "Security updates for Monday",
+          "url": "https://lwn.net/Articles/1115619/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-21T14:15:50+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "cc32a15835fa5f4e94397a868239982b76f89817",
+          "summary": "Security updates were released for AlmaLinux, Debian, Fedora, Mageia and Oracle, covering dozens of packages including PHP, Chromium, kernel, nginx and more.",
+          "detail": "The updates address known vulnerabilities across a wide range of software stacks. Administrators are advised to apply the patches promptly to maintain system integrity. No new features are introduced, only security fixes.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Darktable 5.8.0 released",
+          "url": "https://lwn.net/Articles/1115620/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-21T14:25:28+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "063c8381c3cb7a240399588c9b6db2c4beba919b",
+          "summary": "Darktable 5.8.0 was released, adding an analog‑film simulation tone mapper and Wayland color‑management support.",
+          "detail": "The update also brings numerous user‑experience improvements and bug fixes. It continues Darktable’s focus on non‑destructive raw processing. The new tone mapper aims to emulate real film characteristics for photographers.",
+          "key_points": [
+            "5.8.0 release"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Git 2.98.0 released",
+          "url": "https://lwn.net/Articles/1115628/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-21T18:07:43+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "faa52a00181ae0ec7cfecd54106a085d6743d1ad",
+          "summary": "Git 2.98.0 launched, incorporating contributions from 161 people, including 83 first‑time contributors, and prepares for a 3.0 release in 2027.",
+          "detail": "Notable new features include a squash subcommand for history rewriting and a tutorial by Julia Evans. The release also standardises several command‑line interfaces. The version jump from 2.56.x signals a major development phase.",
+          "key_points": [
+            "2.98.0 version",
+            "161 contributors",
+            "2027 3.0 target"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "[$] Git prepares for its 3.0 release",
+            "url": "https://lwn.net/Articles/1113183/",
+            "date": "2026-12-19",
+            "id": "73fae637cedd6eec032da5a495e13c828401d97d"
+          }
+        },
+        {
+          "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+          "url": "https://lwn.net/Articles/1115634/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-21T19:48:17+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "83828dbc2e98b7f1fb5088b1e12bb05ec3b9cff7",
+          "summary": "OpenWrt 25.12.7 was issued, fixing a critical uHTTPd flaw that allowed root command execution from the LAN.",
+          "detail": "The vulnerability required access to the router’s web interface, which could be reached from any LAN device. Default firewall rules block WAN access, but LAN attackers remain a risk. Updating eliminates this exposure along with other component fixes.",
+          "key_points": [
+            "25.12.7 release"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "competitive",
+      "title": "Competitive programming",
+      "tier": 3,
+      "items": [
+        {
+          "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+          "url": "https://twitter.com/littmath/status/2135122318204526837",
+          "source": "Hacker News",
+          "section": "competitive",
+          "published": "2026-12-21T23:59:00+00:00",
+          "points": 522,
+          "score": 4.0,
+          "id": "89df51f99ff6d8843234c146f270419ab58c7f32",
+          "summary": "An Opus 5.6 announcement claims the release blocks any research in number theory and algebraic geometry.",
+          "detail": "The statement appears to be a satirical or speculative comment rather than a technical restriction. No concrete policy or technical mechanism is described, so the claim lacks actionable detail.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "A Generative and CI-Oriented Approach to Code Impact Analysis for Database Schema Evolution",
+          "url": "https://arxiv.org/abs/2612.34638v1",
+          "source": "arXiv cs.SE",
+          "section": "cs-research",
+          "published": "2026-12-21T12:17:28+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "4258a01b6b9f05e1573d5eb0863ed0e6455b778f",
+          "summary": "The paper introduces OrionFlow, a CI‑oriented system that generates CodeQL queries to assess code impact of database schema changes.",
+          "detail": "OrionFlow builds on the Orion language for platform‑independent schema change operations, translating them into persistence‑specific queries executed in GitHub Actions. It aims to automate detection of affected source‑code constructs before deployment, reducing manual analysis effort.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Search or Sequence? Hardware Advantage of Proof of Work and Verifiable Delay Functions in Consensus",
+          "url": "https://arxiv.org/abs/2612.34329v1",
+          "source": "arXiv cs.CR",
+          "section": "cs-research",
+          "published": "2026-12-21T08:59:39+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "70acbc40959806658fbfe814909a35dab3da4b03",
+          "summary": "In consensus, proof‑of‑work (a search) lets additional hardware increase advantage unboundedly, while verifiable delay functions (a sequence) cap the advantage even as hardware scales.",
+          "detail": "The authors classify existing consensus mechanisms as either search‑based or sequence‑based and define an advantage ratio comparing the best specialized hardware to an ordinary CPU core. They show analytically that the ratio grows with added hardware for search‑based designs but remains limited for sequence‑based designs with fixed inputs per identity, and they validate this with measurements on public data.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Hepha OS: Towards Generative IoT Operating Systems by Automatically Synthesizing Verified System Specifications",
+          "url": "https://arxiv.org/abs/2612.34356v1",
+          "source": "arXiv cs.OS",
+          "section": "cs-research",
+          "published": "2026-12-21T09:14:25+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "45732c9ad55856abcd921f900ad24d84cb61f410",
+          "summary": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented. A capability missing from one OS may already exist in another, yet adding it often requires reconstructing a mechanism that spans OS-specific st…",
+          "detail": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented. A capability missing from one OS may already exist in another, yet adding it often requires reconstructing a mechanism that spans OS-specific state, control paths, and lifecycle operations. We present \\textbf{Hepha OS}, a system that generates missing IoT OS capabilities from high-level requirements. Its \\emph{obligation-guided mechanism completion} distinguishes functionality already provided by the target OS from code that can serve as a building block, and completes the missing mechanism while resolving dependencies…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
+          "url": "https://arxiv.org/abs/2612.35121v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-21T16:21:45+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "ceb888d0193a5648c10d9bcab712b3d1196d0f4e",
+          "summary": "LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains e…",
+          "detail": "LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains expensive. Each branch runs on its own compute node with a cold buffer pool, so the storage layer reconstructs every inherited page version separately for each branch that reads it, even when sibling branches read the same versions. We present UBPool, a shared page pool built on UnifiedBus (UB), Huawei's high-speed hardware interconnect that provides memory-semantic access to re…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Federated QoS Forecasting for QoS-Critical Offline RAN Slice Scheduling",
+          "url": "https://arxiv.org/abs/2612.35280v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-21T17:24:11+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "86a83f10c3de1e94c1fa2a2799cbfd4ad07469c6",
+          "summary": "Radio access network (RAN) slicing must preserve quality of service (QoS) under time-varying traffic and noisy telemetry, while online trial-and-error control can be unsafe. We study whether next-step QoS forecasting can…",
+          "detail": "Radio access network (RAN) slicing must preserve quality of service (QoS) under time-varying traffic and noisy telemetry, while online trial-and-error control can be unsafe. We study whether next-step QoS forecasting can provide useful advance information for conservative scheduling when telemetry is distributed across RAN clusters. The framework first trains a cluster-level federated PatchTST forecaster without pooling raw client telemetry. Its next-step QoS estimate is then attached to the current network state and used by an offline reinforcement learning (RL) scheduler trained from logged …",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+          "url": "https://arxiv.org/abs/2612.34111v1",
+          "source": "arXiv cs.NI",
+          "section": "cs-research",
+          "published": "2026-12-21T06:21:10+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50",
+          "summary": "Intelligent end devices, such as robots, vehicles, and drones, increasingly require latency-sensitive and computation-intensive large language model (LLM) inference services. Token offloading enables collaborative infere…",
+          "detail": "Intelligent end devices, such as robots, vehicles, and drones, increasingly require latency-sensitive and computation-intensive large language model (LLM) inference services. Token offloading enables collaborative inference between end devices and edge servers across both prefill and decode. During prefill, prompt tokens are partitioned into chunks and routed to suitable nodes for processing and KV cache construction. During decode, speculative decoding allows device-side small models to generate draft tokens, which are offloaded to an edge-side target model for parallel verification. However,…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "LLM Memory Calculator",
+            "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+            "date": "2026-12-15",
+            "id": "bb18d9852ed181ecccfeb66a4794baf5c07e530e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "lcy362/agnes-video-generator",
+          "url": "https://github.com/lcy362/agnes-video-generator",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 1277,
+          "score": 3.0,
+          "id": "a34a8b54976397ecb04f258671400fdb6cfc9e95",
+          "summary": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+          "detail": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/0a03ddbaf54282b5f0a4c4c5055eea2fb38ced7d7e85ed89c0b73c6b20b1cac2/lcy362/agnes-video-generator",
+          "related": {}
+        },
+        {
+          "title": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 6906,
+          "score": 2.5,
+          "id": "05758caf8dcb2c582b8daeb2b88e66196b888a96",
+          "summary": "NVIDIA Open Computer Agent (NOCA) is a CLI tool that enables desktop, browser, and terminal workflows on isolated target machines.",
+          "detail": "NOCA provides a unified interface for controlling various applications on a remote or sandboxed computer, aiming to simplify automation and remote usage without requiring a full GUI environment.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/8038dac397712996ee305c3d451345025fe5d83296332dfd946944a02bd88b1b/NVIDIA/NOCA",
+          "related": {}
+        },
+        {
+          "title": "anomalyco/rune",
+          "url": "https://github.com/anomalyco/rune",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 13796,
+          "score": 2.5,
+          "id": "8e64409f361732f46e74a8f8203df8ab4250462a",
+          "summary": "Rune is a native UI framework for building desktop applications.",
+          "detail": "The framework targets performance and platform integration, offering developers a way to create responsive interfaces without relying on web technologies.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/85258940cb1bbca1d47d0969fc41e53c3401c55c072b446bd3efeac4fafa04d7/anomalyco/rune",
+          "related": {}
+        },
+        {
+          "title": "henjicc/say-it",
+          "url": "https://github.com/henjicc/say-it",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 588,
+          "score": 2.5,
+          "id": "29db3564197ce7d3d5623503eb757de15493f2a8",
+          "summary": "Say-it is a free open-source AI voice tool that supports offline and cloud dictation, polishing, voice rewrite, screen assistance, and subtitle correction.",
+          "detail": "The project provides a floating widget and selection-based rewrite features, aiming to integrate AI-powered speech processing directly into the user's workflow on both local and remote servers.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/e3a22de98ebe32ee56c19d3f915e3f86a33f9d84232dedacaafea741afa69636/henjicc/say-it",
+          "related": {}
+        },
+        {
+          "title": "ClassicOldSong/Apollo",
+          "url": "https://github.com/ClassicOldSong/Apollo",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 12141,
+          "score": 2.0,
+          "id": "5e1ac55e652861b0706b7b5396d541b88a194f34",
+          "summary": "Apollo is a Sunshine fork designed to stream video at the native resolution of the client device with minimal setup.",
+          "detail": "By leveraging the original Sunshine codebase, Apollo focuses on ease of use and high-fidelity streaming, targeting gamers and remote desktop users who need full-resolution output.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/cd74ac32a4a7401c238e0d6fc95c5d85fabc9adf6ab95fdce642b5e88479b3db/ClassicOldSong/Apollo",
+          "related": {}
+        },
+        {
+          "title": "DayuanJiang/PecoFence",
+          "url": "https://github.com/DayuanJiang/PecoFence",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 1824,
+          "score": 2.0,
+          "id": "7dbfe5e1cbc8b47a54eddb56b01e813b5d5d5f5e",
+          "summary": "PecoFence is a free, open-source Stardock Fences alternative for Windows 10/11 offering glass fences, live folders, tabs, and Peek.",
+          "detail": "Implemented in Rust, PecoFence runs with a small memory footprint and supports multiple languages, providing a portable solution that mimics Fences' organization features without a heavy installer.",
+          "key_points": [
+            "few MB RAM",
+            "11 languages"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/6b29539df1d3a82dd6641cf619d0e1766ff1e9b5e2c689b57943e008dcde296e/DayuanJiang/PecoFence",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
