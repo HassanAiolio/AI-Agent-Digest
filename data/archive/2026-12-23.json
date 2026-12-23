@@ -1,0 +1,755 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T08:59:44+00:00",
+  "stats": {
+    "fetched": 234,
+    "new_after_dedupe": 180,
+    "published": 28,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 28,
+      "supported": 26,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 2,
+      "rate": 0.9286
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. You’d think training a billion‑parameter model would need a data center; Basil did it in a coffee‑shop’s worth of GPU time.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "Basil 1B matches larger diffusion models",
+        "body": "**Tiny compute, big reasoning:** Basil 1B packs a billion parameters but learned from 89 B tokens using just 1,500 H200 GPU‑hours. It hits the same reasoning scores as 1.7‑8 B models that burned 55‑185× more compute.",
+        "why": "You can experiment with diffusion LMs without a super‑computer budget.",
+        "ids": [
+          "9df5920a954c78ccca97bb3a703589e994474648"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "Lightspeed adds trustworthy feedback to CUDA tuning",
+        "body": "**Evaluator in the loop:** Lightspeed treats the performance tester as part of the optimizer, running paired 3‑sigma tests against float64 references. The result is a CUDA kernel optimizer that only ships improvements you can trust.",
+        "why": "Reduces costly regression loops when you’re squeezing every cycle out of GPUs.",
+        "ids": [
+          "a6e34a0bca99c8194e62b3965dfda2e067d04613"
+        ]
+      },
+      {
+        "kicker": "Research",
+        "headline": "MarkFuse turns Markdown into fused kernels",
+        "body": "**From docs to binaries:** MarkFuse lets you describe fused kernels in Markdown graphs with a JSON hardware spec, then spits out async‑DMA MLIR, LLVM IR, assembly and runtime wrappers automatically. No hand‑written glue code needed.",
+        "why": "Cuts kernel development time, letting you focus on algorithmic ideas.",
+        "ids": [
+          "d61d07f6bf72cfb77a4a54db4ecf76e67d13ed38"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Credit focus:** FocalRL pinpoints error steps in long‑horizon LLM agents to generate repair rubrics.",
+        "id": "397838f231dd4f7cf2862ce6047ef5f8fb15ded5"
+      },
+      {
+        "text": "**Linux patch day:** Tuesday security updates hit kernel, glibc and php across major distros.",
+        "id": "6fcdd6feb67d05044da2b04e716f82ce5750cdc1"
+      },
+      {
+        "text": "**Hand‑crafted model:** A community post shows a language model built entirely by manual engineering.",
+        "id": "1f76f061d2a90981b6aa3382e0eaee67622e23e9"
+      },
+      {
+        "text": "**AI safety monitor:** DeepMind unveils a real‑time oversight agent for watching other AI agents.",
+        "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0"
+      },
+      {
+        "text": "**Financial ChatGPT:** OpenAI’s GPT‑6.3 Astra powers a new ChatGPT for financial services.",
+        "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff"
+      }
+    ],
+    "number": {
+      "value": "1,500",
+      "label": "GPU‑hours used to train Basil 1B",
+      "id": "9df5920a954c78ccca97bb3a703589e994474648"
+    },
+    "sign_off": "Catch you tomorrow, and keep those cycles tight.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    },
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "url": "https://arxiv.org/abs/2612.37545v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-22T17:32:39+00:00",
+      "points": null,
+      "score": 13.0,
+      "id": "9df5920a954c78ccca97bb3a703589e994474648",
+      "summary": "Basil 1B is a 1‑billion‑parameter diffusion language model trained on 89 B tokens using 1,500 H200 GPU‑hours, achieving reasoning performance comparable to 1.7‑8 B diffusion models that used 55‑185× more compute.",
+      "detail": "The model employs uniform‑state diffusion over 32‑token blocks, loops middle transformer layers, and uses self‑conditioning across denoising passes. After supervised fine‑tuning it undergoes reinforcement learning and merges three domain experts, rescaling updates to maintain stability.",
+      "key_points": [
+        "1B parameters",
+        "1,500 H200 GPU-hours",
+        "55–185× less compute"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.37570v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-22T17:42:52+00:00",
+      "points": null,
+      "score": 9.5,
+      "id": "397838f231dd4f7cf2862ce6047ef5f8fb15ded5",
+      "summary": "FocalRL addresses credit‑assignment in ultra long‑horizon LLM agents by locating consequential errors in failed trajectories and generating corrective rubrics for targeted action repair.",
+      "detail": "The method stems from analysis showing that sharp value changes concentrate in a small subset of actions, and that trajectory‑level advantages misalign with action‑specific contributions due to value shifts and stochasticity. FocalRL uses an LLM‑based locator to pinpoint errors before applying fixes.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
+      "url": "https://arxiv.org/abs/2612.37458v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-22T16:48:41+00:00",
+      "points": null,
+      "score": 9.5,
+      "id": "a6e34a0bca99c8194e62b3965dfda2e067d04613",
+      "summary": "Lightspeed is an agentic CUDA kernel optimizer that treats the evaluator as part of the system, using paired 3‑sigma tests and float64 references to ensure trustworthy improvements.",
+      "detail": "The system pins GPU clocks, restores device state before each reference run, and isolates each agent call in a sandbox to prevent measurement drift. A language model steers a tree‑search over kernel modifications, accepting changes only after statistically significant gains.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Efficient Datalog Processing in Recursive SQL",
+      "url": "https://arxiv.org/abs/2612.37274v1",
+      "source": "arXiv cs.DB",
+      "section": "cs-research",
+      "published": "2026-12-22T15:19:58+00:00",
+      "points": null,
+      "score": 5.0,
+      "id": "5d7f4fed6185ca5e8230308d511cde2da2cce488",
+      "summary": "Most SQL engines reject mutually‑recursive queries and only process delta rows each iteration, which prevents correct evaluation of non‑linear recursion required for advanced analyses like points‑to and CFL reachability.",
+      "detail": "The limitation forces developers to rewrite complex Datalog‑style analyses in less expressive forms or resort to external engines, missing out on decades of SQL optimizer improvements for these workloads.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-22T11:50:33+00:00",
+      "points": 95,
+      "score": 4.0,
+      "id": "1f76f061d2a90981b6aa3382e0eaee67622e23e9",
+      "summary": "A Hacker News post showcases a language model constructed entirely by manual engineering rather than automated training pipelines.",
+      "detail": "The article highlights the design choices, component integration, and performance trade‑offs of the handcrafted model, offering insights into low‑resource model development and the potential for fine‑grained control over architecture.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
+      "related": {
+        "title": "Local LLM development is here?",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "date": "2026-12-09",
+        "id": "1df66038322e2d1f0e221e1d5d805d3267b10c33"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+          "url": "https://arxiv.org/abs/2612.37545v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-22T17:32:39+00:00",
+          "points": null,
+          "score": 13.0,
+          "id": "9df5920a954c78ccca97bb3a703589e994474648",
+          "summary": "Basil 1B is a 1‑billion‑parameter diffusion language model trained on 89 B tokens using 1,500 H200 GPU‑hours, achieving reasoning performance comparable to 1.7‑8 B diffusion models that used 55‑185× more compute.",
+          "detail": "The model employs uniform‑state diffusion over 32‑token blocks, loops middle transformer layers, and uses self‑conditioning across denoising passes. After supervised fine‑tuning it undergoes reinforcement learning and merges three domain experts, rescaling updates to maintain stability.",
+          "key_points": [
+            "1B parameters",
+            "1,500 H200 GPU-hours",
+            "55–185× less compute"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.37570v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-22T17:42:52+00:00",
+          "points": null,
+          "score": 9.5,
+          "id": "397838f231dd4f7cf2862ce6047ef5f8fb15ded5",
+          "summary": "FocalRL addresses credit‑assignment in ultra long‑horizon LLM agents by locating consequential errors in failed trajectories and generating corrective rubrics for targeted action repair.",
+          "detail": "The method stems from analysis showing that sharp value changes concentrate in a small subset of actions, and that trajectory‑level advantages misalign with action‑specific contributions due to value shifts and stochasticity. FocalRL uses an LLM‑based locator to pinpoint errors before applying fixes.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
+          "url": "https://arxiv.org/abs/2612.37458v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-22T16:48:41+00:00",
+          "points": null,
+          "score": 9.5,
+          "id": "a6e34a0bca99c8194e62b3965dfda2e067d04613",
+          "summary": "Lightspeed is an agentic CUDA kernel optimizer that treats the evaluator as part of the system, using paired 3‑sigma tests and float64 references to ensure trustworthy improvements.",
+          "detail": "The system pins GPU clocks, restores device state before each reference run, and isolates each agent call in a sandbox to prevent measurement drift. A language model steers a tree‑search over kernel modifications, accepting changes only after statistically significant gains.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "A Language Model Built by Hand",
+          "url": "https://www.vals.ai/research/hand-built-language-model",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-22T11:50:33+00:00",
+          "points": 95,
+          "score": 4.0,
+          "id": "1f76f061d2a90981b6aa3382e0eaee67622e23e9",
+          "summary": "A Hacker News post showcases a language model constructed entirely by manual engineering rather than automated training pipelines.",
+          "detail": "The article highlights the design choices, component integration, and performance trade‑offs of the handcrafted model, offering insights into low‑resource model development and the potential for fine‑grained control over architecture.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
+          "related": {
+            "title": "Local LLM development is here?",
+            "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+            "date": "2026-12-09",
+            "id": "1df66038322e2d1f0e221e1d5d805d3267b10c33"
+          }
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "source": "deepmind blog",
+          "section": "ai-ml",
+          "published": "2026-12-22T14:02:46+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
+          "summary": "DeepMind released an early assessment of its built‑in security oversight agent for real‑time monitoring of AI agents.",
+          "detail": "The overview discusses the agent’s capability to detect unsafe behaviors, enforce policy constraints, and provide continuous oversight during autonomous operation, aiming to improve safety in deployed AI systems.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+          "related": {}
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-22T19:00:00+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff",
+          "summary": "OpenAI announced the ChatGPT for Financial Services powered by GPT‑6.3 Astra, featuring enhanced financial reasoning, search, company screening, and broader data coverage.",
+          "detail": "The new model integrates specialized tools for evaluating financial statements, performing market analysis, and retrieving up‑to‑date financial information, positioning it for enterprise use in banking, investment, and compliance workflows.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+          "related": {
+            "title": "Introducing GPT‑6.3 Astra",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "date": "2026-12-12",
+            "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e"
+          }
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "openai blog",
+          "section": "ai-ml",
+          "published": "2026-12-22T12:00:00+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run, assessing alignment, containment, and monitoring.",
+          "detail": "The safety case framework is applied by internal teams before each major model training iteration. It serves as a checkpoint to ensure that risk controls are in place and can be paused if concerns arise. The approach is documented in OpenAI’s blog for transparency.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+          "related": {}
+        },
+        {
+          "title": "Updating Claude’s constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "source": "Anthropic",
+          "section": "ai-ml",
+          "published": null,
+          "points": null,
+          "score": 3.0,
+          "id": "34ea1fa977bb2bb6540745e2a489c88c347fe3e2",
+          "summary": "Anthropic released an update to Claude’s constitution.",
+          "detail": "The constitution defines Claude’s behavioral guidelines and is periodically revised to improve safety and usefulness. This update reflects ongoing alignment work but the announcement contains no quantitative details.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+          "related": {
+            "title": "anthropics/claude-plugins-official",
+            "url": "https://github.com/anthropics/claude-plugins-official",
+            "date": "2026-12-15",
+            "id": "3de13b42e404c8302ffbab609e0c8670a25364c7"
+          }
+        },
+        {
+          "title": "Model: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-18T22:33:28.000Z",
+          "points": 846,
+          "score": 1.5,
+          "id": "e892791bb9556fb28d8152460f80b2ee7d8a791f",
+          "summary": "image-text-to-text · 2,160,199 downloads · 846 likes",
+          "detail": "The model converts image‑text inputs to text outputs and is distributed in GGUF format for efficient inference. Its popularity indicates strong community interest despite the uncensored nature, and the like count shows moderate engagement.",
+          "key_points": [
+            "2,160,199 downloads",
+            "846 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF.png",
+          "related": {}
+        },
+        {
+          "title": "Model: unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+          "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-18T11:27:26.000Z",
+          "points": 477,
+          "score": 1.5,
+          "id": "1330604fb671a9874d841ec0dc040ab0767c39b5",
+          "summary": "2,649,940 downloads · 477 likes",
+          "detail": "This 95‑billion‑parameter model is offered as a preview in GGUF format, targeting low‑memory environments. The download volume suggests rapid adoption for experimental and research purposes.",
+          "key_points": [
+            "2,649,940 downloads",
+            "477 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Security updates for Tuesday",
+          "url": "https://lwn.net/Articles/1115782/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-22T14:06:39+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "6fcdd6feb67d05044da2b04e716f82ce5750cdc1",
+          "summary": "Tuesday’s security updates were issued for multiple Linux distributions, covering dozens of packages including kernel, glibc, and php.",
+          "detail": "Distributions such as AlmaLinux, Debian, Fedora, Mageia, Oracle, Slackware, and SUSE received patches for components ranging from container tools to desktop applications. The breadth of updates reflects coordinated effort across the ecosystem to address recent vulnerabilities.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Stenberg: curl 2026 unwrapped with graphs",
+          "url": "https://lwn.net/Articles/1115783/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-22T14:20:24+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "43d8d8597953c0e2be89b61c449fef09d3069cdc",
+          "summary": "Daniel Stenberg reflected on curl’s 30th anniversary, analyzing release trends and 2026 vulnerability data.",
+          "detail": "The blog post presents graphs of operating‑system support, yearly release counts, and commit activity, noting a possible decline in vulnerability discoveries as older bugs are exhausted. Stenberg suggests monitoring average vulnerability age to gauge the trend.",
+          "key_points": [
+            "30th year"
+          ],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Unpatched vulnerability affecting Forgejo instances",
+          "url": "https://lwn.net/Articles/1115798/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-22T21:55:36+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "62a50d44cb5d8bd545083ef5838cc96090deea5d",
+          "summary": "Forgejo reports an unpatched vulnerability that logged-in users can exploit via its Actions CI system and advises disabling Actions until a fix is released, with no timeline provided.",
+          "detail": "The issue affects the continuous-integration component of Forgejo, potentially allowing privilege escalation or code execution. No public details or patches are available yet, so administrators should mitigate risk by turning off the Actions feature.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Zotero 11 released",
+          "url": "https://lwn.net/Articles/1115788/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-22T16:14:34+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "2809171b9948f5e1a6e6b9253ac03b91dbe53761",
+          "summary": "Zotero 11 released, adding multi‑window support and advanced search, and delivering up to 30% faster launch for 20 k‑item libraries, twice‑speedy loads for 50 k items, and up to 30% lower memory use at startup.",
+          "detail": "The new version also introduces multiple main windows, library tabs, and extended date handling, improving workflow for large collections. Performance gains stem from optimized indexing and reduced memory allocation during initialization.",
+          "key_points": [
+            "30% faster launch 20k items",
+            "2x load speed 50k items",
+            "30% less memory"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] Finding human contributors in the age of LLMs",
+          "url": "https://lwn.net/Articles/1114205/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-22T14:47:13+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "0544f43760c025ee41bb5cce88fe90742e932c58",
+          "summary": "At the 2026 Open Source Summit Japan, OpenTelemetry maintainer Yoshifumi Yamaguchi described using translation work as an entry point for contributors and the challenges introduced by LLM‑generated translations.",
+          "detail": "Yamaguchi highlighted bottlenecks such as quality control and reviewer overload when LLM outputs are integrated, and outlined plans to combine human review with automated suggestions to sustain contributor growth.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "openSUSE governance referendum 2026 results",
+          "url": "https://lwn.net/Articles/1115784/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-22T14:45:40+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "35992fd7f0e15a41411abe85cc9004337f16b1d5",
+          "summary": "openSUSE governance referendum approved; 161 votes (81.3%) for adopting elected Technical Steering and Marketing Committees, 37 votes (18.7%) against, with 200 members participating.",
+          "detail": "Turnout was lower than the November board election, which saw 268 of 548 eligible members vote. The approved proposal adds elected committees alongside the existing board to guide technical and marketing directions.",
+          "key_points": [
+            "161 yes votes",
+            "81.3% approval",
+            "200 total votes"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "Efficient Datalog Processing in Recursive SQL",
+          "url": "https://arxiv.org/abs/2612.37274v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-22T15:19:58+00:00",
+          "points": null,
+          "score": 5.0,
+          "id": "5d7f4fed6185ca5e8230308d511cde2da2cce488",
+          "summary": "Most SQL engines reject mutually‑recursive queries and only process delta rows each iteration, which prevents correct evaluation of non‑linear recursion required for advanced analyses like points‑to and CFL reachability.",
+          "detail": "The limitation forces developers to rewrite complex Datalog‑style analyses in less expressive forms or resort to external engines, missing out on decades of SQL optimizer improvements for these workloads.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "MarkFuse: Language-Agnostic Synthesis of Fused Kernels from Declarative Markdown Expressions",
+          "url": "https://arxiv.org/abs/2612.37354v1",
+          "source": "arXiv cs.PL",
+          "section": "cs-research",
+          "published": "2026-12-22T15:57:58+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "d61d07f6bf72cfb77a4a54db4ecf76e67d13ed38",
+          "summary": "MarkFuse provides a compiler framework where developers describe fused kernels as Markdown expression graphs with JSON hardware specs, automatically generating async‑DMA MLIR, LLVM IR, assembly, and runtime wrappers.",
+          "detail": "The system supports 32 SIMD primitives across data types and includes pluggable memory‑planning and scheduling modules, removing manual boilerplate for memory allocation, synchronization, and DMA management, and enabling language‑agnostic kernel creation.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+          "url": "https://tellviolet.com/",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-22T22:48:24+00:00",
+          "points": 138,
+          "score": 4.0,
+          "id": "a349b1c64d0d72772c63a369b8d4caa74dbb934d",
+          "summary": "VioletOS is a smartphone operating system built on the formally verified seL4 microkernel.",
+          "detail": "The project targets secure mobile devices by leveraging seL4's isolation guarantees. It aims to provide a full‑stack OS while maintaining the microkernel's small trusted computing base. Development is community‑driven and focuses on modern smartphone hardware support.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://tellviolet.com/violet-site/assets/violet-phone-og-762c71285a7e.png",
+          "related": {}
+        },
+        {
+          "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+          "url": "https://arxiv.org/abs/2612.36815v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-22T11:23:39+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "46585bf7700c983641fad785c2250b43225bcb0a",
+          "summary": "The tutorial outlines treating long‑term memory for AI agents as a database workload, mapping it to five database paradigms and six management tasks.",
+          "detail": "It proposes using knowledge‑graph, multi‑model, spatiotemporal, probabilistic, and streaming databases to store evolving memories. The six tasks—consolidation, indexing, updating, compression, forgetting, retrieval—are discussed with concrete system examples. The work highlights research gaps in scalability and consistency for persistent LLM memory.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+            "url": "https://arxiv.org/abs/2612.35146v1",
+            "date": "2026-12-22",
+            "id": "a09327918c3238857ae15d40cfe4181e7aa389c7"
+          }
+        },
+        {
+          "title": "BridgeSQL: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation",
+          "url": "https://arxiv.org/abs/2612.36467v1",
+          "source": "arXiv cs.CL",
+          "section": "cs-research",
+          "published": "2026-12-22T07:42:00+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "41346b1a85366a6cf3d1fca7205285cf34cb54bd",
+          "summary": "BridgeSQL is an execution‑grounded framework that adds code‑driven database population and peer‑review filtering to improve from‑scratch Text‑to‑SQL data synthesis.",
+          "detail": "It operates as a downstream stage to any synthesis pipeline, using LLM‑generated code to fill schemas with realistic data and multi‑model agreement on query results to curate training targets. The approach yields datasets suitable for both supervised fine‑tuning and reinforcement learning, narrowing the synthesis‑execution gap.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha",
+          "url": "https://arxiv.org/abs/2612.37091v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-22T13:55:54+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "2916e5a3f652e8350ccb830af3d4eebe69b57302",
+          "summary": "Dresha is a GPU‑sharing layer that hands over the whole GPU between kernels or idle bubbles, enabling burst tests to share GPUs without affecting resident workloads.",
+          "detail": "By inserting stream‑boundary switches, Dresha transfers full GPU state without driver modification, preserving timing accuracy for tests while keeping inference or training jobs uninterrupted. It targets environments where GPU resources are scarce due to large language model demand.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 7653,
+          "score": 2.5,
+          "id": "b58d74ba3eb38c8fdf9362cd934d54a15c21a97e",
+          "summary": "transitions.dev provides a UI motion agent library containing over 43 handcrafted transitions for workflow integration.",
+          "detail": "The library offers ready‑to‑use motion effects that can be scripted into development pipelines, aiming to improve user experience consistency. It is distributed as an open‑source package and can be extended with custom transitions.",
+          "key_points": [
+            "43+ transitions"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/74619ac0dc2b412046a1feebbfbd01a6d3a51f1c238017f45c0f086755970ff4/Jakubantalik/transitions.dev",
+          "related": {}
+        },
+        {
+          "title": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 61457,
+          "score": 2.5,
+          "id": "36917ef32b441dc1267859059cff87fff8d86bcd",
+          "summary": "The scientific‑agent‑skills repo offers 177 validated AI agent skills and links to over 100 scientific databases, used by more than 250 000 scientists.",
+          "detail": "Skills cover biology, chemistry, medicine, and drug discovery, and the library integrates with popular agents like Claude Code and Cursor. It follows the open Agent Skills standard, facilitating reuse across different AI tooling ecosystems.",
+          "key_points": [
+            "250k+ users",
+            "177 skills",
+            "100+ databases"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/1dd4fe3bd112e302caded4b8656d344c45c693cb94fddc24f5fb9765a4949c55/K-Dense-AI/scientific-agent-skills",
+          "related": {}
+        },
+        {
+          "title": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 128720,
+          "score": 2.5,
+          "id": "b3718af977585a65af28c1a42323002dc305191c",
+          "summary": "earendil-works/pi is an AI agent toolkit offering a unified LLM API, an agent loop, a terminal UI, and a coding‑agent command‑line interface.",
+          "detail": "The toolkit aims to simplify building AI agents by providing consistent abstractions across different large language models. Its terminal UI lets users interact with agents directly from the console, while the CLI supports code generation workflows. It is positioned as a lightweight, extensible framework for rapid prototyping.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/816abdd2c79df582d202e234b103af130660355822925ff58eaaf522131959a8/earendil-works/pi",
+          "related": {}
+        },
+        {
+          "title": "storytold/effectcraft",
+          "url": "https://github.com/storytold/effectcraft",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 10111,
+          "score": 2.5,
+          "id": "68e4bcbd95f75730588b5259623607bb380d2b55",
+          "summary": "EffectCraft is an open‑source motion‑graphics and compositing application written entirely in Rust.",
+          "detail": "Built from scratch, the tool leverages Rust's safety and performance guarantees to handle video rendering and effects processing. It targets creators who prefer a native, dependency‑free workflow and aims to compete with existing proprietary solutions. The project is actively maintained and welcomes contributions.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/0129d0fbe60dfa989a8f41a9e85a989782abc2ade29876c6dd51593e27a5f3d6/storytold/effectcraft",
+          "related": {}
+        },
+        {
+          "title": "twbs/bootstrap",
+          "url": "https://github.com/twbs/bootstrap",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 175508,
+          "score": 2.5,
+          "id": "bf165b7b8899515df7a2d4229db6fe7071503dbf",
+          "summary": "Bootstrap is a widely used HTML, CSS, and JavaScript framework for building responsive, mobile‑first web projects.",
+          "detail": "The framework provides a grid system, pre‑styled components, and utilities that accelerate front‑end development. It remains the most starred front‑end library on GitHub and is regularly updated to incorporate modern web standards. Developers integrate it to ensure cross‑device compatibility with minimal custom code.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/2126244/e4760ecf-91fe-4225-b714-4672676f8b92",
+          "related": {}
+        },
+        {
+          "title": "IPADS-SAI/Mobiinfer-Android",
+          "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 948,
+          "score": 2.0,
+          "id": "7cfbb8ff82b5f2adf52c94a52b208d146cfd9be9",
+          "summary": "Mobiinfer-Android is an on‑device AI inference engine for Android that runs large MoE and multimodal models on NPU, GPU, and CPU backends, tuned for Qualcomm Hexagon NPUs.",
+          "detail": "The engine abstracts hardware differences, allowing developers to deploy complex models without manual optimization for each accelerator. It supports mixture‑of‑experts architectures, enabling scaling to billions of parameters while keeping latency low on mobile devices. The project is open source and targets performance‑critical AI applications on Android.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/e28fed4efdc456df1a884f9571e7ade7025caff87b35920b4541985dac32ff79/IPADS-SAI/Mobiinfer-Android",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
