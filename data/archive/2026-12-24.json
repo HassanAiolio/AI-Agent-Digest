@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T09:08:51+00:00",
+  "stats": {
+    "fetched": 249,
+    "new_after_dedupe": 187,
+    "published": 23,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 25,
+      "supported": 25,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Rust just squeezed a 95‑billion‑parameter model into 23 GiB. Nice.",
+    "stories": [
+      {
+        "kicker": "LLM Engine",
+        "headline": "Rust‑Metal engine runs 95B model in 23 GiB",
+        "body": "**Compact power play:** Inferrax, a Rust‑based LLM engine using Metal 4.1, fits a 95‑billion‑parameter Mixture‑of‑Experts model into 23 GiB of GPU memory. It shows you don’t need a data‑center to experiment with giant models.",
+        "why": "Engineers can prototype massive models on a single workstation, cutting hardware costs.",
+        "ids": [
+          "caf11fb46704aa2df64a428793016c771bc98203"
+        ]
+      },
+      {
+        "kicker": "Safety",
+        "headline": "Agent‑Venus adds safety to tiny experts",
+        "body": "**Safety by design:** The Agent‑Venus paper presents Mixture‑of‑Experts agents that co‑evolve environments and supervision, keeping unsafe behavior in check even at compact scales. Two variants, Agent‑Venus‑125BA6B and ‑35BA3B, demonstrate the approach.",
+        "why": "Safer small‑scale agents mean you can deploy them on edge devices without constant oversight.",
+        "ids": [
+          "32366c815f7c429d0914fecdc4bd90dafaa50bd7"
+        ]
+      },
+      {
+        "kicker": "Communication",
+        "headline": "ELPAC slashes token use by two‑thirds",
+        "body": "**Lean talk protocol:** ELPAC learns lightweight, human‑readable communication schemes that cut output tokens by about 64% while preserving task performance. Less chatter, same results.",
+        "why": "Reducing token traffic lowers inference cost and speeds up multi‑agent systems.",
+        "ids": [
+          "b9d72d6594cd68f71cfbd477553daa503608ca09"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Precision matters:** bfloat16 fine‑tuning cuts forgetting by 11.1 points versus float32.",
+        "id": "13b4b80f3b4db9b45755bbb9233a1d161405e89c"
+      },
+      {
+        "text": "**Grace boost:** New Grace CPU nodes deliver 2.2× memory bandwidth with half the power.",
+        "id": "57dc5104aaa6d3e7d57098fe3ae6109b322d9e75"
+      },
+      {
+        "text": "**DeepSpeed trending:** The library now has over 43 k stars for distributed training.",
+        "id": "0bceeeca737232a27e6948adc2ba22939edd0c24"
+      },
+      {
+        "text": "**FedSALTO filter:** New server‑side filter mitigates Byzantine attacks in label‑skewed federated learning.",
+        "id": "3d1c3748425adb0f1af5b355796e9bde3f909bd5"
+      },
+      {
+        "text": "**CVE timing:** Publish vulnerabilities Tuesday‑Thursday to shave timezone‑based dwell time.",
+        "id": "87958dcad381498bdb04a2f6a28e286e299ac91b"
+      }
+    ],
+    "number": {
+      "value": "95B",
+      "label": "parameters packed into 23 GiB memory",
+      "id": "caf11fb46704aa2df64a428793016c771bc98203"
+    },
+    "sign_off": "Catch you tomorrow, and keep those bits tidy.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "b8d67525af2177bc19ae702d8efaf7b53750ce9c",
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "url": "https://codeforces.com/contests/2305",
+      "source": "Codeforces",
+      "starts": "2026-12-24T14:35:00+00:00",
+      "detail": "ICPC contest, 2.5h, starts Thu 24 Dec 14:35 UTC"
+    },
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    },
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "url": "https://arxiv.org/abs/2612.39625v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-23T17:59:36+00:00",
+      "points": null,
+      "score": 10.5,
+      "id": "32366c815f7c429d0914fecdc4bd90dafaa50bd7",
+      "summary": "Agent-Venus introduces intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) that co‑evolve environments, execution harnesses, and supervision to improve safety at compact model scales.",
+      "detail": "The system uses a tri‑engine recursive self‑improvement loop that leverages failures and costly successes to build verifiable environments and process‑audited supervision. Safety is enforced through a unified taxonomy covering intent, evidence, and permission. The approach aims to reduce the typical safety tax of over‑refusal and capability regression.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+        "url": "https://arxiv.org/abs/2612.17087v1",
+        "date": "2026-12-11",
+        "id": "78ec64c44acbeae60cf500a55f2fda7c4feab917"
+      }
+    },
+    {
+      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.39602v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-23T17:46:12+00:00",
+      "points": null,
+      "score": 9.5,
+      "id": "13b4b80f3b4db9b45755bbb9233a1d161405e89c",
+      "summary": "Weight‑precision choices during fine‑tuning strongly affect forgetting, with bfloat16 storage consistently lowering forgetting compared to float32.",
+      "detail": "Self‑distillation fine‑tuning (SDFT) costs about 2.5 times the FLOPs of standard supervised fine‑tuning, yet reported forgetting reductions vary widely (11.1 vs 0.63 points) across studies. The authors show that keeping weights, gradients, and optimizer states in bfloat16, even when computation stays in the same precision, yields measurable forgetting mitigation. This suggests precision budgeting as a simple lever for preserving prior skills.",
+      "key_points": [
+        "2.5× FLOPs",
+        "11.1 points less forgetting",
+        "bfloat16 reduces forgetting"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "url": "https://arxiv.org/abs/2612.39676v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-23T18:26:43+00:00",
+      "points": null,
+      "score": 8.5,
+      "id": "b9d72d6594cd68f71cfbd477553daa503608ca09",
+      "summary": "ELPAC learns lightweight, human‑readable communication protocols that cut output token usage by 64% on average while keeping task performance comparable.",
+      "detail": "The framework optimizes three efficiency dimensions: sender output length, receiver processing effort, and architecture‑specific decoding cost, using curriculum‑based reflective optimization without updating model parameters. Experiments span five communication‑intensive tasks and five model configurations, showing consistent savings. Ablations indicate the reductions stem mainly from shorter messages rather than decoder speedups.",
+      "key_points": [
+        "64% token reduction"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.34111v1",
+        "date": "2026-12-22",
+        "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+      }
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-23T13:43:24+00:00",
+      "points": 318,
+      "score": 6.0,
+      "id": "caf11fb46704aa2df64a428793016c771bc98203",
+      "summary": "Inferrax is a Rust‑based LLM engine using Metal 4.1 that runs a 95‑billion‑parameter Mixture‑of‑Experts model within 23 GiB of GPU memory.",
+      "detail": "The project leverages Rust's safety and Metal's low‑level GPU access to achieve high memory efficiency, enabling large MoE models on consumer‑grade hardware. It is open‑source and positioned as a lightweight alternative to larger inference stacks, targeting developers who need fast, low‑memory LLM serving.",
+      "key_points": [
+        "95B parameters",
+        "23 GiB memory"
+      ],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/4101c6291ca562748fdcbfcb4c9f8bac7c668e63816fdacde9c712c100944628/erfanzar/inferrax",
+      "related": {}
+    },
+    {
+      "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+      "url": "https://arxiv.org/abs/2612.38503v1",
+      "source": "arXiv cs.DB",
+      "section": "cs-research",
+      "published": "2026-12-23T07:45:33+00:00",
+      "points": null,
+      "score": 3.5,
+      "id": "6b4c28fdb7bfca432318e27dcc141a7cebe3d18b",
+      "summary": "Farsight introduces a middleware layer that adds LLM‑generated virtual columns to standard SQL queries, enabling cross‑media analysis without modifying the database engine.",
+      "detail": "Each virtual column is defined with a domain and enrichment function; its values are populated on demand by an LLM, other ML models, or external APIs. The approach keeps existing SQL engines unchanged while extending query capabilities.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+          "url": "https://arxiv.org/abs/2612.39625v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-23T17:59:36+00:00",
+          "points": null,
+          "score": 10.5,
+          "id": "32366c815f7c429d0914fecdc4bd90dafaa50bd7",
+          "summary": "Agent-Venus introduces intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) that co‑evolve environments, execution harnesses, and supervision to improve safety at compact model scales.",
+          "detail": "The system uses a tri‑engine recursive self‑improvement loop that leverages failures and costly successes to build verifiable environments and process‑audited supervision. Safety is enforced through a unified taxonomy covering intent, evidence, and permission. The approach aims to reduce the typical safety tax of over‑refusal and capability regression.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+            "url": "https://arxiv.org/abs/2612.17087v1",
+            "date": "2026-12-11",
+            "id": "78ec64c44acbeae60cf500a55f2fda7c4feab917"
+          }
+        },
+        {
+          "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+          "url": "https://arxiv.org/abs/2612.39602v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-23T17:46:12+00:00",
+          "points": null,
+          "score": 9.5,
+          "id": "13b4b80f3b4db9b45755bbb9233a1d161405e89c",
+          "summary": "Weight‑precision choices during fine‑tuning strongly affect forgetting, with bfloat16 storage consistently lowering forgetting compared to float32.",
+          "detail": "Self‑distillation fine‑tuning (SDFT) costs about 2.5 times the FLOPs of standard supervised fine‑tuning, yet reported forgetting reductions vary widely (11.1 vs 0.63 points) across studies. The authors show that keeping weights, gradients, and optimizer states in bfloat16, even when computation stays in the same precision, yields measurable forgetting mitigation. This suggests precision budgeting as a simple lever for preserving prior skills.",
+          "key_points": [
+            "2.5× FLOPs",
+            "11.1 points less forgetting",
+            "bfloat16 reduces forgetting"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+          "url": "https://arxiv.org/abs/2612.39676v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-23T18:26:43+00:00",
+          "points": null,
+          "score": 8.5,
+          "id": "b9d72d6594cd68f71cfbd477553daa503608ca09",
+          "summary": "ELPAC learns lightweight, human‑readable communication protocols that cut output token usage by 64% on average while keeping task performance comparable.",
+          "detail": "The framework optimizes three efficiency dimensions: sender output length, receiver processing effort, and architecture‑specific decoding cost, using curriculum‑based reflective optimization without updating model parameters. Experiments span five communication‑intensive tasks and five model configurations, showing consistent savings. Ablations indicate the reductions stem mainly from shorter messages rather than decoder speedups.",
+          "key_points": [
+            "64% token reduction"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+            "url": "https://arxiv.org/abs/2612.34111v1",
+            "date": "2026-12-22",
+            "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+          }
+        },
+        {
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-23T13:43:24+00:00",
+          "points": 318,
+          "score": 6.0,
+          "id": "caf11fb46704aa2df64a428793016c771bc98203",
+          "summary": "Inferrax is a Rust‑based LLM engine using Metal 4.1 that runs a 95‑billion‑parameter Mixture‑of‑Experts model within 23 GiB of GPU memory.",
+          "detail": "The project leverages Rust's safety and Metal's low‑level GPU access to achieve high memory efficiency, enabling large MoE models on consumer‑grade hardware. It is open‑source and positioned as a lightweight alternative to larger inference stacks, targeting developers who need fast, low‑memory LLM serving.",
+          "key_points": [
+            "95B parameters",
+            "23 GiB memory"
+          ],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/4101c6291ca562748fdcbfcb4c9f8bac7c668e63816fdacde9c712c100944628/erfanzar/inferrax",
+          "related": {}
+        },
+        {
+          "title": "Model: zai-org/GLM-5.4",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-01T12:44:53.000Z",
+          "points": 668,
+          "score": 1.5,
+          "id": "8d83c6f157babb316475ec6d17c6438be247f038",
+          "summary": "The GLM‑5.4 model on Hugging Face has been downloaded 328 times and received 668 likes.",
+          "detail": "Hosted under the zai‑org organization, GLM‑5.4 is listed under the text‑generation task category. The download and like counts indicate moderate community interest, though no performance metrics are provided in the brief.",
+          "key_points": [
+            "328 downloads",
+            "668 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "FLOSS Weekly Episode 886: You Got Bruced",
+          "url": "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-23T19:30:19+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "f9eeecc1d29b710a496c6c21c16a8892ca3cbcfb",
+          "summary": "FLOSS Weekly Episode 886 discusses the Bruce Firmware, a community‑made workaround for Flipper Zero restrictions in Brazil.",
+          "detail": "Hosts Jonathan, Pr3y, and Pirata explore how pentesters reverse‑engineered and released firmware to restore functionality after regional limitations. The episode highlights open‑source hardware hacking and the role of community patches in maintaining device usability.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Wednesday",
+          "url": "https://lwn.net/Articles/1116170/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-23T14:11:12+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "cd82c0f77023775ec5c938e7fe7c7840ad837f2e",
+          "summary": "AlmaLinux, Debian, and Fedora issued security updates for dozens of packages including kernel, glibc, and nodejs versions 24 and 26.",
+          "detail": "The updates cover core system libraries, runtimes, and user applications across the three distributions, aiming to patch known vulnerabilities. Administrators should apply them promptly to maintain system integrity.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Larson: How does your timezone affect CVE dwell times?",
+          "url": "https://lwn.net/Articles/1116171/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-23T14:37:56+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "87958dcad381498bdb04a2f6a28e286e299ac91b",
+          "summary": "Seth Larson advises publishing CVEs on Monday‑Thursday, especially Tuesday, to minimize timezone‑based dwell time discrepancies.",
+          "detail": "His analysis shows Friday and Saturday releases cause the largest gaps between regions, delaying patch application in some zones. While operational constraints may limit timing choices, considering global impact can reduce exposure.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Two stable kernels to spread holiday cheer",
+          "url": "https://lwn.net/Articles/1115828/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-23T14:01:53+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "19d32baaebc947dad2772d8b370f4e94cf9054bc",
+          "summary": "Linux stable kernels 7.3.11 and 6.18.71 have been released, containing multiple important fixes.",
+          "detail": "Both versions address security and stability issues across the tree. Users are encouraged to upgrade to benefit from the patches, especially on systems running the corresponding major releases.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Stable kernels for Saturday",
+            "url": "https://lwn.net/Articles/1115166/",
+            "date": "2026-12-20",
+            "id": "4cbe7e07ab28cee306c92b875212a83a5bb3dc13"
+          }
+        },
+        {
+          "title": "[$] 25 years of iterables and iterators in Python",
+          "url": "https://lwn.net/Articles/1115141/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-23T14:38:37+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "15e44308b9b8b26df11cc1ce9408295332ffec4a",
+          "summary": "Python's iterator protocol, introduced in version 2.2 (December 2001), underlies for‑loops, comprehensions, and unpacking, yet is rarely taught in introductory courses.",
+          "detail": "The protocol enables utilities like enumerate() and reversed() and involves design trade‑offs that still surprise developers. Its longevity reflects its success in abstracting iteration details from most users.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] LWN's 2026 retrospective",
+          "url": "https://lwn.net/Articles/1113188/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-23T17:30:02+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "c6832c3c1c014a20808a9ca4ae1ed48f4c472b4b",
+          "summary": "LWN reflects on its 2026 predictions, noting many missed forecasts but a generally eventful year.",
+          "detail": "The retrospective highlights significant developments across the tech landscape while humorously acknowledging inaccurate forecasts made earlier in the year.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+          "url": "https://arxiv.org/abs/2612.38503v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-23T07:45:33+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "6b4c28fdb7bfca432318e27dcc141a7cebe3d18b",
+          "summary": "Farsight introduces a middleware layer that adds LLM‑generated virtual columns to standard SQL queries, enabling cross‑media analysis without modifying the database engine.",
+          "detail": "Each virtual column is defined with a domain and enrichment function; its values are populated on demand by an LLM, other ML models, or external APIs. The approach keeps existing SQL engines unchanged while extending query capabilities.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Evaluating Energy and Performance on a MareNostrum Partition Based on NVIDIA Grace",
+          "url": "https://arxiv.org/abs/2612.39342v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-23T15:25:58+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "57dc5104aaa6d3e7d57098fe3ae6109b322d9e75",
+          "summary": "Grace CPU nodes on MareNostrum 5 deliver 2.2× higher memory bandwidth than Intel Sapphire Rapids nodes while consuming 330‑590 W versus 690‑940 W in scientific workloads.",
+          "detail": "Micro‑benchmarks and four applications (Alya, GROMACS, OpenFOAM, Quantum ESPRESSO) were run up to 32 nodes with per‑run energy measurement. Grace nodes were faster on a few nodes for three apps but showed poorer scaling at larger node counts.",
+          "key_points": [
+            "2.2× memory bandwidth",
+            "330‑590 W power",
+            "690‑940 W power"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks",
+          "url": "https://arxiv.org/abs/2612.38512v1",
+          "source": "arXiv cs.LG",
+          "section": "cs-research",
+          "published": "2026-12-23T07:51:09+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "3d1c3748425adb0f1af5b355796e9bde3f909bd5",
+          "summary": "FedSALTO introduces a server‑side, proxy‑data‑free filter that attenuates both low and excessively high alignment of client updates in label‑skewed federated learning under Byzantine attacks.",
+          "detail": "The method combines a support‑aware classification loss with entropy‑adaptive non‑target distillation, and provides a theoretical analysis contrasting cross‑entropy gradients with restricted‑softmax orthogonality, yielding an exact selective‑attenuation identity for update filtering.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+            "url": "https://arxiv.org/abs/2612.26614v1",
+            "date": "2026-12-17",
+            "id": "7ed25925c3c35e49d8eefe228b9074cd31c6e03b"
+          }
+        },
+        {
+          "title": "Loosely Coupled Quantum-HPC Hybrid Computing on the Miyabi Supercomputer: Experience with SQC and Prefect",
+          "url": "https://arxiv.org/abs/2612.39019v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-23T12:45:10+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "086bef2ace44b98ba5d3624e37e246fbd9cfcd5b",
+          "summary": "A hybrid quantum‑HPC platform on the Miyabi supercomputer integrates SQC and a Prefect‑based workflow to route jobs from HPC nodes to IBM and Quantinuum quantum systems.",
+          "detail": "The platform supports routes from Qiskit to CUDA‑Q, with compatibility determined by the OpenQASM version produced. SQC was ported to both Miyabi partitions, and the workflow runs on the mdx cloud using the open‑source qcsc‑prefect framework.",
+          "key_points": [
+            "five programming routes"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Runtime and Power Prediction for OpenFOAM on New AMD EPYC Processors with Gaussian Process Surrogates",
+          "url": "https://arxiv.org/abs/2612.38911v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-23T11:47:30+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "92c1fe8f660620f20a07a73a5a269b45a0489ace",
+          "summary": "A Gaussian‑process surrogate predicts OpenFOAM runtime with 5.5% median error and power with 0.4% error on AMD EPYC Zen 4/5 systems, outperforming gradient‑boosted trees.",
+          "detail": "The model’s 95% prediction intervals cover 95% of observed runs, and for unseen mesh sizes the GP error remains low (6.5%) compared to 18% for trees. Optimal configurations are identified within run‑to‑run noise bounds.",
+          "key_points": [
+            "5.5% median runtime error",
+            "0.4% power error",
+            "6.5% unmeasured mesh error"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+          "url": "https://arxiv.org/abs/2612.38895v1",
+          "source": "arXiv cs.AI",
+          "section": "cs-research",
+          "published": "2026-12-23T11:40:25+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "16a783c14d64a78fe40624a9c4c0683b169e1473",
+          "summary": "The paper proposes intent‑driven OS capabilities to dynamically authorize AI agents based on task‑specific resource needs, addressing vulnerabilities like prompt injection.",
+          "detail": "Current static, identity‑based models are inadequate for agents whose behavior changes with context. Intent‑driven capabilities aim to derive permissions at runtime, reducing risk of unauthorized actions such as data exfiltration.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "deepspeedai/DeepSpeed",
+          "url": "https://github.com/deepspeedai/DeepSpeed",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 43506,
+          "score": 2.5,
+          "id": "0bceeeca737232a27e6948adc2ba22939edd0c24",
+          "summary": "DeepSpeed is a Python library that optimizes distributed training and inference for deep learning models.",
+          "detail": "The library provides memory‑efficient parallelism, mixed‑precision support, and performance‑boosting kernels, simplifying large‑scale model development across multiple GPUs or nodes.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/311993471a8dd86833d52ae49771f0460e2fb1e568c97400ee84c0fc28ba09d2/deepspeedai/DeepSpeed",
+          "related": {}
+        },
+        {
+          "title": "gohugoio/hugo",
+          "url": "https://github.com/gohugoio/hugo",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 91021,
+          "score": 2.5,
+          "id": "9c3d91fc0de52c4026e889c5e4eb52e4463a1d4d",
+          "summary": "Hugo is a static site generator marketed as the world’s fastest framework for building websites.",
+          "detail": "Hugo compiles markdown content into static HTML using Go templates, enabling rapid site builds without a server runtime. It supports multilingual sites, taxonomies, and a flexible content architecture, making it popular for documentation and blogs. The claim of speed stems from its compiled nature and efficient file handling.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/11180687/9d3d8200-abf2-11e9-803c-4cdfde0d22e5",
+          "related": {}
+        },
+        {
+          "title": "mrdoob/three.js",
+          "url": "https://github.com/mrdoob/three.js",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 122453,
+          "score": 2.5,
+          "id": "e687808158bb516907d3546e7dac831e2578b5ab",
+          "summary": "Three.js is a JavaScript library that provides tools for creating and rendering 3D graphics in web browsers.",
+          "detail": "The library abstracts WebGL calls, offering a scene graph, cameras, lights, and geometry primitives. It is widely used for interactive visualizations, games, and educational demos, and integrates with popular frameworks like React via react-three-fiber. Continuous updates add support for newer WebGL features and performance optimizations.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/576201/6c52fa00-6238-11eb-8763-f36f6e226bba",
+          "related": {}
+        },
+        {
+          "title": "streamlit/streamlit",
+          "url": "https://github.com/streamlit/streamlit",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 46950,
+          "score": 2.5,
+          "id": "1d43582efa98bb66b347a04311362e5e585a9c3f",
+          "summary": "Streamlit is a Python framework for building data apps and dashboards with minimal code.",
+          "detail": "Developers write plain Python scripts that Streamlit turns into interactive web interfaces, handling UI widgets, live updates, and caching automatically. It targets data scientists who want to prototype visualizations without front‑end expertise. Recent releases add support for custom components and improved theming.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/204086862/a041ee1f-4650-499c-9319-8fb4778229e6",
+          "related": {}
+        },
+        {
+          "title": "Lightning-AI/pytorch-lightning",
+          "url": "https://github.com/Lightning-AI/pytorch-lightning",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 31564,
+          "score": 2.0,
+          "id": "12e93aa9424a8b1b7a9038839727812bd08b4258",
+          "summary": "PyTorch Lightning enables training, pretraining, and finetuning of AI models on from one to thousands of GPUs without code changes.",
+          "detail": "The library abstracts distributed training boilerplate, offering a high‑level Trainer API that manages device placement, checkpointing, and logging. It works with any PyTorch model, supporting mixed precision, gradient accumulation, and various hardware backends. The claim of zero code changes relies on its modular design and automatic scaling.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/178626720/7eaddebb-17d3-4a19-8fc8-55f2ad6d456a",
+          "related": {}
+        },
+        {
+          "title": "alphaXiv/OpenResearch",
+          "url": "https://github.com/alphaXiv/OpenResearch",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 8993,
+          "score": 2.0,
+          "id": "80e4f50f1b8d7580bef65576815ac31d9aa9d7a5",
+          "summary": "OpenResearch is a Rust project that turns coding agents into research agents.",
+          "detail": "The toolkit provides abstractions for agents to autonomously browse literature, extract data, and generate summaries, aiming to automate parts of the research workflow. It integrates with language models and web‑scraping utilities, and is designed for extensibility via Rust’s safety guarantees. Early adopters use it for literature reviews and hypothesis generation.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/485f50843e64d7bea9030f471a3b08d5e25a3d4ce4dc361c9e89dea16eedeea6/alphaXiv/OpenResearch",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
