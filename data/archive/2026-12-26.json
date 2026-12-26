@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T08:54:26+00:00",
+  "stats": {
+    "fetched": 137,
+    "new_after_dedupe": 93,
+    "published": 14,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 9,
+      "supported": 9,
+      "dropped": 0,
+      "unverifiable": 0,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Ruby finally shed some RAM, and Debian’s scheduler just got a surprise guest.",
+    "stories": [
+      {
+        "kicker": "Embedded",
+        "headline": "Ruby 4.1 cuts memory, adds post‑quantum crypto",
+        "body": "**Ruby 4.1 lands:** the new release trims memory use, bundles post‑quantum cryptography, and speeds up parallel jobs with ZJIT tweaks. It’s a modest upgrade that feels like a performance‑boost cheat code.",
+        "why": "Less RAM and stronger crypto help you ship tighter services on any server.",
+        "ids": [
+          "63f1d092a70db3ff1022e361b0b1131883f50986"
+        ]
+      },
+      {
+        "kicker": "Security",
+        "headline": "Debian’s anacron backdoor spans six versions",
+        "body": "**Backdoor uncovered:** Debian’s anacron packages 2.3‑46 through 2.3‑53 carry a hidden entry point introduced in a Dec 2025 bug‑fix. The flaw survived multiple updates before being flagged.",
+        "why": "If your cron jobs run on Debian, attackers could execute code silently.",
+        "ids": [
+          "68425a5e2dcab8e930f24c28f666a11af2291a1d"
+        ]
+      },
+      {
+        "kicker": "AI & ML",
+        "headline": "Tencent’s Hy4.1‑flash hits 3K downloads",
+        "body": "**Flash model released:** Tencent rolled out Hy4.1‑flash, an image‑text‑to‑text transformer that’s already been pulled down 2,967 times on Hugging Face. It blends vision and language in a single pass.",
+        "why": "A ready‑to‑use multimodal model speeds up prototype pipelines.",
+        "ids": [
+          "f5d6aab6aa8aa328281a2d9c040473db04ed6045"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Self‑written compiler:** A hobbyist published a Ruby‑to‑binary compiler on Hacker News.",
+        "id": "f620fcba7fd7723ae5864225c79303cefe75ee74"
+      },
+      {
+        "text": "**AI assistant Octop:** TencentCloud’s Octop runs multiple agents locally, written in Python.",
+        "id": "e2fd3d80ed7c3bcfb802b552ae086c12140565af"
+      },
+      {
+        "text": "**Offdesk agents:** Rust project offdesk lets personal hardware host Claude, Codex, and Antigravity models.",
+        "id": "fada8cc7c6fbda9e9b830f48dcfee23fa1c2ba3f"
+      },
+      {
+        "text": "**Kite CLI:** Rust‑based terminal UI for Zerodha’s Kite trading platform.",
+        "id": "5c874dbd9122407a243b086183747d42717d34eb"
+      },
+      {
+        "text": "**SciPy trending:** The core scientific Python library tops GitHub’s trending list.",
+        "id": "9271105cefe16556e0a9edb3d5a70ff86e974fe9"
+      },
+      {
+        "text": "**ESP8266 DNS blocker:** Low‑cost microcontroller replicates Pi‑Hole ad‑blocking.",
+        "id": "1f73af4b710fd817ac3799f3dfaf146d833970f2"
+      }
+    ],
+    "number": {
+      "value": "2,967",
+      "label": "downloads for Hy4.1‑flash model on Hugging Face",
+      "id": "f5d6aab6aa8aa328281a2d9c040473db04ed6045"
+    },
+    "sign_off": "Catch you tomorrow—same code, fresher jokes.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "960b60c7fb200299f89edbf7c962002e23a31948",
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "url": "https://codeforces.com/contests/2300",
+      "source": "Codeforces",
+      "starts": "2026-12-26T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Sat 26 Dec 14:35 UTC"
+    },
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "source": "Hacker News",
+      "section": "cs-research",
+      "published": "2026-12-25T20:05:39+00:00",
+      "points": 142,
+      "score": 4.0,
+      "id": "f620fcba7fd7723ae5864225c79303cefe75ee74",
+      "summary": "A developer released a self‑written Ruby compiler, turning Ruby source into executable code.",
+      "detail": "The compiler translates Ruby syntax directly to machine code without relying on the standard MRI interpreter, aiming for performance gains and deeper language understanding. It serves as an educational resource for compiler construction and Ruby internals.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1116495/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2026-12-25T14:24:02+00:00",
+      "points": null,
+      "score": 3.0,
+      "id": "72acd506bf36d9f210a4ae1637ed904f4102fdc9",
+      "summary": "Security updates were issued on Friday for Debian, Fedora, Mageia, SUSE, and Ubuntu, covering dozens of packages including kernel, ffmpeg, and firefox.",
+      "detail": "The updates address vulnerabilities across a wide range of components such as networking tools, container runtimes, and desktop applications. Each distribution released its own advisory, but the list aggregates the affected packages for quick reference.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "TencentCloud/Octop",
+      "url": "https://github.com/TencentCloud/Octop",
+      "source": "GitHub trending · python",
+      "section": "repos",
+      "published": null,
+      "points": 14037,
+      "score": 3.0,
+      "id": "e2fd3d80ed7c3bcfb802b552ae086c12140565af",
+      "summary": "TencentCloud/Octop is a self‑hosted AI assistant supporting multiple users and agents, written in Python.",
+      "detail": "Octop provides a framework for building conversational agents that can operate locally, avoiding cloud dependencies. It includes tools for managing user sessions and orchestrating interactions between different AI modules.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/f7677c79275cb4c60e59757b0583a845a7410d3388228db10cc94a260f6b8838/TencentCloud/Octop",
+      "related": {}
+    },
+    {
+      "title": "zalify/offdesk",
+      "url": "https://github.com/zalify/offdesk",
+      "source": "GitHub trending · rust",
+      "section": "repos",
+      "published": null,
+      "points": 308,
+      "score": 3.0,
+      "id": "fada8cc7c6fbda9e9b830f48dcfee23fa1c2ba3f",
+      "summary": "zalify/offdesk runs a team of AI agents on personal hardware, integrating Claude Code, Codex, and Antigravity models.",
+      "detail": "The Rust‑based project enables offline multi‑agent workflows, letting developers experiment with advanced code‑generation models without external APIs. It emphasizes privacy and control by keeping all processing in‑house.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/4ac25fd0bf9a5530723cae16000b6d3e4eaee7a1faa9dd300d4ace4556f2a1ca/zalify/offdesk",
+      "related": {}
+    },
+    {
+      "title": "zerodha/kite-cli",
+      "url": "https://github.com/zerodha/kite-cli",
+      "source": "GitHub trending · rust",
+      "section": "repos",
+      "published": null,
+      "points": 229,
+      "score": 3.0,
+      "id": "5c874dbd9122407a243b086183747d42717d34eb",
+      "summary": "zerodha/kite-cli offers a command‑line interface and terminal UI for the Zerodha Kite trading platform.",
+      "detail": "Implemented in Rust, the tool lets users place orders, view market data, and manage portfolios directly from the terminal, streamlining trading workflows for power users.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/916df098466e3992b1f4422fa4edb0f063c78973a0dc613028e407849fc36a29/zerodha/kite-cli",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Model: tencent/Hy4.1-flash",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-22T12:27:47.000Z",
+          "points": 365,
+          "score": 1.5,
+          "id": "f5d6aab6aa8aa328281a2d9c040473db04ed6045",
+          "summary": "Tencent released the Hy4.1-flash model, an image‑text‑to‑text transformer with 2,967 downloads and 365 likes on Hugging Face.",
+          "detail": "The model targets multimodal generation, converting images and accompanying text into textual output. It joins Tencent's recent AI offerings and is listed under the trending section, indicating community interest.",
+          "key_points": [
+            "2,967 downloads",
+            "365 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Security updates for Friday",
+          "url": "https://lwn.net/Articles/1116495/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-25T14:24:02+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "72acd506bf36d9f210a4ae1637ed904f4102fdc9",
+          "summary": "Security updates were issued on Friday for Debian, Fedora, Mageia, SUSE, and Ubuntu, covering dozens of packages including kernel, ffmpeg, and firefox.",
+          "detail": "The updates address vulnerabilities across a wide range of components such as networking tools, container runtimes, and desktop applications. Each distribution released its own advisory, but the list aggregates the affected packages for quick reference.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Anacron backdoor discovered in Debian",
+          "url": "https://lwn.net/Articles/1116500/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-25T17:18:31+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "68425a5e2dcab8e930f24c28f666a11af2291a1d",
+          "summary": "A backdoor was discovered in Debian's anacron packages version 2.3-46 through 2.3-53, introduced in a December 2025 bug‑fix update.",
+          "detail": "The vulnerability was reported by Charlie Schaezlein and includes a Python script to test systems. Ubuntu has already provided a patched package, while Debian has not yet issued a security advisory or updated the packages.",
+          "key_points": [
+            "Affected versions 2.3-46 to 2.3-53",
+            "Added Dec 2025"
+          ],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Ruby 4.1 released",
+          "url": "https://lwn.net/Articles/1116502/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-25T17:25:31+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "63f1d092a70db3ff1022e361b0b1131883f50986",
+          "summary": "Ruby 4.1.0 was released, featuring reduced memory usage, post‑quantum cryptography support, improved parallel execution, and ZJIT performance enhancements.",
+          "detail": "The release continues the annual Christmas update tradition and builds on the ZJIT JIT compiler introduced in Ruby 4.0. The added PQC support prepares the language for emerging cryptographic standards.",
+          "key_points": [
+            "Version 4.1.0"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
+          "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-26T00:00:00+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "1f73af4b710fd817ac3799f3dfaf146d833970f2",
+          "summary": "An ESP8266‑based DNS blocker replicates Pi‑Hole style ad‑blocking on a low‑cost microcontroller.",
+          "detail": "The project demonstrates that modern microcontrollers can handle network‑level filtering, offering a compact alternative to Raspberry Pi setups for home or hobbyist environments.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
+          "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-25T15:00:49+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "b58c69e2c025d0fca2c1960481101941eed3ebb2",
+          "summary": "Egg Boy Color is a handheld game system designed to fit in a tiny form factor while supporting full game sessions.",
+          "detail": "Targeted at students and on‑the‑go gamers, the device emphasizes portability without sacrificing playability, continuing the trend of miniature gaming hardware.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg",
+          "related": {}
+        },
+        {
+          "title": "It’s a Christmas E-ink Bauble Miracle!",
+          "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-25T21:00:07+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "b5ccc22fad3055427551096c0d7c419c72cdf080",
+          "summary": "Carl Bugeja created a custom Christmas e‑ink bauble for his wife’s collection, showcasing a DIY approach to festive wearables.",
+          "detail": "The project repurposes an e‑ink display inside a traditional bauble form factor, allowing programmable animations or messages. Bugeja documented the hardware hacks and software needed to drive the display, offering a template for hobbyists interested in low‑power, seasonal electronics.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "I Built a Ruby Compiler",
+          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-25T20:05:39+00:00",
+          "points": 142,
+          "score": 4.0,
+          "id": "f620fcba7fd7723ae5864225c79303cefe75ee74",
+          "summary": "A developer released a self‑written Ruby compiler, turning Ruby source into executable code.",
+          "detail": "The compiler translates Ruby syntax directly to machine code without relying on the standard MRI interpreter, aiming for performance gains and deeper language understanding. It serves as an educational resource for compiler construction and Ruby internals.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "TencentCloud/Octop",
+          "url": "https://github.com/TencentCloud/Octop",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 14037,
+          "score": 3.0,
+          "id": "e2fd3d80ed7c3bcfb802b552ae086c12140565af",
+          "summary": "TencentCloud/Octop is a self‑hosted AI assistant supporting multiple users and agents, written in Python.",
+          "detail": "Octop provides a framework for building conversational agents that can operate locally, avoiding cloud dependencies. It includes tools for managing user sessions and orchestrating interactions between different AI modules.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/f7677c79275cb4c60e59757b0583a845a7410d3388228db10cc94a260f6b8838/TencentCloud/Octop",
+          "related": {}
+        },
+        {
+          "title": "zalify/offdesk",
+          "url": "https://github.com/zalify/offdesk",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 308,
+          "score": 3.0,
+          "id": "fada8cc7c6fbda9e9b830f48dcfee23fa1c2ba3f",
+          "summary": "zalify/offdesk runs a team of AI agents on personal hardware, integrating Claude Code, Codex, and Antigravity models.",
+          "detail": "The Rust‑based project enables offline multi‑agent workflows, letting developers experiment with advanced code‑generation models without external APIs. It emphasizes privacy and control by keeping all processing in‑house.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/4ac25fd0bf9a5530723cae16000b6d3e4eaee7a1faa9dd300d4ace4556f2a1ca/zalify/offdesk",
+          "related": {}
+        },
+        {
+          "title": "zerodha/kite-cli",
+          "url": "https://github.com/zerodha/kite-cli",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 229,
+          "score": 3.0,
+          "id": "5c874dbd9122407a243b086183747d42717d34eb",
+          "summary": "zerodha/kite-cli offers a command‑line interface and terminal UI for the Zerodha Kite trading platform.",
+          "detail": "Implemented in Rust, the tool lets users place orders, view market data, and manage portfolios directly from the terminal, streamlining trading workflows for power users.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/916df098466e3992b1f4422fa4edb0f063c78973a0dc613028e407849fc36a29/zerodha/kite-cli",
+          "related": {}
+        },
+        {
+          "title": "nasa/fprime",
+          "url": "https://github.com/nasa/fprime",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 11974,
+          "score": 2.5,
+          "id": "a3d64cabf938f50be3f73161208255dc16013c05",
+          "summary": "nasa/fprime is a C++ framework for developing flight software and embedded systems.",
+          "detail": "F´ provides modular components, a build system, and runtime services tailored to aerospace applications, facilitating reuse and verification across missions.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/a1e7381293750546b7854aee89dd4c18a1660642bdef1cd40919f9d8130ddf38/nasa/fprime",
+          "related": {}
+        },
+        {
+          "title": "scipy/scipy",
+          "url": "https://github.com/scipy/scipy",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 15357,
+          "score": 2.5,
+          "id": "9271105cefe16556e0a9edb3d5a70ff86e974fe9",
+          "summary": "SciPy library main repository is trending on GitHub for Python.",
+          "detail": "SciPy provides a collection of numerical algorithms and domain-specific toolboxes for scientific computing in Python. The repository hosts the core code, documentation, and issue tracker, and serves as the central hub for contributions and releases.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/3ce99f3efda12cfc97f9bca9757a4c7db61b8c4ca442e0d5e54f45ea2ac82927/scipy/scipy",
+          "related": {}
+        },
+        {
+          "title": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 771,
+          "score": 2.5,
+          "id": "f1d229086fa491eae5656980f1d808d370ad105f",
+          "summary": "thisnick/agent-wechat is an open‑source alternative WeChat client for desktop, CLI, API, and AI agents.",
+          "detail": "The project, named OpenClaw, supports multiple interaction modes, enabling scriptable automation and integration with AI agents. It is written in Rust and aims to provide a lightweight, extensible client for developers and power users.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/d71a093a6d5d74fa9fbba847a416deac96b1dc9d78d5ff46347a7f5f6a8c5279/thisnick/agent-wechat",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
