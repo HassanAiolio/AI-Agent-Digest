@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:11:49+00:00",
+  "stats": {
+    "fetched": 128,
+    "new_after_dedupe": 86,
+    "published": 16,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 10,
+      "supported": 10,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. A 72.9M model cracked the reasoning leaderboard while your ESP32 just got a new tracking job.",
+    "stories": [
+      {
+        "kicker": "AI models",
+        "headline": "Tiny model tops reasoning benchmarks",
+        "body": "**State‑of‑the‑art reasoning:** A 72.9 million‑parameter language model now beats larger rivals on frontier tests. It proves size isn’t everything for pure logic.",
+        "why": "Engineers can prototype high‑quality reasoning with a fraction of the compute budget.",
+        "ids": [
+          "2dd5cb59a388c73958ddb5b16b8719aafafa97fc"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "ESP32 powers open‑source vehicle tracker",
+        "body": "**DIY telematics:** Hackaday showcases a modern tracker built around the ESP32, handling GPS, cellular, and OTA updates without a proprietary stack.",
+        "why": "You can add real‑time fleet monitoring to any project without buying a black‑box module.",
+        "ids": [
+          "7dba4d8f7dd2077aee01886c3258bdf48c032aa6"
+        ]
+      },
+      {
+        "kicker": "Compilers",
+        "headline": "C/C++ compiler claims Light‑speed builds",
+        "body": "**Faster than Light:** A discussion on Hacker News highlights a new C/C++ compiler that reportedly outpaces the existing fast‑build tool named Light.",
+        "why": "Faster compile cycles shave minutes off CI pipelines, boosting developer productivity.",
+        "ids": [
+          "a6001367cfe0bbfe0440e32377e588c5da9dbdf1"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Image‑to‑text model:** inclusionAI released Ling‑3.3‑flash, now 1,283 downloads.",
+        "id": "559dfe99a606bade95dc42fe54da31be82ada4ce"
+      },
+      {
+        "text": "**Telegram library:** TDLib tops C++ trending with 9,427 stars.",
+        "id": "f4937f69f680c83b577146608560a160c99ac95c"
+      },
+      {
+        "text": "**Super‑charged font OS:** Shellvetica runs a Unix‑like shell from a font file.",
+        "id": "5f80ca46c924fbaecea286f4108190d73cf56024"
+      },
+      {
+        "text": "**Atari HDMI adapter:** New board gives classic 2600 games a clean TV signal.",
+        "id": "212c469221ac0365895fa468c8cd23b3a3d385a7"
+      }
+    ],
+    "number": {
+      "value": "4B",
+      "label": "parameters in NVIDIA's Dory2.0 text‑generation model",
+      "id": "de4fc503b115e06d5966324b602ac83e03a45570"
+    },
+    "sign_off": "Catch you tomorrow, and keep those builds speedy",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    },
+    {
+      "id": "82f4542942f8183c5d709e8851e858776234fdc0",
+      "title": "Hello 2027",
+      "url": "https://codeforces.com/contests/2306",
+      "source": "Codeforces",
+      "starts": "2027-01-05T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 05 Jan 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "Hacker News",
+      "section": "ai-ml",
+      "published": "2026-12-26T15:29:30+00:00",
+      "points": 235,
+      "score": 6.0,
+      "id": "2dd5cb59a388c73958ddb5b16b8719aafafa97fc",
+      "summary": "A 72.9 million‑parameter language model achieves state‑of‑the‑art reasoning performance on frontier benchmarks.",
+      "detail": "The model, dubbed Superintelligence 1, focuses on complex reasoning tasks and surpasses prior open models in benchmark scores. It is released under an open license, enabling community evaluation and fine‑tuning.",
+      "key_points": [
+        "72.9M parameters"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/35ca37edbc3093c9768546ee731bd3088ce6b452c2267f46f53465844437985d/CyberTofue/Superintelligence-1",
+      "related": {}
+    },
+    {
+      "title": "Open Source, Modern Vehicle Tracking",
+      "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-26T21:00:22+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "7dba4d8f7dd2077aee01886c3258bdf48c032aa6",
+      "summary": "Hackaday reports a modern open‑source vehicle‑tracking system built around the ESP32 microcontroller.",
+      "detail": "The design leverages the ESP32’s low‑power Wi‑Fi and Bluetooth to stream GPS data to a cloud backend, reducing hardware cost compared to legacy telematics solutions. Source files and schematics are publicly available.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png",
+      "related": {}
+    },
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "source": "Hacker News",
+      "section": "cs-research",
+      "published": "2026-12-26T20:23:20+00:00",
+      "points": 158,
+      "score": 4.0,
+      "id": "a6001367cfe0bbfe0440e32377e588c5da9dbdf1",
+      "summary": "A discussion on Hacker News mentions a C/C++ compiler claimed to be faster than Light.",
+      "detail": "The post references a compiler project that aims to reduce compilation times compared to existing tools, though no performance metrics are provided in the brief.",
+      "key_points": [],
+      "tag": "Analysis",
+      "highlight": true,
+      "image": "https://rysana.com/og?title=FTLC&description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
+      "related": {}
+    },
+    {
+      "title": "UKGovernmentBEIS/inspect_ai",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "source": "GitHub trending · python",
+      "section": "repos",
+      "published": null,
+      "points": 3680,
+      "score": 2.5,
+      "id": "22f0f872fd6d354385678862475e2a9516a6eade",
+      "summary": "Inspect is an open-source Python framework for evaluating large language models.",
+      "detail": "Hosted on GitHub under the UKGovernmentBEIS organization, the library provides standardized benchmarks, metrics, and utilities to assess LLM performance across tasks, facilitating reproducible research and comparison.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/d21a3020f03e8955955484a748bb7859a1fbf63524e4d9219aaf98a3dee2c3d5/UKGovernmentBEIS/inspect_ai",
+      "related": {}
+    },
+    {
+      "title": "tdlib/td",
+      "url": "https://github.com/tdlib/td",
+      "source": "GitHub trending · c++",
+      "section": "repos",
+      "published": null,
+      "points": 9427,
+      "score": 2.5,
+      "id": "f4937f69f680c83b577146608560a160c99ac95c",
+      "summary": "TDLib is a cross‑platform C++ library for building Telegram client applications.",
+      "detail": "The library abstracts Telegram's API, handling networking, updates, and data storage, enabling developers to create custom clients on desktop, mobile, and embedded systems with minimal boilerplate.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/9d18dae928a45b8c7a0a3c0562e609dda9d745b682f5da29baae8ad1e05208dc/tdlib/td",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-26T15:29:30+00:00",
+          "points": 235,
+          "score": 6.0,
+          "id": "2dd5cb59a388c73958ddb5b16b8719aafafa97fc",
+          "summary": "A 72.9 million‑parameter language model achieves state‑of‑the‑art reasoning performance on frontier benchmarks.",
+          "detail": "The model, dubbed Superintelligence 1, focuses on complex reasoning tasks and surpasses prior open models in benchmark scores. It is released under an open license, enabling community evaluation and fine‑tuning.",
+          "key_points": [
+            "72.9M parameters"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/35ca37edbc3093c9768546ee731bd3088ce6b452c2267f46f53465844437985d/CyberTofue/Superintelligence-1",
+          "related": {}
+        },
+        {
+          "title": "Model: inclusionAI/Ling-3.3-flash",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-24T06:30:25.000Z",
+          "points": 395,
+          "score": 1.5,
+          "id": "559dfe99a606bade95dc42fe54da31be82ada4ce",
+          "summary": "inclusionAI released Ling‑3.3‑flash, an image‑to‑text model on Hugging Face.",
+          "detail": "The model converts images into textual descriptions and is part of the inclusionAI series targeting low‑resource environments. It is available for immediate use via the HF inference API.",
+          "key_points": [
+            "1,283 downloads",
+            "395 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
+          "related": {}
+        },
+        {
+          "title": "Model: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-22T16:14:25.000Z",
+          "points": 415,
+          "score": 1.5,
+          "id": "de4fc503b115e06d5966324b602ac83e03a45570",
+          "summary": "NVIDIA published Dory2.0‑4B‑GGUF, a 4‑billion‑parameter text‑generation model on Hugging Face.",
+          "detail": "The GGUF‑formatted model is optimized for fast inference on consumer GPUs and integrates with the NVIDIA NeMo toolkit. It targets developers needing compact yet capable language generation.",
+          "key_points": [
+            "4B parameters",
+            "83,656 downloads",
+            "415 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Open Source, Modern Vehicle Tracking",
+          "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-26T21:00:22+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "7dba4d8f7dd2077aee01886c3258bdf48c032aa6",
+          "summary": "Hackaday reports a modern open‑source vehicle‑tracking system built around the ESP32 microcontroller.",
+          "detail": "The design leverages the ESP32’s low‑power Wi‑Fi and Bluetooth to stream GPS data to a cloud backend, reducing hardware cost compared to legacy telematics solutions. Source files and schematics are publicly available.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png",
+          "related": {}
+        },
+        {
+          "title": "Almighty Magnet Leads The Field",
+          "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-27T03:00:41+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "9ef777eba629b0bd73a5804eae9f4224779d7531",
+          "summary": "Zenno Astronautics unveiled the Almighty Magnet, a superconducting testbed for satellite attitude control.",
+          "detail": "The device demonstrates magnetic torque generation without moving parts, promising longer mission lifetimes. Details were highlighted in an IEEE Spectrum article covering its experimental results.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg",
+          "related": {}
+        },
+        {
+          "title": "Excuse Me While I Boot My Font",
+          "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-26T18:00:07+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "5f80ca46c924fbaecea286f4108190d73cf56024",
+          "summary": "Hackaday introduces Shellvetica, a portable Unix‑like OS implemented entirely as a font.",
+          "detail": "Shellvetica runs in any environment that can render fonts, but interaction is limited—users cannot press Enter and must rely on mouse clicks for commands. It showcases creative constraints in software design.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
+          "related": {}
+        },
+        {
+          "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+          "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-26T15:00:40+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "23d0a9560467a6eba84e197559b3050fd39715e5",
+          "summary": "A .GIF image of the game DOOM contains a hidden, fully playable DOOM executable.",
+          "detail": "The hack demonstrates embedding an entire game within a single animated image file, showcasing extreme data compression and steganography techniques. It highlights how modern storage can hold content once limited to floppy disks, and serves as a novelty for retro gaming enthusiasts.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png",
+          "related": {}
+        },
+        {
+          "title": "Improving Atari Video Output By Several Decades",
+          "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-26T12:00:07+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "212c469221ac0365895fa468c8cd23b3a3d385a7",
+          "summary": "A new Atari 2600 video output adapter produces a clean HDMI signal compatible with modern TVs.",
+          "detail": "The adapter converts the console's analog RF output to digital HDMI, eliminating the need for vintage televisions or RF modulators. It preserves original game timing while allowing use with contemporary displays, simplifying retro gaming setups.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png",
+          "related": {}
+        },
+        {
+          "title": "Portable 64 is Getting Real Hardware",
+          "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-27T06:00:29+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "d513c1ccd55d5123db76f4884fe3ca9195098ea9",
+          "summary": "Kevin Noki released a functional prototype of the Portable 64, a laptop-style Commodore 64 replica.",
+          "detail": "The device integrates a custom PCB, a small LCD, and a rechargeable battery, delivering authentic C64 hardware in a portable form factor. It demonstrates modern fabrication methods applied to classic computing platforms.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "C/C++: Faster Than Light Compiler",
+          "url": "https://rysana.com/ftlc",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-26T20:23:20+00:00",
+          "points": 158,
+          "score": 4.0,
+          "id": "a6001367cfe0bbfe0440e32377e588c5da9dbdf1",
+          "summary": "A discussion on Hacker News mentions a C/C++ compiler claimed to be faster than Light.",
+          "detail": "The post references a compiler project that aims to reduce compilation times compared to existing tools, though no performance metrics are provided in the brief.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": true,
+          "image": "https://rysana.com/og?title=FTLC&description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "UKGovernmentBEIS/inspect_ai",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 3680,
+          "score": 2.5,
+          "id": "22f0f872fd6d354385678862475e2a9516a6eade",
+          "summary": "Inspect is an open-source Python framework for evaluating large language models.",
+          "detail": "Hosted on GitHub under the UKGovernmentBEIS organization, the library provides standardized benchmarks, metrics, and utilities to assess LLM performance across tasks, facilitating reproducible research and comparison.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/d21a3020f03e8955955484a748bb7859a1fbf63524e4d9219aaf98a3dee2c3d5/UKGovernmentBEIS/inspect_ai",
+          "related": {}
+        },
+        {
+          "title": "tdlib/td",
+          "url": "https://github.com/tdlib/td",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 9427,
+          "score": 2.5,
+          "id": "f4937f69f680c83b577146608560a160c99ac95c",
+          "summary": "TDLib is a cross‑platform C++ library for building Telegram client applications.",
+          "detail": "The library abstracts Telegram's API, handling networking, updates, and data storage, enabling developers to create custom clients on desktop, mobile, and embedded systems with minimal boilerplate.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/9d18dae928a45b8c7a0a3c0562e609dda9d745b682f5da29baae8ad1e05208dc/tdlib/td",
+          "related": {}
+        },
+        {
+          "title": "EstebanPdN/twilight-princess-3d",
+          "url": "https://github.com/EstebanPdN/twilight-princess-3d",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 173,
+          "score": 2.0,
+          "id": "368315e4e124a57e50555b038726502dc029971c",
+          "summary": "Twilight Princess 3D is a native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess featuring stereoscopic 3D, gyroscope aiming, and dual‑screen interface.",
+          "detail": "The project recreates the original game to run directly on the 3DS hardware without emulation, leveraging the console's built‑in motion sensors for aiming. It adds a dual‑screen UI to map inventory and map functions, matching the handheld's layout. The code is written in C++ and released under an open source license, allowing community contributions and further enhancements.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/298abf977566852d113bf7215d67b0e66318500bf29fd30bb2c6e8297d945bae/EstebanPdN/twilight-princess-3d",
+          "related": {}
+        },
+        {
+          "title": "ItsJokerZz/nexHEN",
+          "url": "https://github.com/ItsJokerZz/nexHEN",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 821,
+          "score": 2.0,
+          "id": "142fb18355c976adffca66b918a5a95d1f1c98a4",
+          "summary": "nexHEN is an open source homebrew enabler for PlayStation 4 and PlayStation 5 that provides a suite of custom features.",
+          "detail": "Built from the ground up using existing open source components, nexHEN allows users to run unsigned code, install custom firmware modules, and access low‑level system functions. It supports both consoles' latest firmware versions at the time of release, and the project maintains a public repository for ongoing development and community testing.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/39fd2183c2ba201a180509c6bb14103e1f1ad1d66b8a3e3e8af489afc5b088aa/ItsJokerZz/nexHEN",
+          "related": {}
+        },
+        {
+          "title": "OpenRCT2/OpenRCT2",
+          "url": "https://github.com/OpenRCT2/OpenRCT2",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 16729,
+          "score": 2.0,
+          "id": "f4cea36b1fdc3484eeaab738423e0f6739a36c81",
+          "summary": "OpenRCT2 is an open source re‑implementation of RollerCoaster Tycoon 2, recreating the original game’s mechanics and adding modern improvements.",
+          "detail": "The project rewrites the game engine in C++ to run on current operating systems, fixing bugs and improving performance while preserving the classic gameplay. It adds features such as higher resolution support, multiplayer, and modding tools, all under an open source license that encourages community contributions.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/2bb26e571862b453e77909ca78415695e617e1540bbbd89b3aab3070d4493c74/OpenRCT2/OpenRCT2",
+          "related": {}
+        },
+        {
+          "title": "RxinnotRstar/Rxinns-video-museum",
+          "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 6539,
+          "score": 2.0,
+          "id": "6bbf57a993241bdfc808367bd9e6643556526bd4",
+          "summary": "Rxinns‑video‑museum is a GitHub repository that collects a selection of unusual videos.",
+          "detail": "The collection is curated by the repository owner and includes links or embedded files of odd or obscure video content, primarily for archival or entertainment purposes. It serves as a simple catalog without additional tooling or analysis, reflecting a personal hobby project.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/b2a12ee82c56ac36e8060f37a6c5043d8e8998bb4f4a98d4a00eb5a67db74d31/RxinnotRstar/Rxinns-video-museum",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "week": "2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "title": "Efficient Agents and Smarter Tools",
+  "intro": "This week the AI crowd chased leaner models and tighter agent loops, while the systems side rolled out fresh compilers and kernel upgrades. Expect the push for efficiency to keep echoing across both domains.",
+  "themes": [
+    {
+      "headline": "Lean Training, Big Gains",
+      "body": "Researchers proved you don’t need massive compute to get strong reasoning. Basil 1B hit 1‑billion parameters with just 1,500 H200 GPU‑hours, matching larger diffusion models that burned 55‑185× more cycles. Meanwhile, weight‑precision tweaks showed bfloat16 cuts forgetting dramatically, and ELPAC slashed token usage by 64% without hurting performance.",
+      "items": [
+        {
+          "id": "9df5920a954c78ccca97bb3a703589e994474648",
+          "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+          "url": "https://arxiv.org/abs/2612.37545v1",
+          "date": "2026-12-23",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        },
+        {
+          "id": "13b4b80f3b4db9b45755bbb9233a1d161405e89c",
+          "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+          "url": "https://arxiv.org/abs/2612.39602v1",
+          "date": "2026-12-24",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        },
+        {
+          "id": "b9d72d6594cd68f71cfbd477553daa503608ca09",
+          "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+          "url": "https://arxiv.org/abs/2612.39676v1",
+          "date": "2026-12-24",
+          "source": "arXiv cs.CL",
+          "section": "AI & ML"
+        }
+      ]
+    },
+    {
+      "headline": "Agentic Safety and Credit Assignment",
+      "body": "Safety‑first agents took center stage. Agent‑Venus introduced intrinsically safe Mixture‑of‑Experts agents that co‑evolve environments and supervision. FocalRL tackled ultra‑long‑horizon credit assignment, pinpointing errors for targeted fixes, while Lightspeed treated evaluators as part of the loop to guarantee trustworthy CUDA kernel optimizations.",
+      "items": [
+        {
+          "id": "32366c815f7c429d0914fecdc4bd90dafaa50bd7",
+          "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+          "url": "https://arxiv.org/abs/2612.39625v1",
+          "date": "2026-12-24",
+          "source": "arXiv cs.AI",
+          "section": "AI & ML"
+        },
+        {
+          "id": "397838f231dd4f7cf2862ce6047ef5f8fb15ded5",
+          "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.37570v1",
+          "date": "2026-12-23",
+          "source": "arXiv cs.LG",
+          "section": "AI & ML"
+        },
+        {
+          "id": "a6e34a0bca99c8194e62b3965dfda2e067d04613",
+          "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
+          "url": "https://arxiv.org/abs/2612.37458v1",
+          "date": "2026-12-23",
+          "source": "arXiv cs.AI",
+          "section": "AI & ML"
+        }
+      ]
+    },
+    {
+      "headline": "New Compilers and Distributed Tools",
+      "body": "The tooling frontier expanded fast. MarkFuse let developers describe fused kernels in Markdown, auto‑generating MLIR and LLVM IR. A self‑written Ruby compiler and a “faster‑than‑Light” C/C++ compiler sparked community buzz. On the storage side, 3FS showcased high‑performance distributed filesystems, and Farsight added LLM‑generated virtual columns to SQL queries.",
+      "items": [
+        {
+          "id": "d61d07f6bf72cfb77a4a54db4ecf76e67d13ed38",
+          "title": "MarkFuse: Language-Agnostic Synthesis of Fused Kernels from Declarative Markdown Expressions",
+          "url": "https://arxiv.org/abs/2612.37354v1",
+          "date": "2026-12-23",
+          "source": "arXiv cs.PL",
+          "section": "CS research"
+        },
+        {
+          "id": "f620fcba7fd7723ae5864225c79303cefe75ee74",
+          "title": "I Built a Ruby Compiler",
+          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+          "date": "2026-12-26",
+          "source": "Hacker News",
+          "section": "CS research"
+        },
+        {
+          "id": "a6001367cfe0bbfe0440e32377e588c5da9dbdf1",
+          "title": "C/C++: Faster Than Light Compiler",
+          "url": "https://rysana.com/ftlc",
+          "date": "2026-12-27",
+          "source": "Hacker News",
+          "section": "CS research"
+        },
+        {
+          "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "date": "2026-12-21",
+          "source": "Hacker News",
+          "section": "CS research"
+        },
+        {
+          "id": "6b4c28fdb7bfca432318e27dcc141a7cebe3d18b",
+          "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+          "url": "https://arxiv.org/abs/2612.38503v1",
+          "date": "2026-12-24",
+          "source": "arXiv cs.DB",
+          "section": "CS research"
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "value": "1B",
+      "label": "Parameters in Basil diffusion model",
+      "item": {
+        "id": "9df5920a954c78ccca97bb3a703589e994474648",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "url": "https://arxiv.org/abs/2612.37545v1",
+        "date": "2026-12-23",
+        "source": "arXiv cs.LG",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "1,500h",
+      "label": "GPU‑hours used for Basil 1B training",
+      "item": {
+        "id": "9df5920a954c78ccca97bb3a703589e994474648",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "url": "https://arxiv.org/abs/2612.37545v1",
+        "date": "2026-12-23",
+        "source": "arXiv cs.LG",
+        "section": "AI & ML"
+      }
+    },
+    {
+      "value": "64%",
+      "label": "Token reduction achieved by ELPAC",
+      "item": {
+        "id": "b9d72d6594cd68f71cfbd477553daa503608ca09",
+        "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+        "url": "https://arxiv.org/abs/2612.39676v1",
+        "date": "2026-12-24",
+        "source": "arXiv cs.CL",
+        "section": "AI & ML"
+      }
+    }
+  ],
+  "watch": "Next week watch for more low‑compute LLM releases and any updates on the safety‑oriented agent frameworks that debuted this week.",
+  "item_count": 148
+}
