@@ -549,6 +549,11 @@
 "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
 "url": "https://arxiv.org/abs/2612.05507v1"
 },
+"0f1ee0be9447fd03362670a246696dd2ba8ec0aa": {
+"date": "2026-12-28",
+"title": "Dedicated cryptanalysis safeguards for Gemini",
+"url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+},
 "0f24fd84d2eb47557281f36a8a5f32d9f8e46563": {
 "date": "2026-10-04",
 "title": "cloudflare/cloudflare-os",
@@ -794,11 +799,6 @@
 "title": "When an AI agent makes a mistake in a database, what decides the damage?",
 "url": "https://arxiv.org/abs/2611.30483v1"
 },
-"14d6d1760fccb3c1e4db2af508a8878c05e55c94": {
-"date": "2026-09-28",
-"title": "InfinityLoop1308/PipePipe",
-"url": "https://github.com/InfinityLoop1308/PipePipe"
-},
 "14e5a7f70a2a67e611175aa88917df4252f711b4": {
 "date": "2026-11-13",
 "title": "Model: Comfy-Org/MiniMax-H3-Image",
@@ -918,6 +918,11 @@
 "date": "2026-11-28",
 "title": "Hackaday Podcast Episode 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
 "url": "https://hackaday.com/2026/11/27/hackaday-podcast-episode-396-robot-hands-the-inner-life-of-mechanical-watches-and-the-truth-about-3d-scanning/"
+},
+"17ffca57cdf22a6f085e1a56b72c4373afa14067": {
+"date": "2026-12-28",
+"title": "Model: neuphonic/neutts-mini-1",
+"url": "https://huggingface.co/neuphonic/neutts-mini-1"
 },
 "18177a36d83526b9b37192893506c68dab9c77eb": {
 "date": "2026-10-15",
@@ -1534,6 +1539,11 @@
 "title": "Making it easier for websites to express AI training preferences",
 "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
 },
+"25d032fa7a60091205af74a9652fc90c1317ac9d": {
+"date": "2026-12-28",
+"title": "Hackaday Links: December 27, 2026",
+"url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/"
+},
 "25d8a55d768fa345a5f0e6dcbd9e6303976bd8f5": {
 "date": "2026-10-04",
 "title": "2026 Retrocomputer Challenge: Vectron65 Plus Puts the Emphasis on Plus",
@@ -2078,11 +2088,6 @@
 "date": "2026-11-29",
 "title": "Building an Interferometer with a Single Laser Diode",
 "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/"
-},
-"3280d88cfc32724f226618ab0279e83312eb0171": {
-"date": "2026-09-28",
-"title": "Model: XingChen-AGI/TeleOCR",
-"url": "https://huggingface.co/XingChen-AGI/TeleOCR"
 },
 "3295fd7388cdcc6b9960f1a156f29a0ebf71bbe0": {
 "date": "2026-10-09",
@@ -2739,6 +2744,11 @@
 "title": "Model: black-forest-labs/flung-8b",
 "url": "https://huggingface.co/black-forest-labs/flung-8b"
 },
+"4655457b8c4b3da9c7f7200718c11d927126243c": {
+"date": "2026-12-28",
+"title": "DenisSergeevitch/ex-ussr-kinship-research",
+"url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research"
+},
 "46585bf7700c983641fad785c2250b43225bcb0a": {
 "date": "2026-12-23",
 "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
@@ -2898,6 +2908,11 @@
 "date": "2026-10-16",
 "title": "LargeModGames/spotatui",
 "url": "https://github.com/LargeModGames/spotatui"
+},
+"4a52cebc74c95365b19b4b9ae8b5122455d69b49": {
+"date": "2026-12-28",
+"title": "DerpcatMusic/KONTRA",
+"url": "https://github.com/DerpcatMusic/KONTRA"
 },
 "4a6421c743b8d7f6508c314e05e5622b63df72a4": {
 "date": "2026-11-13",
@@ -4109,6 +4124,11 @@
 "title": "Freaking Metal Bending Lasers",
 "url": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/"
 },
+"6a94e1d65785eab619c3726b269da092f0ae67ab": {
+"date": "2026-12-28",
+"title": "geo-tp/ESP32-Bit-Pirate",
+"url": "https://github.com/geo-tp/ESP32-Bit-Pirate"
+},
 "6ae972136210ca6a55e9aff1b2d155423c6912ab": {
 "date": "2026-11-14",
 "title": "Model: thinkingmachines/Inkling-2-Small",
@@ -4289,6 +4309,11 @@
 "title": "microsoft/winget-cli",
 "url": "https://github.com/microsoft/winget-cli"
 },
+"70c7dbec882ade10a842fc3a0950ff10ab36fadc": {
+"date": "2026-12-28",
+"title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+"url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/"
+},
 "70ed01e3236dd1ccdf8ee1a027a872279242a31c": {
 "date": "2026-11-20",
 "title": "0xPlaygrounds/rig",
@@ -4324,11 +4349,6 @@
 "title": "Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks",
 "url": "https://arxiv.org/abs/2611.12799v1"
 },
-"71ac5a164a1de7a9396615377f75ea47f3c91e5c": {
-"date": "2026-09-28",
-"title": "\"As a Language Model\": Chat Template Switches LLM Self-Referential Voice",
-"url": "https://arxiv.org/abs/2609.25021"
-},
 "71bfef6e482616886184bb34ddc4b1665ac9e7ed": {
 "date": "2026-10-09",
 "title": "Accurate but Not Humble: Evaluating Epistemic Humility in LLM Agents under Knowledge Conflict",
@@ -4353,11 +4373,6 @@
 "date": "2026-10-01",
 "title": "iced-rs/iced",
 "url": "https://github.com/iced-rs/iced"
-},
-"723478c364ca5ceac67ed918b731628692a43e14": {
-"date": "2026-09-28",
-"title": "Defeating Satellite Spoofing with Galileo’s Encryption",
-"url": "https://hackaday.com/2026/09/27/defeating-satellite-spoofing-with-galileos-encryption/"
 },
 "724f11095584178fa3255b14819e8453fb63f113": {
 "date": "2026-12-18",
@@ -4809,11 +4824,6 @@
 "title": "ggml-org/llama.cpp",
 "url": "https://github.com/ggml-org/llama.cpp"
 },
-"7d9d82fa7b0996bfabe6eebf52cc42762f0d14f3": {
-"date": "2026-09-28",
-"title": "The412Banner/winlator-contents",
-"url": "https://github.com/The412Banner/winlator-contents"
-},
 "7dba4d8f7dd2077aee01886c3258bdf48c032aa6": {
 "date": "2026-12-27",
 "title": "Open Source, Modern Vehicle Tracking",
@@ -5114,6 +5124,11 @@
 "title": "Final 5.x stable kernels",
 "url": "https://lwn.net/Articles/1110634/"
 },
+"8672c35e5d6c80de004d72b2e1ed8e9dcd85c40c": {
+"date": "2026-12-28",
+"title": "IfcOpenShell/IfcOpenShell",
+"url": "https://github.com/IfcOpenShell/IfcOpenShell"
+},
 "869f8a1965f3bea1acb3d7c06661acc06fc20e81": {
 "date": "2026-12-17",
 "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
@@ -5233,6 +5248,11 @@
 "date": "2026-12-17",
 "title": "heygen-com/hyperframes",
 "url": "https://github.com/heygen-com/hyperframes"
+},
+"88ad444731e313c2fdb7464b5955b5edfb28a323": {
+"date": "2026-12-28",
+"title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+"url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/"
 },
 "88fac2ed3a14a19bed4431393965bdcaad139def": {
 "date": "2026-11-18",
@@ -5689,11 +5709,6 @@
 "title": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
 "url": "https://arxiv.org/abs/2612.24915v1"
 },
-"96a884f1397c43b54cd7b74347c2be884d53f869": {
-"date": "2026-09-28",
-"title": "bevyengine/bevy",
-"url": "https://github.com/bevyengine/bevy"
-},
 "96b25153a090759ef4b9efc81f8fec371f32aacd": {
 "date": "2026-12-25",
 "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
@@ -5929,11 +5944,6 @@
 "title": "gohugoio/hugo",
 "url": "https://github.com/gohugoio/hugo"
 },
-"9ca92b27b401d430cea599506b57c36e3f4b70e9": {
-"date": "2026-09-28",
-"title": "EbookFoundation/free-programming-books",
-"url": "https://github.com/EbookFoundation/free-programming-books"
-},
 "9ce4e19e8916dda4dcf2717e6efb07652a37c682": {
 "date": "2026-09-29",
 "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution",
@@ -6118,6 +6128,11 @@
 "date": "2026-10-02",
 "title": "Various Projects Find Hidden SDR Capabilities in ESP32 Microcontrollers",
 "url": "https://www.rtl-sdr.com/various-projects-independently-find-hidden-sdr-capabilities-in-esp32-microcontrollers/"
+},
+"a165e9e9cd9a9a7222e76f26b69a1fe82a66266d": {
+"date": "2026-12-28",
+"title": "Model: TelegramMessenger/TinyASR",
+"url": "https://huggingface.co/TelegramMessenger/TinyASR"
 },
 "a182d435a94e30bb4589f58a98d92739bd2ad8e7": {
 "date": "2026-10-03",
@@ -6444,6 +6459,11 @@
 "title": "guillaumeblanc/ozz-animation",
 "url": "https://github.com/guillaumeblanc/ozz-animation"
 },
+"ab4fc0e36149c4033172fcee2751309f33c5fcf4": {
+"date": "2026-12-28",
+"title": "Building a Rover to Explore a Collapsed Tunnel",
+"url": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/"
+},
 "ab735a883b807a05217ba3f7879c90de84790e36": {
 "date": "2026-11-05",
 "title": "Task-Efficient Agent Evaluation Using Cached Traces",
@@ -6644,11 +6664,6 @@
 "title": "Linus Torvalds's first LLM-assisted patch series",
 "url": "https://lwn.net/Articles/1100449/"
 },
-"b0fef4d688896e897f3fbd0d2ef33d43ea4d8ac4": {
-"date": "2026-09-28",
-"title": "Enormous Fluid Simulation on Flip Dots is also Enormous Amount of Work",
-"url": "https://hackaday.com/2026/09/27/enormous-fluid-simulation-on-flip-dots-is-also-enormous-amount-of-work/"
-},
 "b14d25c89d1d9c69ba0594c0f922cca47fa3c64f": {
 "date": "2026-09-30",
 "title": "cs341-illinois/coursebook",
@@ -6718,11 +6733,6 @@
 "date": "2026-12-23",
 "title": "earendil-works/pi",
 "url": "https://github.com/earendil-works/pi"
-},
-"b3d1a245c99eaef1f5c224bb21381c57da5948be": {
-"date": "2026-09-28",
-"title": "Going on a Tangent with the Intel 8087’s Hybrid CORDIC Algorithm",
-"url": "https://hackaday.com/2026/09/27/going-on-a-tangent-with-the-intel-8087s-hybrid-cordic-algorithm/"
 },
 "b3d64ec55e494f24fbbad19a2c93193c938a776c": {
 "date": "2026-12-25",
@@ -6959,11 +6969,6 @@
 "title": "How Meesho lets AI clear low-risk pull requests",
 "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
 },
-"b9a9cda9cf37882b062bf3d10d47fc1f1e1a9815": {
-"date": "2026-09-28",
-"title": "cataclysmbn/Cataclysm-BN",
-"url": "https://github.com/cataclysmbn/Cataclysm-BN"
-},
 "b9d72d6594cd68f71cfbd477553daa503608ca09": {
 "date": "2026-12-24",
 "title": "Learning Efficient Linguistic Protocols for Agent Communication",
@@ -7134,11 +7139,6 @@
 "title": "ToyBlocks: A controlled world for robot learning and evaluation",
 "url": "https://huggingface.co/blog/allenai/toyblocks"
 },
-"be219bd0337154c5b931a1c49770d778166a3246": {
-"date": "2026-09-28",
-"title": "An IR Blaster Project, in a Nutshell",
-"url": "https://hackaday.com/2026/09/28/an-ir-blaster-project-in-a-nutshell/"
-},
 "be23179984c787ed373ac31a4ae1e4d57e2eaf91": {
 "date": "2026-12-17",
 "title": "commaai/openpilot",
@@ -7243,11 +7243,6 @@
 "date": "2026-11-26",
 "title": "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL",
 "url": "https://arxiv.org/abs/2611.34363v1"
-},
-"c09f0d40ed19cff13e11fd788c7f6d588eb4f00f": {
-"date": "2026-09-28",
-"title": "Center-Pivot System Modified to Mow Lawn",
-"url": "https://hackaday.com/2026/09/27/center-pivot-system-modified-to-mow-lawn/"
 },
 "c0dcfb7a648b71a005e0c2f059a8b57f0d74984a": {
 "date": "2026-09-29",
@@ -7499,6 +7494,11 @@
 "title": "Community safety report and new protections for teens",
 "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens"
 },
+"c77997723e8edf9074267329ef383034a4352e89": {
+"date": "2026-12-28",
+"title": "Floptini: USB Floppy Controller on a Pico 2",
+"url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/"
+},
 "c794660dc50f3523f65a417b6a8142d8f4d6634b": {
 "date": "2026-12-04",
 "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -7559,15 +7559,15 @@
 "title": "Reports from the 2026 Python Language Summit",
 "url": "https://lwn.net/Articles/1097761/"
 },
+"c98ecbc1e203e3184360c8668c88cacb2f990a8f": {
+"date": "2026-12-28",
+"title": "HeyPuter/everything",
+"url": "https://github.com/HeyPuter/everything"
+},
 "c9bc0041a42f3dbeeb542e0a3248dd06387e3cbc": {
 "date": "2026-09-30",
 "title": "Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning",
 "url": "https://arxiv.org/abs/2609.38147v1"
-},
-"c9dccabf83334318fce7ac594d354f4094b43ea3": {
-"date": "2026-09-28",
-"title": "Kernel prepatch 7.3-rc5",
-"url": "https://lwn.net/Articles/1096959/"
 },
 "ca1ec6c6a1a1314d953bafc0b010c073f56e9464": {
 "date": "2026-10-09",
@@ -7898,11 +7898,6 @@
 "date": "2026-11-08",
 "title": "Model: ccore/Qwen3.5-4B-GLB-3D-Coder",
 "url": "https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder"
-},
-"d242d07dbb0944cb5a3f3e8a0e4277d29b5d7e5b": {
-"date": "2026-09-28",
-"title": "Model: Contrastive-LM/CLM-v0.1-8B",
-"url": "https://huggingface.co/Contrastive-LM/CLM-v0.1-8B"
 },
 "d28967fce9c692cd06eccf3709b27a584532abf2": {
 "date": "2026-10-30",
@@ -8669,6 +8664,11 @@
 "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
 "url": "https://arxiv.org/abs/2612.28972v1"
 },
+"e58161aef9b2aa1efac7151d89a8e314951edee4": {
+"date": "2026-12-28",
+"title": "NVIDIA/warp",
+"url": "https://github.com/NVIDIA/warp"
+},
 "e597298fe2b9ac6802978e3b2f31934d433eda13": {
 "date": "2026-10-02",
 "title": "A Mechanical Radio, Sort Of",
@@ -8903,11 +8903,6 @@
 "date": "2026-10-21",
 "title": "Evaluating Runtime Prediction and Conservative Walltime Policies in HPC Systems",
 "url": "https://arxiv.org/abs/2610.27755v1"
-},
-"eb9dbdcbe989c1df664d431dffe3a5c6cfbbf5ff": {
-"date": "2026-09-28",
-"title": "denisidoro/navi",
-"url": "https://github.com/denisidoro/navi"
 },
 "ebf1875390e1bae29da59e0a08000e34141587b2": {
 "date": "2026-11-13",
@@ -9203,6 +9198,11 @@
 "date": "2026-10-15",
 "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
 "url": "https://www.anthropic.com/news/singapore-office-opening"
+},
+"f326445803b8f21316e26022faab581d2851e770": {
+"date": "2026-12-28",
+"title": "How Computers Align 3D Scans With Iterative Closest Point",
+"url": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/"
 },
 "f33d1256eee47635a343b215bb5514adb9f94b57": {
 "date": "2026-11-02",
