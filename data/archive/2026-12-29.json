@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T09:53:00+00:00",
+  "stats": {
+    "fetched": 208,
+    "new_after_dedupe": 158,
+    "published": 23,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 24,
+      "supported": 24,
+      "dropped": 0,
+      "unverifiable": 1,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. FastRSI patched a 511 GB model in under ten seconds—faster than most CI pipelines.",
+    "stories": [
+      {
+        "kicker": "AI & ML",
+        "headline": "FastRSI patches inference engines in seconds",
+        "body": "**Live patching in seconds:** FastRSI rebuilds generations on production inference engines in 4.4‑8.8 s for SGLang suites and 13.6‑30.2 s for a 511 GB MoE model. It does so without stopping the service.",
+        "why": "Engineers can iterate on models without costly downtime.",
+        "ids": [
+          "22f572dbc7c34cad192c70dfded1b64136282bc6"
+        ]
+      },
+      {
+        "kicker": "CS research",
+        "headline": "RefillIO shatters read bandwidth records",
+        "body": "**Read speed record:** RefillIO hits 496.21 GB/s on 4 KiB reads, dwarfing SPDK Raw's 199.07 GB/s while aiming for a 486.4 GB/s target. The design focuses on high‑bandwidth flash I/O.",
+        "why": "Higher throughput means faster data pipelines for storage‑heavy workloads.",
+        "ids": [
+          "44ca401c892db557594d2c24bb00482005f8a96a"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "Windows 98 runs on Apple Silicon via emulation",
+        "body": "**Retro OS on silicon:** A hobbyist got Windows 98 booting on Apple Silicon Macs using an emulation layer. The trick sidesteps native ARM support by translating x86 calls on the fly.",
+        "why": "Shows the flexibility of modern emulators for legacy software testing.",
+        "ids": [
+          "330777dadcf5b3d22f1dcd76e704412c2f166959"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**RL audit:** Four 30B LLMs reproduced all 48 penalties and exposed 479 hidden training steps.",
+        "id": "8fb984bf330336a8071dc67825c96af7abd26f54"
+      },
+      {
+        "text": "**Robot planning:** LARGE‑TRE creates behavior‑tree plans in seconds, beating baselines that need hundreds.",
+        "id": "c4593560f7f7204f0ccb32d702292af633080d05"
+      },
+      {
+        "text": "**Security patch spree:** AlmaLinux, Debian, Fedora and others released updates for dozens of packages.",
+        "id": "0111dfb890111ace17b38f8983a5beb82b666c2f"
+      },
+      {
+        "text": "**Design system:** Meta open‑sourced Astryx after eight years of internal use.",
+        "id": "c3783fcb935dd3a5df60111194a0ec0185bdf87b"
+      }
+    ],
+    "number": {
+      "value": "496GB/s",
+      "label": "peak read bandwidth on 4 KiB reads",
+      "id": "44ca401c892db557594d2c24bb00482005f8a96a"
+    },
+    "sign_off": "Catch you tomorrow—same time, same code.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "74e20f82a406ca9a36a4bfdeb19ac00af176c7c0",
+      "title": "Good Bye 2026",
+      "url": "https://codeforces.com/contests/2301",
+      "source": "Codeforces",
+      "starts": "2026-12-29T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 29 Dec 14:35 UTC"
+    },
+    {
+      "id": "82f4542942f8183c5d709e8851e858776234fdc0",
+      "title": "Hello 2027",
+      "url": "https://codeforces.com/contests/2306",
+      "source": "Codeforces",
+      "starts": "2027-01-05T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 05 Jan 14:35 UTC"
+    },
+    {
+      "id": "d13145eb9c8dbb36406efb76dfd4dd4130e2d4eb",
+      "title": "Codeforces Round (Div. 2)",
+      "url": "https://codeforces.com/contests/2307",
+      "source": "Codeforces",
+      "starts": "2027-01-07T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Thu 07 Jan 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "url": "https://arxiv.org/abs/2612.45300v1",
+      "source": "arXiv cs.DC",
+      "section": "ai-ml",
+      "published": "2026-12-28T18:20:44+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "22f572dbc7c34cad192c70dfded1b64136282bc6",
+      "summary": "FastRSI enables live patching of production inference engines, rebuilding generations in 4.4‑8.8 s on SGLang stress suites and 13.6‑30.2 s on a 511 GB MoE model.",
+      "detail": "The system works via a five‑method adapter that replaces engine generations without forking processes, keeping workers and weights resident. It avoids cold‑restart delays and GPU underutilization by rebuilding native constructors in place. Compared to serial host edits, FastRSI reduces downtime dramatically while preserving upstream compatibility.",
+      "key_points": [
+        "4.4‑8.8 s",
+        "13.6‑30.2 s",
+        "511 GB MoE"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "url": "https://arxiv.org/abs/2612.45376v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-28T18:56:44+00:00",
+      "points": null,
+      "score": 8.5,
+      "id": "8fb984bf330336a8071dc67825c96af7abd26f54",
+      "summary": "LLM checkpoint analysis shows that four 30B models exactly reproduced all 48 claimed penalties and revealed 479 hidden training steps.",
+      "detail": "By separating weight changes tied to individual responses, the study unscrambled reinforcement learning logs, confirming that the models followed the intended reward signals. The method held across various fine‑tuning regimes (AdamW, Hybrid Muon, PPO) but failed when Pure Muon directly updated the output matrix. This provides a forensic tool for verifying RL training claims.",
+      "key_points": [
+        "30B models",
+        "48/48 correct",
+        "479 hidden steps"
+      ],
+      "tag": "Analysis",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+      "url": "https://arxiv.org/abs/2612.45266v1",
+      "source": "arXiv cs.RO",
+      "section": "ai-ml",
+      "published": "2026-12-28T17:59:54+00:00",
+      "points": null,
+      "score": 8.0,
+      "id": "c4593560f7f7204f0ccb32d702292af633080d05",
+      "summary": "LARGE‑TRE generates behavior‑tree robot task plans in seconds, outperforming baselines that need up to several hundred seconds.",
+      "detail": "The framework integrates a large language model with genetic programming to iteratively refine plans, automatically collecting high‑fitness examples for subsequent fine‑tuning. Evaluations on simulated mobile manipulation tasks show higher‑fitness plans produced within seconds, enabling rapid replanning in dynamic environments. The approach bridges natural‑language instruction and executable robot behavior.",
+      "key_points": [
+        "seconds vs hundreds"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.35146v1",
+        "date": "2026-12-22",
+        "id": "a09327918c3238857ae15d40cfe4181e7aa389c7"
+      }
+    },
+    {
+      "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+      "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-29T00:00:01+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "670496227fc29c888d53f48568aa939c7936aba6",
+      "summary": "At 40c3, Daniel von Kirschten and maxdos presented a closed‑source method for distance measurement on the ESP32‑C3.",
+      "detail": "The talk highlighted a lightweight technique suitable for low‑power IoT devices, though the implementation details remain proprietary. The presentation was part of the broader set of hardware hacks showcased at the conference.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg",
+      "related": {}
+    },
+    {
+      "title": "Making Waves in the Cloud: A Paradigm Shift for Atmosphere and Ocean Modeling through Compiler Technology",
+      "url": "https://arxiv.org/abs/2612.44516v1",
+      "source": "arXiv cs.DC",
+      "section": "cs-research",
+      "published": "2026-12-28T09:03:13+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "8170e6742078b6089001bf1c140a1da7744ec0f7",
+      "summary": "Researchers introduced a deterministic compiler approach to retarget high‑level climate modeling code to distributed tensor operations for cloud AI accelerators.",
+      "detail": "The technique avoids the numerical drift and memory overhead seen in earlier AI‑assisted porting efforts, enabling accurate, scalable simulations without fragmenting the scientific software stack. It promises more efficient use of cloud‑based AI hardware for geophysical research.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+          "url": "https://arxiv.org/abs/2612.45300v1",
+          "source": "arXiv cs.DC",
+          "section": "ai-ml",
+          "published": "2026-12-28T18:20:44+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "22f572dbc7c34cad192c70dfded1b64136282bc6",
+          "summary": "FastRSI enables live patching of production inference engines, rebuilding generations in 4.4‑8.8 s on SGLang stress suites and 13.6‑30.2 s on a 511 GB MoE model.",
+          "detail": "The system works via a five‑method adapter that replaces engine generations without forking processes, keeping workers and weights resident. It avoids cold‑restart delays and GPU underutilization by rebuilding native constructors in place. Compared to serial host edits, FastRSI reduces downtime dramatically while preserving upstream compatibility.",
+          "key_points": [
+            "4.4‑8.8 s",
+            "13.6‑30.2 s",
+            "511 GB MoE"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+          "url": "https://arxiv.org/abs/2612.45376v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-28T18:56:44+00:00",
+          "points": null,
+          "score": 8.5,
+          "id": "8fb984bf330336a8071dc67825c96af7abd26f54",
+          "summary": "LLM checkpoint analysis shows that four 30B models exactly reproduced all 48 claimed penalties and revealed 479 hidden training steps.",
+          "detail": "By separating weight changes tied to individual responses, the study unscrambled reinforcement learning logs, confirming that the models followed the intended reward signals. The method held across various fine‑tuning regimes (AdamW, Hybrid Muon, PPO) but failed when Pure Muon directly updated the output matrix. This provides a forensic tool for verifying RL training claims.",
+          "key_points": [
+            "30B models",
+            "48/48 correct",
+            "479 hidden steps"
+          ],
+          "tag": "Analysis",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+          "url": "https://arxiv.org/abs/2612.45266v1",
+          "source": "arXiv cs.RO",
+          "section": "ai-ml",
+          "published": "2026-12-28T17:59:54+00:00",
+          "points": null,
+          "score": 8.0,
+          "id": "c4593560f7f7204f0ccb32d702292af633080d05",
+          "summary": "LARGE‑TRE generates behavior‑tree robot task plans in seconds, outperforming baselines that need up to several hundred seconds.",
+          "detail": "The framework integrates a large language model with genetic programming to iteratively refine plans, automatically collecting high‑fitness examples for subsequent fine‑tuning. Evaluations on simulated mobile manipulation tasks show higher‑fitness plans produced within seconds, enabling rapid replanning in dynamic environments. The approach bridges natural‑language instruction and executable robot behavior.",
+          "key_points": [
+            "seconds vs hundreds"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+            "url": "https://arxiv.org/abs/2612.35146v1",
+            "date": "2026-12-22",
+            "id": "a09327918c3238857ae15d40cfe4181e7aa389c7"
+          }
+        },
+        {
+          "title": "Astryx: Building a Design System With the Community",
+          "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+          "source": "meta ai blog",
+          "section": "ai-ml",
+          "published": "2026-12-28T17:00:17+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "c3783fcb935dd3a5df60111194a0ec0185bdf87b",
+          "summary": "Meta open‑sourced the Astryx design system in June 2026 after eight years of internal development.",
+          "detail": "Astryx is built for customization and community contributions, supporting interfaces created by both humans and AI agents. Since its release, the project has added new features and attracted external collaborators, aiming to become a shared foundation for UI design across Meta products.",
+          "key_points": [
+            "June 2026"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png",
+          "related": {}
+        },
+        {
+          "title": "Model: sand-ai/MAGI-2",
+          "url": "https://huggingface.co/sand-ai/MAGI-2",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-20T10:55:29.000Z",
+          "points": 386,
+          "score": 1.5,
+          "id": "f35a1a65b163b47bfecc182ff09cee1fbd6f8420",
+          "summary": "The Hugging Face model sand‑ai/MAGI‑2 is a text‑to‑video model that has received 386 likes.",
+          "detail": "Hosted on the Hugging Face Model Hub, MAGI‑2 allows users to generate short video clips from textual prompts. The like count reflects community interest, though no performance metrics are provided in the listing.",
+          "key_points": [
+            "386 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+          "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-29T00:00:01+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "670496227fc29c888d53f48568aa939c7936aba6",
+          "summary": "At 40c3, Daniel von Kirschten and maxdos presented a closed‑source method for distance measurement on the ESP32‑C3.",
+          "detail": "The talk highlighted a lightweight technique suitable for low‑power IoT devices, though the implementation details remain proprietary. The presentation was part of the broader set of hardware hacks showcased at the conference.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Monday",
+          "url": "https://lwn.net/Articles/1116733/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-28T14:12:43+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "0111dfb890111ace17b38f8983a5beb82b666c2f",
+          "summary": "AlmaLinux, Debian, Fedora, Mageia, Slackware, and SUSE released security updates for dozens of packages including valkey, connman, docker.io, emacs, and kernel components.",
+          "detail": "The updates span a wide range of software from networking tools to desktop applications, addressing vulnerabilities disclosed in the latest security advisories. Administrators should apply the patches promptly to maintain system integrity across all listed distributions.",
+          "key_points": [],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Windows on ARM? Try ’98 on Apple Silicon",
+          "url": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-29T09:00:47+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "330777dadcf5b3d22f1dcd76e704412c2f166959",
+          "summary": "A hobbyist demonstrated that Windows 98 can be run on Apple Silicon Macs using an emulation layer.",
+          "detail": "While earlier Windows versions were ported to non‑x86 hardware, Windows 98 never received an official build for ARM. The project leverages existing virtualization tools to translate x86 instructions, offering a niche way to explore legacy software on modern Apple hardware.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg",
+          "related": {}
+        },
+        {
+          "title": "A pause for man-pages maintenance",
+          "url": "https://lwn.net/Articles/1116771/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-28T20:09:02+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "05d2a3ad1cc113aa91a7099edd558a1cfb4a2501",
+          "summary": "Linux man‑pages maintainer Alejandro Colomar announced an indefinite halt to work on the man‑pages and shadow projects due to lack of funding.",
+          "detail": "Colomar cited economic constraints as the reason for stopping maintenance, warning that the documentation may become outdated without new support. The community is encouraged to seek sponsorship or volunteers to keep these essential resources alive.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "OpenSSH 10.7 released",
+          "url": "https://lwn.net/Articles/1116736/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-28T15:12:20+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "39fc7c69048ffdbee636edb31569adb68ee22f0f",
+          "summary": "OpenSSH 10.7 was released, featuring numerous bug fixes and new cryptographic algorithms aimed at easing the transition to post‑quantum security.",
+          "detail": "The update deprecates several low‑margin classical algorithms and adds interim ciphers with higher security margins. It also includes extensive hardening of existing code paths, reflecting growing concerns about the longevity of current cryptographic standards.",
+          "key_points": [
+            "10.7"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] File descriptors with strings attached",
+          "url": "https://lwn.net/Articles/1114754/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-28T16:15:06+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "b5298dc3fac0b76b439fb6698075533b36189817",
+          "summary": "Josef Bacik proposed a mechanism to attach \"seals\" to file descriptors, limiting the operations a receiving process can perform.",
+          "detail": "Seals can prevent actions such as changing access modes, issuing ioctl calls, or rebinding sockets after a descriptor is passed between processes. This adds a layer of capability control useful for sandboxed or privilege‑separated applications.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "Making Waves in the Cloud: A Paradigm Shift for Atmosphere and Ocean Modeling through Compiler Technology",
+          "url": "https://arxiv.org/abs/2612.44516v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-28T09:03:13+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "8170e6742078b6089001bf1c140a1da7744ec0f7",
+          "summary": "Researchers introduced a deterministic compiler approach to retarget high‑level climate modeling code to distributed tensor operations for cloud AI accelerators.",
+          "detail": "The technique avoids the numerical drift and memory overhead seen in earlier AI‑assisted porting efforts, enabling accurate, scalable simulations without fragmenting the scientific software stack. It promises more efficient use of cloud‑based AI hardware for geophysical research.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "From Completions to Concurrency: Rethinking Host I/O for High-Bandwidth Flash",
+          "url": "https://arxiv.org/abs/2612.44770v1",
+          "source": "arXiv cs.PF",
+          "section": "cs-research",
+          "published": "2026-12-28T12:37:58+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "44ca401c892db557594d2c24bb00482005f8a96a",
+          "summary": "RefillIO achieves 496.21 GB/s on 4 KiB reads, far exceeding SPDK Raw's 199.07 GB/s while targeting 486.4 GB/s bandwidth.",
+          "detail": "RefillIO binds each command identifier to a registered buffer and issues replacements upon release, separating CPU service capacity from buffer occupancy. The evaluation used a closed-loop model of four high‑bandwidth flash stacks on a four‑core host. The approach reduces idle buffer time that limits concurrency in traditional I/O paths.",
+          "key_points": [
+            "496.21 GB/s",
+            "199.07 GB/s",
+            "486.4 GB/s target"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "A Theory of Collective Communications",
+          "url": "https://arxiv.org/abs/2612.45381v1",
+          "source": "arXiv cs.NI",
+          "section": "cs-research",
+          "published": "2026-12-28T18:58:18+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "fceb7927341835d770fbba4881c23a2894568f4c",
+          "summary": "The paper derives maximal bandwidth formulas for AllGatherV, AllReduce, and Scan collectives, extending prior AllGather bounds.",
+          "detail": "Using graph‑theoretic tree‑packing techniques, the authors prove optimal bandwidth under heterogeneous network topologies. The results complement existing ring‑based scheduling algorithms and inform implementations like NCCL. This theoretical work aims to guide future collective communication designs for large‑scale distributed machine learning.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "LeanDB: Verifying Synthesized Query Engines With Lean",
+          "url": "https://arxiv.org/abs/2612.44661v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-28T11:15:39+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "0fe4927bf03bc5a1b9c139a0cbc3cec6eb3686f1",
+          "summary": "The authors formalize relational calculus in Lean and verify LLM‑generated Rust query engines against it using Aeneas.",
+          "detail": "A first‑order query language over finite domains serves as the declarative specification of SQL behavior. Rust engine code is extracted into monadic Lean programs, and an abstraction relation links Rust's data representation to the formal model. The WP‑style calculus in Aeneas enables refinement proofs between the extracted code and the specification.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+            "url": "https://arxiv.org/abs/2612.24719v1",
+            "date": "2026-12-16",
+            "id": "9f399d099c5a73cdb2ea1d253a575e4a6328e759"
+          }
+        },
+        {
+          "title": "RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation",
+          "url": "https://arxiv.org/abs/2612.45243v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-28T17:48:35+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "b0847e227c3151490f240aaba4f66aec68ca06a9",
+          "summary": "RACO‑DAM hybrid framework optimizes CO₂ storage, replacing a DNN surrogate with a GPR proxy and reducing gradient‑based compute to about 1,840 hours.",
+          "detail": "The three‑tier system combines a biased random walk with Gaussian Process Regression for scenario sampling, Ant Colony Optimisation for well placement, and Discouraged Arrival Markov scheduling for injection control. It targets Norway's 20 Mt CO₂/year offshore storage goal by 2035, handling high‑dimensional, non‑convex parameter spaces more efficiently than pure gradient methods.",
+          "key_points": [
+            "1,840 compute hours"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "SpliceServe: Making Position-Independent KV Caching Pay Off for Concurrent Reasoning",
+          "url": "https://arxiv.org/abs/2612.45125v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-28T16:39:53+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "1482b07399e9a183232f4ab33f3d4b9bb3d142d4",
+          "summary": "SpliceServe enables higher throughput for position‑independent KV caching by sharing host‑memory caches across GPU replicas and slicing repairs into layer groups.",
+          "detail": "The system avoids repeated prefill of documents by storing each document's KV cache once per node, then repairing only selected token groups during decoding. This reduces stalls that can exceed a second in prior PIC servers while keeping latency low for concurrent reasoning workloads.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+            "url": "https://arxiv.org/abs/2612.26616v1",
+            "date": "2026-12-17",
+            "id": "869f8a1965f3bea1acb3d7c06661acc06fc20e81"
+          }
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "LootJunkieAzza/NVForever",
+          "url": "https://github.com/LootJunkieAzza/NVForever",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 556,
+          "score": 2.0,
+          "id": "5a6170caa59350d8587df3c070bb8cbebb623e02",
+          "summary": "NVForever is a Rust reimplementation of the New Vegas game engine.",
+          "detail": "The project recreates the original engine functionality in Rust, aiming for safety and performance improvements while preserving compatibility with existing game assets. It is hosted on GitHub and has attracted attention as a notable Rust game‑engine effort.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/23a730118378961d3f5a8ffb748f63639e2dd843fa3e9587be169281db1baeae/LootJunkieAzza/NVForever",
+          "related": {}
+        },
+        {
+          "title": "OpenBMB/VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 45775,
+          "score": 2.0,
+          "id": "0d88eaa1830b5f5119b854718441aa33e86a80a8",
+          "summary": "VoxCPM2 is a tokenizer‑free text‑to‑speech model that can generate multilingual speech, support creative voice design, and perform high‑fidelity voice cloning.",
+          "detail": "The model removes the need for a separate tokenization step, simplifying the pipeline and potentially reducing latency. It supports multiple languages in a single model, which is useful for applications requiring cross‑lingual voice output. Voice cloning aims to reproduce a target speaker's characteristics with minimal data, enabling personalized audio generation.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/84badaf5988b78764ef1673f07ad1bfcb3c024e56c6718fdaf3e3446c3027e16/OpenBMB/VoxCPM",
+          "related": {}
+        },
+        {
+          "title": "OrcaSlicer/OrcaSlicer",
+          "url": "https://github.com/OrcaSlicer/OrcaSlicer",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 17127,
+          "score": 2.0,
+          "id": "edb12038cb023cb57637b6921dbb05c3b34b66cf",
+          "summary": "OrcaSlicer is an open‑source G‑code generator that supports a wide range of 3D printers including Bambu, Prusa, Voron, and Creality models.",
+          "detail": "The slicer translates 3D models into printer‑specific instructions, handling printer-specific features such as variable layer heights and support structures. It is written in C++ for performance and integrates with popular printer firmware. Community contributions expand compatibility with newer printer hardware.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/f1d9dc15548a1340ca8fdde5f9faf828966624b0cbf522d6126a93eaca0a354e/OrcaSlicer/OrcaSlicer",
+          "related": {}
+        },
+        {
+          "title": "PixarAnimationStudios/OpenUSD",
+          "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 7838,
+          "score": 2.0,
+          "id": "da76489b57903b0dd4ace5438eba6db84333e42b",
+          "summary": "OpenUSD is Pixar's open‑source implementation of the Universal Scene Description format for interchange of complex 3D scenes.",
+          "detail": "USD provides a hierarchical, extensible representation of geometry, shading, and animation, enabling efficient collaboration across tools. The repository includes libraries, converters, and documentation to integrate USD into pipelines. Its open‑source release encourages broader adoption beyond Pixar's internal use.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/58168143/8b1c1f00-a5e2-11eb-89f9-6c133404e133",
+          "related": {}
+        },
+        {
+          "title": "SimplifyJobs/Summer2027-Internships",
+          "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 48923,
+          "score": 2.0,
+          "id": "e2e327303c44f2fc00bb984e83d06dbcaa391cc3",
+          "summary": "SimplifyJobs' Summer2027-Internships repo aggregates daily updated internship listings for software engineering, data science, AI, quant, product, and hardware roles.",
+          "detail": "The listings are curated by Simplify and the University of Pittsburgh's CSC, covering opportunities from startups to large tech firms. The repository provides a searchable CSV format, making it easy to filter by role, location, or required skills. Regular updates aim to keep the data current throughout the hiring season.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/266417772/f80b7447-f7ba-41cf-88e0-4922e08bca47",
+          "related": {}
+        },
+        {
+          "title": "Sq00ky/Supra-iDrive6-Android-Auto",
+          "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 686,
+          "score": 2.0,
+          "id": "5021481b5eb6178071edbb5c3201ce83877e99c7",
+          "summary": "Supra-iDrive6-Android-Auto contains code enabling native Android Auto functionality on BMW iDrive6 and Toyota Supra J29 infotainment systems.",
+          "detail": "The project adapts Android Auto's protocols to the proprietary hardware interfaces of the two vehicle platforms, allowing users to project phone apps onto the car display. It includes drivers and UI adaptations specific to each vehicle's firmware. The code is intended for hobbyist experimentation rather than production deployment.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1422812660/dde6b395-47f6-405a-9b78-a93183d0cd1d",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
