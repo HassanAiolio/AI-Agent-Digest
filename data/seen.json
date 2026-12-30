@@ -189,20 +189,10 @@
 "title": "Towards Scale-Up Networking: Challenges and Open Questions",
 "url": "https://arxiv.org/abs/2611.26156v1"
 },
-"042beb9824f1c88977f1f747b2a54f9813ef6523": {
-"date": "2026-09-30",
-"title": "Designing a Fully 3D-Printed Mechanical Calculator",
-"url": "https://hackaday.com/2026/09/29/designing-a-fully-3d-printed-mechanical-calculator/"
-},
 "0456b04488ab0cc9f71adf050db70305bac1d8ef": {
 "date": "2026-10-06",
 "title": "[$] An update on the Sashiko patch-review system",
 "url": "https://lwn.net/Articles/1096963/"
-},
-"0457a7c493365048fe05f78442cf85a3c5467070": {
-"date": "2026-09-30",
-"title": "Security updates for Tuesday",
-"url": "https://lwn.net/Articles/1097466/"
 },
 "045d4c63ba69924c5f4b3011f9b51f547d4953eb": {
 "date": "2026-12-17",
@@ -584,11 +574,6 @@
 "title": "Security updates for Tuesday",
 "url": "https://lwn.net/Articles/1098979/"
 },
-"0f512533a211305b97b784b486eee166316c2675": {
-"date": "2026-09-30",
-"title": "SPLASH: Switching Parallel Layouts of Attention with Seamless Handoff for LLM Serving",
-"url": "https://arxiv.org/abs/2609.37626v1"
-},
 "0f5e0d0f60af5b73bee64695b3a90896aea8b509": {
 "date": "2026-11-01",
 "title": "ethanplusai/harvey",
@@ -769,6 +754,11 @@
 "title": "Top-Level Operational Equilibrium: When is the response of a distributed system predictable from its own telemetry?",
 "url": "https://arxiv.org/abs/2611.20780v1"
 },
+"135cd9df67c8c284f1130235341cb5989c92c225": {
+"date": "2026-12-30",
+"title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+"url": "https://kantiai.com/"
+},
 "137db262de4d370ee69858894d849c5dec0e42ba": {
 "date": "2026-10-10",
 "title": "Let's Encrypt moving to 64-day certificate lifetimes in 2027",
@@ -833,11 +823,6 @@
 "date": "2026-10-07",
 "title": "cathrynlavery/diagram-design",
 "url": "https://github.com/cathrynlavery/diagram-design"
-},
-"15377c314727d0164afd3c767a3f08af48f03ed0": {
-"date": "2026-09-30",
-"title": "Model: SupersonicLabs/Julia-1",
-"url": "https://huggingface.co/SupersonicLabs/Julia-1"
 },
 "154fbef78131eecfc3a43c713cde33a89a07433f": {
 "date": "2026-11-24",
@@ -1034,11 +1019,6 @@
 "title": "Two stable kernels to spread holiday cheer",
 "url": "https://lwn.net/Articles/1115828/"
 },
-"19db7cc5ca5cc5ea9756742a5f11d351db2a9625": {
-"date": "2026-09-30",
-"title": "DevDay 2026 Recap",
-"url": "https://openai.com/index/devday-2026-recap"
-},
 "19dbb983cc8a2e7f177a9b226580ef02c0cdb283": {
 "date": "2026-11-26",
 "title": "Security updates for Wednesday",
@@ -1194,11 +1174,6 @@
 "title": "A Gentle Introduction to Xenomai (Sigma Star)",
 "url": "https://lwn.net/Articles/1114418/"
 },
-"1c9d47a9794512b728120064b4e1ef5b112970d2": {
-"date": "2026-09-30",
-"title": "debpalash/VoiceStudio",
-"url": "https://github.com/debpalash/VoiceStudio"
-},
 "1ceb56a3b3745da84e0d2f1542867de60325d934": {
 "date": "2026-10-25",
 "title": "vercel-labs/agent-browser",
@@ -1279,6 +1254,11 @@
 "title": "More vulnerabilities in widely deployed software",
 "url": "https://lwn.net/Articles/1102044/"
 },
+"1f007411bd039585fb46272cbdff99255d253a79": {
+"date": "2026-12-30",
+"title": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
+"url": "https://arxiv.org/abs/2612.46264v1"
+},
 "1f1dbabb56c455a1ee31471d3aec569976d12000": {
 "date": "2026-11-12",
 "title": "Model: MiniMaxAI/MiniMax-H3-Image",
@@ -1293,6 +1273,11 @@
 "date": "2026-12-23",
 "title": "A Language Model Built by Hand",
 "url": "https://www.vals.ai/research/hand-built-language-model"
+},
+"1f8e5c061db6af71308049210f5f894073825835": {
+"date": "2026-12-30",
+"title": "AprilNEA/OpenLogi",
+"url": "https://github.com/AprilNEA/OpenLogi"
 },
 "1fb256ce62b78d40de29de3e5fd15a4d696f7982": {
 "date": "2026-10-03",
@@ -1408,6 +1393,11 @@
 "date": "2026-12-27",
 "title": "UKGovernmentBEIS/inspect_ai",
 "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
+},
+"22f198d0dae0a3cf0857dd537ae706146ebd8d62": {
+"date": "2026-12-30",
+"title": "gcc-mirror/gcc",
+"url": "https://github.com/gcc-mirror/gcc"
 },
 "22f572dbc7c34cad192c70dfded1b64136282bc6": {
 "date": "2026-12-29",
@@ -1549,6 +1539,11 @@
 "title": "turboderp-org/exllamav3",
 "url": "https://github.com/turboderp-org/exllamav3"
 },
+"25958ca6f900f283a3cc4dae7fe2d7d1482b2a3f": {
+"date": "2026-12-30",
+"title": "MatthewPDingle/GTOpen",
+"url": "https://github.com/MatthewPDingle/GTOpen"
+},
 "25b1a340935c2f41861cf90d5cfc8cf0ee92e9a8": {
 "date": "2026-11-21",
 "title": "carla-simulator/carla",
@@ -1623,11 +1618,6 @@
 "date": "2026-11-04",
 "title": "Accelerating engineering for the physical world",
 "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world"
-},
-"2732fee73e8306fda2c433ff02be970b033c06b7": {
-"date": "2026-09-30",
-"title": "VectifyAI/PageIndex",
-"url": "https://github.com/VectifyAI/PageIndex"
 },
 "2748a793f4b9e07c707c3e77808a9ce565844c29": {
 "date": "2026-11-26",
@@ -2324,6 +2314,11 @@
 "title": "Where scientists draw the line on AI agents",
 "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
 },
+"37dbd5c15072d8b0bfc3bd0fadb3220567679adf": {
+"date": "2026-12-30",
+"title": "[$] In-place memory conversion for confidential VMs",
+"url": "https://lwn.net/Articles/1113887/"
+},
 "38060d78e4d1cdb919f56eb82fd4a47e5c4b5c86": {
 "date": "2026-12-20",
 "title": "Model: banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
@@ -2423,6 +2418,11 @@
 "date": "2026-11-05",
 "title": "[$] Portable Python scripts with dependencies",
 "url": "https://lwn.net/Articles/1104646/"
+},
+"3bc32fdc778d8c275a51ebcf7c566d6d74a915d0": {
+"date": "2026-12-30",
+"title": "google/langextract",
+"url": "https://github.com/google/langextract"
 },
 "3bd05519ba312f2444983e82d20ec938a77f3fc9": {
 "date": "2026-12-09",
@@ -2749,11 +2749,6 @@
 "title": "Hepha OS: Towards Generative IoT Operating Systems by Automatically Synthesizing Verified System Specifications",
 "url": "https://arxiv.org/abs/2612.34356v1"
 },
-"457aebfc529ca099cfba62beae0b11dc18f28e5a": {
-"date": "2026-09-30",
-"title": "Modelling Shared-Space Coordination in mCRL2: a Bach-to-mCRL2 Translation Framework",
-"url": "https://arxiv.org/abs/2609.37726v1"
-},
 "45bc6e5eaf234fa9ba0a096aabdfb0a60f627b82": {
 "date": "2026-12-21",
 "title": "Stable kernel for Sunday with one fix",
@@ -2908,11 +2903,6 @@
 "date": "2026-10-11",
 "title": "BitterSecurity/Decepticon",
 "url": "https://github.com/BitterSecurity/Decepticon"
-},
-"493cf3fce1b87919c50e0ab0463ff661f51d790b": {
-"date": "2026-09-30",
-"title": "NVIDIA Kumo Tabular Sets a New Accuracy-Efficiency Frontier for Tabular Prediction",
-"url": "https://huggingface.co/blog/nvidia/kumo-tabular"
 },
 "494e7307546ba56d21a5efa1f59611451a96f042": {
 "date": "2026-10-02",
@@ -3069,11 +3059,6 @@
 "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
 "url": "https://arxiv.org/abs/2612.27067v1"
 },
-"4e68455146ddc1e8b8a2b6de443e345533903dad": {
-"date": "2026-09-30",
-"title": "ccfddl/ccf-deadlines",
-"url": "https://github.com/ccfddl/ccf-deadlines"
-},
 "4e7167cb2ae24d3b73f9facf016f03808760d95f": {
 "date": "2026-12-20",
 "title": "seemoo-lab/openhaystack",
@@ -3093,6 +3078,11 @@
 "date": "2026-11-26",
 "title": "Model: inclusionAI/LingSante-3.1-flash",
 "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+},
+"4f8033918d1686a430f985573ef1694b17e67b79": {
+"date": "2026-12-30",
+"title": "Security updates for Tuesday",
+"url": "https://lwn.net/Articles/1116900/"
 },
 "4fac6f2c0609558618a1a0f293472984ae3a1cc1": {
 "date": "2026-11-24",
@@ -3489,6 +3479,11 @@
 "title": "zed-industries/gpui",
 "url": "https://github.com/zed-industries/gpui"
 },
+"5a3b20587109ab376824ac6e4492bbfbb8966d2d": {
+"date": "2026-12-30",
+"title": "Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395",
+"url": "https://arxiv.org/abs/2612.46549v1"
+},
 "5a585a847e8766fb83af72ca36b71c02fda44076": {
 "date": "2026-12-08",
 "title": "ClickHouse/ClickHouse",
@@ -3639,20 +3634,10 @@
 "title": "Security updates for Tuesday",
 "url": "https://lwn.net/Articles/1103188/"
 },
-"5d66eee063272dff7964cef7fb6f941122659e53": {
-"date": "2026-09-30",
-"title": "[$] Native support for Rust on the GPU",
-"url": "https://lwn.net/Articles/1095731/"
-},
 "5d7f4fed6185ca5e8230308d511cde2da2cce488": {
 "date": "2026-12-23",
 "title": "Efficient Datalog Processing in Recursive SQL",
 "url": "https://arxiv.org/abs/2612.37274v1"
-},
-"5da9fa34e46f1e6f9197127590ba8a9aaff14b85": {
-"date": "2026-09-30",
-"title": "Firefox 157.0 released",
-"url": "https://lwn.net/Articles/1097495/"
 },
 "5de10b325b974225fa4e148cb934ba2fce02c609": {
 "date": "2026-12-10",
@@ -4234,11 +4219,6 @@
 "title": "Introducing OpenAI Voyager",
 "url": "https://openai.com/index/voyager"
 },
-"6c8121222e04a1f38a1ab84037960015657a39b9": {
-"date": "2026-09-30",
-"title": "DScale: Scaling Block-Diffusion Speculative Decoding with Adaptive Verification",
-"url": "https://arxiv.org/abs/2609.37532v1"
-},
 "6cab9c8cd38347e314ec19080853721e61b4aabd": {
 "date": "2026-11-18",
 "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
@@ -4318,6 +4298,11 @@
 "date": "2026-12-23",
 "title": "Security updates for Tuesday",
 "url": "https://lwn.net/Articles/1115782/"
+},
+"6fcf96ad65aa9d92cadaec5b7d52e231138e31da": {
+"date": "2026-12-30",
+"title": "Trojan Workers in Decentralized LLM Inference",
+"url": "https://arxiv.org/abs/2612.47153v1"
 },
 "70aa42819b966a480cecaec05f07e8aa711ac11f": {
 "date": "2026-10-06",
@@ -4623,6 +4608,11 @@
 "date": "2026-11-12",
 "title": "facebookresearch/faiss",
 "url": "https://github.com/facebookresearch/faiss"
+},
+"7828eee689f022b0b290491f608ad09440fb5ac9": {
+"date": "2026-12-30",
+"title": "flectar/mail",
+"url": "https://github.com/flectar/mail"
 },
 "782e4714a35f2cb897708ea9ae5230abb92a06db": {
 "date": "2026-12-10",
@@ -5279,11 +5269,6 @@
 "title": "Off-Grid Refrigeration Using Fire and Salt",
 "url": "https://hackaday.com/2026/10/18/off-grid-refrigeration-using-fire-and-salt/"
 },
-"890e947ffd2c1f2789585ba26fbb7ec51afb6f64": {
-"date": "2026-09-30",
-"title": "LongHarness Bench: Stress-Testing Language Model Harnesses for Long-Context Reasoning",
-"url": "https://arxiv.org/abs/2609.38137v1"
-},
 "8924cba4778a559fb29c3257c779e80f09c36a25": {
 "date": "2026-10-21",
 "title": "5 GHz Drone Video, With An ESP32",
@@ -5523,11 +5508,6 @@
 "date": "2026-10-21",
 "title": "ModernRelay/omnigraph",
 "url": "https://github.com/ModernRelay/omnigraph"
-},
-"90701eb74b93435ea0466f2b4d6a3f675fa4a726": {
-"date": "2026-09-30",
-"title": "Efficient Linkage-Based Compartmentalization on CHERI",
-"url": "https://arxiv.org/abs/2609.36731v1"
 },
 "909786c7698d64c2e66854943313662cac002467": {
 "date": "2026-11-01",
@@ -5774,11 +5754,6 @@
 "title": "SnailSploit/Claude-Red",
 "url": "https://github.com/SnailSploit/Claude-Red"
 },
-"984223f109f3360b713ad9c5476b160c96fb7faa": {
-"date": "2026-09-30",
-"title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-"url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source"
-},
 "985dbe361e1570a7cb2978be02ff5cf1d5293613": {
 "date": "2026-11-26",
 "title": "Libtt: A Compiler and Runtime for Tenstorrent Processors",
@@ -5918,6 +5893,11 @@
 "date": "2026-10-20",
 "title": "SafeWall: A Risk-Aware Job Walltime Recommendation for HPC Scheduling",
 "url": "https://arxiv.org/abs/2610.26577v1"
+},
+"9b780e5528de913df223fca2ac9a33c81a4aa057": {
+"date": "2026-12-30",
+"title": "akitaonrails/ai-memory",
+"url": "https://github.com/akitaonrails/ai-memory"
 },
 "9b79be566eff35c5e12daa74a3a4ca90dd85ae55": {
 "date": "2026-10-17",
@@ -6144,10 +6124,20 @@
 "title": "Model: orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored-GGUF",
 "url": "https://huggingface.co/orcarouter/OrcaSAQ-2-Cyber-27B-Uncensored-GGUF"
 },
+"a1a1652673bc4089b4f8b973f995603c4060272a": {
+"date": "2026-12-30",
+"title": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
+"url": "https://arxiv.org/abs/2612.46375v1"
+},
 "a1d8f6379606f79d15ce7e59132a839f613427ad": {
 "date": "2026-10-04",
 "title": "The ESP32, An SDR In Itself",
 "url": "https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/"
+},
+"a233b422c325054c9ee8fd5040991a0605e9f5a9": {
+"date": "2026-12-30",
+"title": "Analog Robot Tracks, Gathers Light",
+"url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/"
 },
 "a2357e701f020223b3100435aeb5d89294fe9043": {
 "date": "2026-11-04",
@@ -6339,11 +6329,6 @@
 "title": "DefectDojo/django-DefectDojo",
 "url": "https://github.com/DefectDojo/django-DefectDojo"
 },
-"a7f15a22430da9599cd580f00b1e861949fcea33": {
-"date": "2026-09-30",
-"title": "RLX: A Unified Multi-Backend Tensor Compiler and Distributed Runtime in Rust",
-"url": "https://arxiv.org/abs/2609.37916v1"
-},
 "a7fcfcf24af1c1ba97ae2dbfab874eb504cb99f5": {
 "date": "2026-10-28",
 "title": "Python Typing Survey 2026: AI Tools and the Shifting Checker Landscape",
@@ -6394,6 +6379,11 @@
 "title": "Making Xibalba 64, a New N64 Release in 2026",
 "url": "https://hackaday.com/2026/11/06/making-xibalba-64-a-new-n64-release-in-2026/"
 },
+"a8f754973dd973f6950c42053e892e13097a0fda": {
+"date": "2026-12-30",
+"title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+"url": "https://arxiv.org/abs/2612.47103v1"
+},
 "a936db7d1415bbcbeb0c726b5b3b3bd1e987924a": {
 "date": "2026-10-09",
 "title": "Security updates for Thursday",
@@ -6403,6 +6393,11 @@
 "date": "2026-10-23",
 "title": "Evolving Federated Density Peak Clustering with Shuffler-Based Anonymization",
 "url": "https://arxiv.org/abs/2610.31211v1"
+},
+"a9839d635ad4ccaa1f740afdb1736e4cc030456c": {
+"date": "2026-12-30",
+"title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+"url": "https://arxiv.org/abs/2612.47041v1"
 },
 "a9a2fa09d04b48dd124ee7ac17235ddc2ab77fcb": {
 "date": "2026-10-06",
@@ -6418,6 +6413,11 @@
 "date": "2026-10-01",
 "title": "Automatically Building Machine-Checked Assurance Cases from C Codebases to Requirements",
 "url": "https://arxiv.org/abs/2609.40119v1"
+},
+"aa288dd7dfd2bc5e2f9116c76ecd97dfd4054dad": {
+"date": "2026-12-30",
+"title": "Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning",
+"url": "https://arxiv.org/abs/2612.45970v1"
 },
 "aa43a266bd527bac4c7c3258f450e934fff01a98": {
 "date": "2026-12-16",
@@ -6438,11 +6438,6 @@
 "date": "2026-11-02",
 "title": "A Game Engine For Microcontrollers",
 "url": "https://hackaday.com/2026/11/01/a-game-engine-for-microcontrollers/"
-},
-"ab15f474a2763269ec4e90c6123dcec8d5ee3dbf": {
-"date": "2026-09-30",
-"title": "bytedance/deer-flow",
-"url": "https://github.com/bytedance/deer-flow"
 },
 "ab374f53b7501bdbc9399b76fbeed4ae57b26673": {
 "date": "2026-11-25",
@@ -6624,11 +6619,6 @@
 "title": "Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses",
 "url": "https://arxiv.org/abs/2611.24924v1"
 },
-"b053be64fa45fe589d794b0368b3913dca8ec91a": {
-"date": "2026-09-30",
-"title": "Model: apple/LensVLM-9B",
-"url": "https://huggingface.co/apple/LensVLM-9B"
-},
 "b060292eebc6557f52a8b512b7f95009e67e56ae": {
 "date": "2026-10-06",
 "title": "Security updates for Monday",
@@ -6668,11 +6658,6 @@
 "date": "2026-10-15",
 "title": "Linus Torvalds's first LLM-assisted patch series",
 "url": "https://lwn.net/Articles/1100449/"
-},
-"b14d25c89d1d9c69ba0594c0f922cca47fa3c64f": {
-"date": "2026-09-30",
-"title": "cs341-illinois/coursebook",
-"url": "https://github.com/cs341-illinois/coursebook"
 },
 "b15c8270fe6dd38c3fbe288f247858c17a146fde": {
 "date": "2026-11-17",
@@ -6719,11 +6704,6 @@
 "title": "nemotron-halloween",
 "url": "https://huggingface.co/blog/nvidia/nemotron-halloween"
 },
-"b2857b5e3c1e5766e8c12368b81c18c8736bcbe1": {
-"date": "2026-09-30",
-"title": "A Simple Solution for Streamlining Battery Recycling",
-"url": "https://hackaday.com/2026/09/30/a-simple-solution-for-streamlining-battery-recycling/"
-},
 "b2958ac814c0e14764192f2b043cb590268b16d3": {
 "date": "2026-10-07",
 "title": "DySCo: Dynamic Sharding for Collaborative Edge-Cloud LLM Inference with Depth-Synchronized Batching",
@@ -6768,6 +6748,11 @@
 "date": "2026-11-24",
 "title": "CachyOS November 2026 release",
 "url": "https://lwn.net/Articles/1109269/"
+},
+"b46580928fbddca42919d2301e276b40f9d16143": {
+"date": "2026-12-30",
+"title": "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment",
+"url": "https://arxiv.org/abs/2612.47003v1"
 },
 "b48a6c03398c2d63b5267eb61b8e90fe2a522d5c": {
 "date": "2026-11-13",
@@ -7048,6 +7033,11 @@
 "date": "2026-10-22",
 "title": "deepseek-ai/FlashMLA",
 "url": "https://github.com/deepseek-ai/FlashMLA"
+},
+"bbe03d9743dfbee59c52b3ae2684278f54f09a73": {
+"date": "2026-12-30",
+"title": "A USB WiFi Driver for Android Userspace",
+"url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/"
 },
 "bbff35becad7ca5af6b678bf03dc8feacba5cd5d": {
 "date": "2026-10-07",
@@ -7404,11 +7394,6 @@
 "title": "Lillith Tells Your Future",
 "url": "https://hackaday.com/2026/11/08/lillith-tells-your-future/"
 },
-"c61d10c02af1efda0160c696aeabd6669c2e2226": {
-"date": "2026-09-30",
-"title": "Byzantine Causal Reliable Broadcast with Constant Metadata Overhead",
-"url": "https://arxiv.org/abs/2609.37913v1"
-},
 "c6524b3bb676a860909056e7c34a6e95fe7b9208": {
 "date": "2026-11-21",
 "title": "elementalsouls/Claude-BugHunter",
@@ -7559,11 +7544,6 @@
 "title": "HeyPuter/everything",
 "url": "https://github.com/HeyPuter/everything"
 },
-"c9bc0041a42f3dbeeb542e0a3248dd06387e3cbc": {
-"date": "2026-09-30",
-"title": "Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning",
-"url": "https://arxiv.org/abs/2609.38147v1"
-},
 "ca1ec6c6a1a1314d953bafc0b010c073f56e9464": {
 "date": "2026-10-09",
 "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
@@ -7673,11 +7653,6 @@
 "date": "2026-10-13",
 "title": "DARPA Lift Challenge Won by Helicopter",
 "url": "https://hackaday.com/2026/10/12/darpa-lift-challenge-won-by-helicopter/"
-},
-"cc8a53aa0da51ad535b56e7b408e23a741652ef4": {
-"date": "2026-09-30",
-"title": "SemiAnalysisAI/InferenceX",
-"url": "https://github.com/SemiAnalysisAI/InferenceX"
 },
 "ccb22d6eec1b2ae0a45b45dbebc33fa1f644d018": {
 "date": "2026-11-17",
@@ -8209,6 +8184,16 @@
 "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
 "url": "https://arxiv.org/abs/2612.17241v1"
 },
+"d998712510bd845a3f575d1665e3528dc052aeb3": {
+"date": "2026-12-30",
+"title": "40c3: Key Knowledge in Lockpicking",
+"url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/"
+},
+"d9f2ec77e5cd123ce5b6dd9eb7df0987fab99597": {
+"date": "2026-12-30",
+"title": "A Tractable Circuit Map For Join Queries",
+"url": "https://arxiv.org/abs/2612.46474v1"
+},
 "da16f84e21510496b9ca810e027cf9e353528a5b": {
 "date": "2026-10-22",
 "title": "k2-fsa/OmniVoice",
@@ -8344,11 +8329,6 @@
 "title": "3FS: High Performance Distributed Filesystem",
 "url": "https://github.com/deepseek-ai/3fs"
 },
-"dd66acaed2a04b44cad22fd2bd31d13ed4bc8e27": {
-"date": "2026-09-30",
-"title": "Introducing GPT-6.1 Sol",
-"url": "https://openai.com/index/introducing-gpt-6-1-sol"
-},
 "dd6a9d14a094d1594baeb964ac415610498cc4a0": {
 "date": "2026-10-19",
 "title": "Graphify-Labs/graphify",
@@ -8448,11 +8428,6 @@
 "date": "2026-12-19",
 "title": "elalish/manifold",
 "url": "https://github.com/elalish/manifold"
-},
-"dfa5dcc7a3330d421efa2914612b85e3096825ec": {
-"date": "2026-09-30",
-"title": "[$] The kernel from a PostgreSQL point of view",
-"url": "https://lwn.net/Articles/1096827/"
 },
 "dfd41805582ca7915385634df1331ea70dea5511": {
 "date": "2026-11-10",
@@ -8773,6 +8748,11 @@
 "date": "2026-10-01",
 "title": "JayWebtech/autoshorts",
 "url": "https://github.com/JayWebtech/autoshorts"
+},
+"e855b228c703d312ee56e33cd0a659f8cdf4a5d1": {
+"date": "2026-12-30",
+"title": "Model: openbmb/MiniCPM-o-5_5",
+"url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
 },
 "e8690f74b67f56983d288ac628cf8aa1b7f6cf1c": {
 "date": "2026-11-06",
@@ -9618,10 +9598,5 @@
 "date": "2026-10-14",
 "title": "Higgsfield takes AI video from 1 minute to over 10",
 "url": "https://openai.com/index/higgsfield-longer-videos-voice"
-},
-"fff9c30c1ce274ddb42dac1749af76570824f76a": {
-"date": "2026-09-30",
-"title": "UserProxyBench: Evaluating LLM User Simulators for Agent Benchmarks and Training",
-"url": "https://arxiv.org/abs/2609.38043v1"
 }
 }

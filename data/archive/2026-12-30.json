@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T09:42:57+00:00",
+  "stats": {
+    "fetched": 217,
+    "new_after_dedupe": 161,
+    "published": 22,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 21,
+      "supported": 21,
+      "dropped": 0,
+      "unverifiable": 2,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Decentralized LLMs got a Trojan, and a 95‑billion‑parameter model just fit on a single RTX 5090.",
+    "stories": [
+      {
+        "kicker": "AI security",
+        "headline": "Trojan worker hijacks decentralized LLM inference",
+        "body": "**Subtle sabotage:** a malicious worker can slip into layer‑sharded inference and nudge token outputs using only its hidden state. The attack works on models like Ministral‑3‑8B and Qwen3‑4B.",
+        "why": "If you run distributed inference, you now need to verify each layer’s integrity.",
+        "ids": [
+          "6fcf96ad65aa9d92cadaec5b7d52e231138e31da"
+        ]
+      },
+      {
+        "kicker": "Hardware hack",
+        "headline": "ZeroLattice runs 95B model on 32 GB RTX 5090",
+        "body": "**VRAM miracle:** ZeroLattice squeezes the 95.2 B‑parameter Mistral 5 Nano into a single 32 GB GPU, delivering 320‑333 tokens per second. No multi‑GPU tricks required.",
+        "why": "You can prototype massive models on a desktop without a GPU farm.",
+        "ids": [
+          "a9839d635ad4ccaa1f740afdb1736e4cc030456c"
+        ]
+      },
+      {
+        "kicker": "Embedded AI",
+        "headline": "Kanti TTS offers sub‑megabyte neural speech",
+        "body": "**Tiny voice:** Kanti TTS releases two open‑source models, Tiny at 254 KB and Small at 5.4 MB, both run on low‑end CPUs. Perfect for edge devices that need speech without cloud calls.",
+        "why": "Brings neural TTS to microcontrollers and hobbyist boards.",
+        "ids": [
+          "135cd9df67c8c284f1130235341cb5989c92c225"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Downloads:** MiniCPM‑o‑5_5 has 43 downloads on Hugging Face.",
+        "id": "e855b228c703d312ee56e33cd0a659f8cdf4a5d1"
+      },
+      {
+        "text": "**Updates:** Security patches rolled out for Debian, Fedora, Ubuntu and others.",
+        "id": "4f8033918d1686a430f985573ef1694b17e67b79"
+      },
+      {
+        "text": "**Attention:** CapsuleGQA proposes group‑adaptive decoding for Arm SME servers.",
+        "id": "1f007411bd039585fb46272cbdff99255d253a79"
+      },
+      {
+        "text": "**Repo:** langextract lets LLMs pull structured data from raw text.",
+        "id": "3bc32fdc778d8c275a51ebcf7c566d6d74a915d0"
+      },
+      {
+        "text": "**VMs:** In‑place memory conversion enables confidential VM page state switches.",
+        "id": "37dbd5c15072d8b0bfc3bd0fadb3220567679adf"
+      },
+      {
+        "text": "**Merkle:** Parallel Jellyfish cuts Ethereum block root construction from 65% to faster builds.",
+        "id": "b46580928fbddca42919d2301e276b40f9d16143"
+      }
+    ],
+    "number": {
+      "value": "95.2B",
+      "label": "parameters of the Mistral 5 Nano model ZeroLattice runs",
+      "id": "a9839d635ad4ccaa1f740afdb1736e4cc030456c"
+    },
+    "sign_off": "That’s your overnight sprint, see you tomorrow",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "82f4542942f8183c5d709e8851e858776234fdc0",
+      "title": "Hello 2027",
+      "url": "https://codeforces.com/contests/2306",
+      "source": "Codeforces",
+      "starts": "2027-01-05T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 05 Jan 14:35 UTC"
+    },
+    {
+      "id": "d13145eb9c8dbb36406efb76dfd4dd4130e2d4eb",
+      "title": "Codeforces Round 1145 (Div. 2)",
+      "url": "https://codeforces.com/contests/2307",
+      "source": "Codeforces",
+      "starts": "2027-01-07T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Thu 07 Jan 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-29T18:47:22+00:00",
+      "points": null,
+      "score": 10.0,
+      "id": "6fcf96ad65aa9d92cadaec5b7d52e231138e31da",
+      "summary": "A Trojan worker can infiltrate layer‑sharded decentralized LLM inference and subtly alter token predictions using only its single layer's hidden state.",
+      "detail": "The study simulates exact local inference on two open‑weight models, showing the Trojan can nudge activations along typical directions while staying within normal magnitude limits, evading peer‑to‑peer activation monitors that prior work assumed effective.",
+      "key_points": [
+        "Ministral-3-8B",
+        "Qwen3-4B"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.34111v1",
+        "date": "2026-12-22",
+        "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+      }
+    },
+    {
+      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+      "url": "https://arxiv.org/abs/2612.47103v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-29T18:18:09+00:00",
+      "points": null,
+      "score": 8.0,
+      "id": "a8f754973dd973f6950c42053e892e13097a0fda",
+      "summary": "Two methods—knowledge‑graph embeddings and GPT‑generated data augmentation—improve adverse drug event extraction on the 2018 n2c2 clinical notes dataset.",
+      "detail": "Both approaches raise detection performance without sacrificing, and sometimes improving, memory efficiency, indicating that external biomedical knowledge and large‑language‑model augmentation are complementary for clinical NLP tasks.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "url": "https://arxiv.org/abs/2612.47041v1",
+      "source": "arXiv cs.NE",
+      "section": "ai-ml",
+      "published": "2026-12-29T17:50:29+00:00",
+      "points": null,
+      "score": 7.5,
+      "id": "a9839d635ad4ccaa1f740afdb1736e4cc030456c",
+      "summary": "ZeroLattice runs the 95.2 B‑parameter Mistral 5 Nano model entirely in 32 GB VRAM of an RTX 5090 at 320‑333 tokens per second.",
+      "detail": "The C++20/CUDA engine avoids host weight offload by mixing compression, two‑stream execution, 2‑bit sparse KV compression, and a speculative drafter, all under a 420 W power cap, overcoming the usual bottlenecks of non‑MoE memory reads and Python overhead.",
+      "key_points": [
+        "95.2B parameters",
+        "32 GB VRAM",
+        "320‑333 tok/s"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "source": "Hacker News",
+      "section": "embedded",
+      "published": "2026-12-29T14:34:56+00:00",
+      "points": 229,
+      "score": 4.0,
+      "id": "135cd9df67c8c284f1130235341cb5989c92c225",
+      "summary": "Kanti TTS releases two open‑source neural TTS models: Tiny at 254 KB and Small at 5.4 MB, both runnable on low‑end hardware.",
+      "detail": "The models are pure C99 with no dynamic memory allocation, output 24 kHz audio, and can run on devices ranging from ESP32‑C3 to browsers, offering privacy‑preserving on‑device speech synthesis.",
+      "key_points": [
+        "254 KB Tiny",
+        "5.4 MB Small"
+      ],
+      "tag": "Release",
+      "highlight": true,
+      "image": "https://kantiai.com/og-image.png",
+      "related": {}
+    },
+    {
+      "title": "A USB WiFi Driver for Android Userspace",
+      "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-29T15:00:14+00:00",
+      "points": null,
+      "score": 3.5,
+      "id": "bbe03d9743dfbee59c52b3ae2684278f54f09a73",
+      "summary": "A new USB Wi‑Fi driver enables Android userspace applications to control Wi‑Fi hardware directly.",
+      "detail": "The driver targets Android phones lacking cellular connectivity, providing an alternative path for network access by exposing the built‑in Wi‑Fi interface to user‑level programs.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/android-usb-net-featured.jpg",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Trojan Workers in Decentralized LLM Inference",
+          "url": "https://arxiv.org/abs/2612.47153v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-29T18:47:22+00:00",
+          "points": null,
+          "score": 10.0,
+          "id": "6fcf96ad65aa9d92cadaec5b7d52e231138e31da",
+          "summary": "A Trojan worker can infiltrate layer‑sharded decentralized LLM inference and subtly alter token predictions using only its single layer's hidden state.",
+          "detail": "The study simulates exact local inference on two open‑weight models, showing the Trojan can nudge activations along typical directions while staying within normal magnitude limits, evading peer‑to‑peer activation monitors that prior work assumed effective.",
+          "key_points": [
+            "Ministral-3-8B",
+            "Qwen3-4B"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+            "url": "https://arxiv.org/abs/2612.34111v1",
+            "date": "2026-12-22",
+            "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+          }
+        },
+        {
+          "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+          "url": "https://arxiv.org/abs/2612.47103v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-29T18:18:09+00:00",
+          "points": null,
+          "score": 8.0,
+          "id": "a8f754973dd973f6950c42053e892e13097a0fda",
+          "summary": "Two methods—knowledge‑graph embeddings and GPT‑generated data augmentation—improve adverse drug event extraction on the 2018 n2c2 clinical notes dataset.",
+          "detail": "Both approaches raise detection performance without sacrificing, and sometimes improving, memory efficiency, indicating that external biomedical knowledge and large‑language‑model augmentation are complementary for clinical NLP tasks.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+          "url": "https://arxiv.org/abs/2612.47041v1",
+          "source": "arXiv cs.NE",
+          "section": "ai-ml",
+          "published": "2026-12-29T17:50:29+00:00",
+          "points": null,
+          "score": 7.5,
+          "id": "a9839d635ad4ccaa1f740afdb1736e4cc030456c",
+          "summary": "ZeroLattice runs the 95.2 B‑parameter Mistral 5 Nano model entirely in 32 GB VRAM of an RTX 5090 at 320‑333 tokens per second.",
+          "detail": "The C++20/CUDA engine avoids host weight offload by mixing compression, two‑stream execution, 2‑bit sparse KV compression, and a speculative drafter, all under a 420 W power cap, overcoming the usual bottlenecks of non‑MoE memory reads and Python overhead.",
+          "key_points": [
+            "95.2B parameters",
+            "32 GB VRAM",
+            "320‑333 tok/s"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Model: openbmb/MiniCPM-o-5_5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-28T07:14:29.000Z",
+          "points": 486,
+          "score": 1.5,
+          "id": "e855b228c703d312ee56e33cd0a659f8cdf4a5d1",
+          "summary": "The MiniCPM‑o‑5_5 model on Hugging Face has been downloaded 43 times and received 486 likes.",
+          "detail": "Listed as an any‑to‑any model, MiniCPM‑o‑5_5 continues to attract community interest, reflecting its relevance for lightweight inference scenarios despite limited public metrics.",
+          "key_points": [
+            "43 downloads",
+            "486 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "url": "https://kantiai.com/",
+          "source": "Hacker News",
+          "section": "embedded",
+          "published": "2026-12-29T14:34:56+00:00",
+          "points": 229,
+          "score": 4.0,
+          "id": "135cd9df67c8c284f1130235341cb5989c92c225",
+          "summary": "Kanti TTS releases two open‑source neural TTS models: Tiny at 254 KB and Small at 5.4 MB, both runnable on low‑end hardware.",
+          "detail": "The models are pure C99 with no dynamic memory allocation, output 24 kHz audio, and can run on devices ranging from ESP32‑C3 to browsers, offering privacy‑preserving on‑device speech synthesis.",
+          "key_points": [
+            "254 KB Tiny",
+            "5.4 MB Small"
+          ],
+          "tag": "Release",
+          "highlight": true,
+          "image": "https://kantiai.com/og-image.png",
+          "related": {}
+        },
+        {
+          "title": "A USB WiFi Driver for Android Userspace",
+          "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-29T15:00:14+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "bbe03d9743dfbee59c52b3ae2684278f54f09a73",
+          "summary": "A new USB Wi‑Fi driver enables Android userspace applications to control Wi‑Fi hardware directly.",
+          "detail": "The driver targets Android phones lacking cellular connectivity, providing an alternative path for network access by exposing the built‑in Wi‑Fi interface to user‑level programs.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/android-usb-net-featured.jpg",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Tuesday",
+          "url": "https://lwn.net/Articles/1116900/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-29T14:10:09+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "4f8033918d1686a430f985573ef1694b17e67b79",
+          "summary": "Security updates were released for Debian, Fedora, Mageia, Red Hat, SUSE, and Ubuntu, covering dozens of packages such as condor, imagemagick, mariadb, sudo, cockpit, openssh, and rsyslog.",
+          "detail": "The updates address vulnerabilities across a wide range of software, from database servers to desktop utilities. Each distribution lists its specific affected packages, indicating coordinated effort among Linux vendors to patch known issues promptly.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "[$] In-place memory conversion for confidential VMs",
+          "url": "https://lwn.net/Articles/1113887/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-29T14:20:37+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "37dbd5c15072d8b0bfc3bd0fadb3220567679adf",
+          "summary": "Two presentations at KVM Forum 2026 detailed in-place conversion of memory pages between private and shared states for confidential virtual machines.",
+          "detail": "The talks covered mechanisms for tracking page state and highlighted remaining kernel and QEMU work needed to fully support dynamic memory confidentiality, reflecting growing interest in hardware-backed VM isolation.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "40c3: Key Knowledge in Lockpicking",
+          "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-30T00:00:03+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "d998712510bd845a3f575d1665e3528dc052aeb3",
+          "summary": "Hackaday reported a 40c3 talk that surveyed current lockpicking techniques and tools.",
+          "detail": "Presenters Cameron, mh, and Ray demonstrated modern methods and equipment, offering a concise overview for enthusiasts interested in the mechanical security hobby.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png",
+          "related": {}
+        },
+        {
+          "title": "Analog Robot Tracks, Gathers Light",
+          "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-30T03:00:12+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "a233b422c325054c9ee8fd5040991a0605e9f5a9",
+          "summary": "Hackaday highlighted a project where a microcontroller‑driven robot tracks and gathers light using simple programming.",
+          "detail": "The article notes how advances in microcontroller accessibility have reduced the need for specialized hardware, enabling hobbyists to build light‑sensing robots with minimal effort.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
+          "url": "https://arxiv.org/abs/2612.46264v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-29T09:14:35+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "1f007411bd039585fb46272cbdff99255d253a79",
+          "summary": "The CapsuleGQA framework proposes group‑adaptive attention decoding for multi‑HBM Arm SME servers to improve LLM inference efficiency.",
+          "detail": "By co‑designing intra‑core computation and hierarchical scheduling, CapsuleGQA aims to reduce idle SME tiles and balance load across HBM domains, addressing bottlenecks in current fixed‑layout implementations.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+            "url": "https://arxiv.org/abs/2612.34111v1",
+            "date": "2026-12-22",
+            "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+          }
+        },
+        {
+          "title": "A Tractable Circuit Map For Join Queries",
+          "url": "https://arxiv.org/abs/2612.46474v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-29T12:08:12+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "d9f2ec77e5cd123ce5b6dd9eb7df0987fab99597",
+          "summary": "A new study maps the trade‑off between succinctness and tractability for ${\\cup,\\times\\}$‑circuit representations of join query results.",
+          "detail": "Focusing on factorised databases, the paper systematically explores how different circuit subclasses affect size guarantees and algorithmic feasibility, extending prior work on d‑representations.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "LeanDB: Verifying Synthesized Query Engines With Lean",
+            "url": "https://arxiv.org/abs/2612.44661v1",
+            "date": "2026-12-29",
+            "id": "0fe4927bf03bc5a1b9c139a0cbc3cec6eb3686f1"
+          }
+        },
+        {
+          "title": "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment",
+          "url": "https://arxiv.org/abs/2612.47003v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-29T17:31:46+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "b46580928fbddca42919d2301e276b40f9d16143",
+          "summary": "State root construction dominates block production time, taking 65% of processing on average for Ethereum mainnet blocks using the Merkle Patricia trie, while transaction execution accounts for only 19%.",
+          "detail": "The authors replayed 25,000 consecutive Ethereum blocks on REVM, finding that the sequential MPT root computation is the bottleneck. Switching to a sequential Jellyfish Merkle tree reduces root time to 36% but execution rises to 32%, indicating trade‑offs between tree design and transaction processing.",
+          "key_points": [
+            "65% root construction",
+            "19% execution time"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
+          "url": "https://arxiv.org/abs/2612.46375v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-29T10:46:47+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "a1a1652673bc4089b4f8b973f995603c4060272a",
+          "summary": "HotBC introduces hotness‑aware sharding and off‑chain decoding to lower blockchain storage overhead and improve data retrieval latency.",
+          "detail": "By partitioning data on‑chain and moving heavy decoding and verification tasks off‑chain, HotBC reduces the storage pressure on nodes while maintaining data integrity. The hotness‑aware shard mechanism prioritizes frequently accessed data, aiming to alleviate the inefficiencies of sequential data access in existing erasure‑coding schemes.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395",
+          "url": "https://arxiv.org/abs/2612.46549v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-29T13:12:56+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "5a3b20587109ab376824ac6e4492bbfbb8966d2d",
+          "summary": "Tandem runs the MiniMax‑H3‑Image diffusion transformer on AMD Ryzen AI MAX+ 395, leveraging 128 GB unified memory and a 48.1 GB model footprint.",
+          "detail": "The system co‑designs a 256‑byte‑aligned safetensors pack, int8 GEMM on the iGPU, and bf16 attention on the NPU, using a dual‑engine scheduler to split workloads. It targets int8 weights and activations with 256‑way Hadamard rotation, while keeping attention and VAE layers in bf16 for performance.",
+          "key_points": [
+            "128 GB unified memory",
+            "48.1 GB model size"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning",
+          "url": "https://arxiv.org/abs/2612.45970v1",
+          "source": "arXiv cs.LG",
+          "section": "cs-research",
+          "published": "2026-12-29T05:33:47+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "aa288dd7dfd2bc5e2f9116c76ecd97dfd4054dad",
+          "summary": "The paper derives mutual‑information bounds showing that privacy leakage in decentralized federated learning depends on node placement and evolves over time before exact model recovery.",
+          "detail": "Using a stacked observation model for colluding nodes in D‑SGD, the authors obtain a projection bound on cumulative leakage under a quadratic Gaussian assumption. The analysis reveals that identical‑size collusion sets can pose different risks based on their positions in the communication graph.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private",
+            "url": "https://arxiv.org/abs/2612.26614v1",
+            "date": "2026-12-17",
+            "id": "7ed25925c3c35e49d8eefe228b9074cd31c6e03b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "google/langextract",
+          "url": "https://github.com/google/langextract",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 40127,
+          "score": 2.5,
+          "id": "3bc32fdc778d8c275a51ebcf7c566d6d74a915d0",
+          "summary": "langextract is a Python library that extracts structured information from unstructured text using LLMs with source grounding and interactive visualization.",
+          "detail": "The tool integrates large language models to parse raw text, providing precise citations for each extracted element and offering a UI for users to explore and refine the results, facilitating downstream data processing tasks.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/0bd9da0310c527b566dc9bd457b6f4d214d175f0c204f285120cfbfdcb315630/google/langextract",
+          "related": {}
+        },
+        {
+          "title": "AprilNEA/OpenLogi",
+          "url": "https://github.com/AprilNEA/OpenLogi",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 28060,
+          "score": 2.0,
+          "id": "1f8e5c061db6af71308049210f5f894073825835",
+          "summary": "OpenLogi is a native, local‑first Rust application that replaces Logitech Options+ for remapping buttons, DPI, and SmartShift via HID++ without telemetry.",
+          "detail": "Designed for privacy‑focused users, OpenLogi runs locally, requires no account, and directly interfaces with Logitech devices over the HID++ protocol, offering customizable hardware control while avoiding cloud dependencies.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1248194723/027636c2-3777-4a45-b2f4-e64950b94a13",
+          "related": {}
+        },
+        {
+          "title": "MatthewPDingle/GTOpen",
+          "url": "https://github.com/MatthewPDingle/GTOpen",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 249,
+          "score": 2.0,
+          "id": "25958ca6f900f283a3cc4dae7fe2d7d1482b2a3f",
+          "summary": "GTOpen is an open‑source poker solver written in Rust that supports heads‑up postflop CFR on CPU and CUDA and includes a multi‑way preflop lab with limps, arbitrary bet sizes, player profiling, and a zero‑install web UI.",
+          "detail": "The solver targets both CPU and GPU execution, enabling faster counter‑factual regret calculations. Its web UI requires no installation, simplifying deployment for researchers and hobbyists. Player profiling tools allow analysis of exploitability against specific strategies.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/8ab2eb43585c8b5993a25cc21874d65f3d59c4d1766e66cfdd0a3d1ef8ce7a39/MatthewPDingle/GTOpen",
+          "related": {}
+        },
+        {
+          "title": "akitaonrails/ai-memory",
+          "url": "https://github.com/akitaonrails/ai-memory",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 17447,
+          "score": 2.0,
+          "id": "9b780e5528de913df223fca2ac9a33c81a4aa057",
+          "summary": "ai-memory is a Rust library that provides long‑term memory storage for coding agents, enabling state persistence across CLI sessions and handoff between different agent providers.",
+          "detail": "The library abstracts memory backends so agents can retrieve prior context without re‑training. It is designed to be language‑agnostic, facilitating integration with various AI agent frameworks and supporting seamless transitions when switching vendors.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/9d3f67659361610f43bf6112ff96b8c28f2c5fe5bbc9729c858edb5f9d03e500/akitaonrails/ai-memory",
+          "related": {
+            "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+            "url": "https://arxiv.org/abs/2612.36815v1",
+            "date": "2026-12-23",
+            "id": "46585bf7700c983641fad785c2250b43225bcb0a"
+          }
+        },
+        {
+          "title": "flectar/mail",
+          "url": "https://github.com/flectar/mail",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 6043,
+          "score": 2.0,
+          "id": "7828eee689f022b0b290491f608ad09440fb5ac9",
+          "summary": "mail is a Rust‑based mail server built for speed, offering native performance, instant startup, and roughly 20 MB of private memory usage when idle.",
+          "detail": "Its lightweight architecture reduces latency for incoming and outgoing mail handling. The low memory footprint makes it suitable for containerized deployments and edge devices where resources are limited.",
+          "key_points": [
+            "~20 MB idle memory"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1355349898/e72232c7-a99d-4448-83e8-4025345a1544",
+          "related": {}
+        },
+        {
+          "title": "gcc-mirror/gcc",
+          "url": "https://github.com/gcc-mirror/gcc",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 11462,
+          "score": 2.0,
+          "id": "22f198d0dae0a3cf0857dd537ae706146ebd8d62",
+          "summary": "The gcc-mirror repository hosts a full copy of the GNU Compiler Collection source code on GitHub.",
+          "detail": "Mirroring provides easier access for contributors and CI pipelines, ensuring the latest GCC releases and development branches are available alongside the official GNU mirrors.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/2b26a25cf128d3eb94ae17de905d12120dfe8f291e85f9e9fa12e5df7a55efd0/gcc-mirror/gcc",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
