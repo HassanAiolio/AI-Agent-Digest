@@ -1,0 +1,647 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T09:44:05+00:00",
+  "stats": {
+    "fetched": 208,
+    "new_after_dedupe": 156,
+    "published": 22,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 15,
+      "supported": 15,
+      "dropped": 0,
+      "unverifiable": 3,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your inbox just got a dose of self‑teaching AI, CPU‑free gaming, and a GPU‑light LLM trick.",
+    "stories": [
+      {
+        "kicker": "Open models",
+        "headline": "Meta-Rubrics lets policies learn rewards on the fly",
+        "body": "**Learning rewards at runtime:** Meta-Rubrics infers natural‑language rubrics as reward functions during deployment, letting policies adapt to open‑ended tasks without retraining.",
+        "why": "It gives you a way to tweak behavior in the field without rebuilding the model.",
+        "ids": [
+          "cb38b6d41e797f993ecd341c3febedbc620ff41c"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "FPGA runs Tetris without a CPU",
+        "body": "**Hardwired fun:** Dilshan’s FPGA implementation of Tetris lives entirely in digital logic, removing the need for any processor.",
+        "why": "Shows how far you can push pure hardware for low‑latency, power‑tight applications.",
+        "ids": [
+          "ff7a24639a5cae730ab38935cc4067d2dd47e682"
+        ]
+      },
+      {
+        "kicker": "Research",
+        "headline": "GhostCake offloads LLM state to host memory",
+        "body": "**Memory shuffle:** GhostCake moves most decode state to host RAM, keeping only a small slice on the GPU so many requests share one decode step.",
+        "why": "You can squeeze more concurrent LLM calls onto a single GPU, cutting costs.",
+        "ids": [
+          "e948dae75feaca49fb699866d6f18ece00ccb7d1"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Behaviour model:** 290M‑parameter decoder solves 99% of goals within 64 attempts.",
+        "id": "638d13da9e71a536273d58e5c738750672237342"
+      },
+      {
+        "text": "**Speculative decode:** CD‑Spec speeds diffusion models without extra training.",
+        "id": "8370a3f3e4f0e81101ca496e960560adf9ef092c"
+      },
+      {
+        "text": "**Security updates:** Debian, Fedora, Ubuntu and others patch dozens of packages.",
+        "id": "67dfd47584c7bee70fdd26b4ae88188ee9bee042"
+      },
+      {
+        "text": "**Network monitor:** sniffnet watches traffic live in Rust.",
+        "id": "2b8190a9070079d78bfa3534753d449c4aeade20"
+      },
+      {
+        "text": "**Kernel trio:** Stable kernels 6.12.124, 6.6.167, 6.1.197 released.",
+        "id": "6ab2a532154ad16a772e344865030bd268f25f23"
+      },
+      {
+        "text": "**Skill scanner:** SkillSpector checks AI agents for prompt‑injection bugs.",
+        "id": "e30f8dee0b0bb108c2cf44a554cfd974a5900266"
+      }
+    ],
+    "number": {
+      "value": "290M",
+      "label": "parameters in the behaviour language model",
+      "id": "638d13da9e71a536273d58e5c738750672237342"
+    },
+    "sign_off": "Catch you tomorrow—same time, same code.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "82f4542942f8183c5d709e8851e858776234fdc0",
+      "title": "Hello 2027",
+      "url": "https://codeforces.com/contests/2306",
+      "source": "Codeforces",
+      "starts": "2027-01-05T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 05 Jan 14:35 UTC"
+    },
+    {
+      "id": "d13145eb9c8dbb36406efb76dfd4dd4130e2d4eb",
+      "title": "Codeforces Round 1145 (Div. 2)",
+      "url": "https://codeforces.com/contests/2307",
+      "source": "Codeforces",
+      "starts": "2027-01-07T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Thu 07 Jan 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "url": "https://arxiv.org/abs/2612.49083v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-30T18:41:28+00:00",
+      "points": null,
+      "score": 8.5,
+      "id": "cb38b6d41e797f993ecd341c3febedbc620ff41c",
+      "summary": "Meta-Rubrics introduces a framework that infers natural-language rubrics as reward functions during deployment to enable policy adaptation in open-ended tasks.",
+      "detail": "The approach treats reward discovery as a learning problem, allowing agents to construct a verification-generation gap from limited interaction. It aims to improve performance where explicit evaluators are unavailable, extending prior RL and search methods.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+      "url": "https://arxiv.org/abs/2612.48956v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-30T17:42:54+00:00",
+      "points": null,
+      "score": 5.5,
+      "id": "638d13da9e71a536273d58e5c738750672237342",
+      "summary": "A 290M-parameter decoder pretrained on two million synthetic episodes solves 99% of held-out multi-goal missions within 64 attempts, achieving 19.5% success on the first try.",
+      "detail": "The model treats each action as a token, enabling exact replay and verification. Missions average seventeen goals and two thousand tokens. No exploration, rewards, or world observations were used during pretraining.",
+      "key_points": [
+        "290M parameters",
+        "19.5% single-attempt success",
+        "99% solved within 64 attempts"
+      ],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+        "url": "https://arxiv.org/abs/2612.45266v1",
+        "date": "2026-12-29",
+        "id": "c4593560f7f7204f0ccb32d702292af633080d05"
+      }
+    },
+    {
+      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.49068v1",
+      "source": "arXiv cs.CL",
+      "section": "ai-ml",
+      "published": "2026-12-30T18:37:51+00:00",
+      "points": null,
+      "score": 5.0,
+      "id": "8370a3f3e4f0e81101ca496e960560adf9ef092c",
+      "summary": "CD-Spec provides a training-free, lossless cross-block self-speculative decoding pipeline that uses interim predictions to accelerate continuous diffusion language models.",
+      "detail": "By treating early block outputs as provisional prefixes, CD-Spec packs multiple future blocks into a single forward pass, preserving generation quality while reducing latency. It leverages the observation that interim token sequences often match final outputs before full refinement.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.34111v1",
+        "date": "2026-12-22",
+        "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+      }
+    },
+    {
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2026-12-31T00:00:21+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "ff7a24639a5cae730ab38935cc4067d2dd47e682",
+      "summary": "Dilshan’s FPGA Tetris runs entirely in hardwired digital logic on an FPGA, eliminating the need for a CPU.",
+      "detail": "The implementation follows the tradition of early games like Pong that were built without a processor, showcasing the capability of modern FPGAs to host complete game logic in hardware.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png",
+      "related": {}
+    },
+    {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "source": "Hacker News",
+      "section": "cs-research",
+      "published": "2026-12-30T07:55:12+00:00",
+      "points": 206,
+      "score": 4.0,
+      "id": "7d4fd351974252ae5dfce1df69eb08489d239794",
+      "summary": "A new WebAssembly compiler is claimed to be both fast and formally verified, providing trustworthy code generation.",
+      "detail": "The announcement highlights formal verification of the compilation pipeline, aiming to eliminate bugs that could affect security or correctness.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+          "url": "https://arxiv.org/abs/2612.49083v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-30T18:41:28+00:00",
+          "points": null,
+          "score": 8.5,
+          "id": "cb38b6d41e797f993ecd341c3febedbc620ff41c",
+          "summary": "Meta-Rubrics introduces a framework that infers natural-language rubrics as reward functions during deployment to enable policy adaptation in open-ended tasks.",
+          "detail": "The approach treats reward discovery as a learning problem, allowing agents to construct a verification-generation gap from limited interaction. It aims to improve performance where explicit evaluators are unavailable, extending prior RL and search methods.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+          "url": "https://arxiv.org/abs/2612.48956v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-30T17:42:54+00:00",
+          "points": null,
+          "score": 5.5,
+          "id": "638d13da9e71a536273d58e5c738750672237342",
+          "summary": "A 290M-parameter decoder pretrained on two million synthetic episodes solves 99% of held-out multi-goal missions within 64 attempts, achieving 19.5% success on the first try.",
+          "detail": "The model treats each action as a token, enabling exact replay and verification. Missions average seventeen goals and two thousand tokens. No exploration, rewards, or world observations were used during pretraining.",
+          "key_points": [
+            "290M parameters",
+            "19.5% single-attempt success",
+            "99% solved within 64 attempts"
+          ],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+            "url": "https://arxiv.org/abs/2612.45266v1",
+            "date": "2026-12-29",
+            "id": "c4593560f7f7204f0ccb32d702292af633080d05"
+          }
+        },
+        {
+          "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.49068v1",
+          "source": "arXiv cs.CL",
+          "section": "ai-ml",
+          "published": "2026-12-30T18:37:51+00:00",
+          "points": null,
+          "score": 5.0,
+          "id": "8370a3f3e4f0e81101ca496e960560adf9ef092c",
+          "summary": "CD-Spec provides a training-free, lossless cross-block self-speculative decoding pipeline that uses interim predictions to accelerate continuous diffusion language models.",
+          "detail": "By treating early block outputs as provisional prefixes, CD-Spec packs multiple future blocks into a single forward pass, preserving generation quality while reducing latency. It leverages the observation that interim token sequences often match final outputs before full refinement.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+            "url": "https://arxiv.org/abs/2612.34111v1",
+            "date": "2026-12-22",
+            "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+          }
+        },
+        {
+          "title": "Model: ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-24T12:38:00.000Z",
+          "points": 506,
+          "score": 1.5,
+          "id": "1cda820f7e8f7fc001d1c96479e5742bf97e20f0",
+          "summary": "The HF model ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF is an image‑text‑to‑text system with over a million downloads.",
+          "detail": "The model is listed under trending Hugging Face repositories and targets high‑capacity generative tasks. Its popularity reflects community interest in large multimodal models despite its preview status.",
+          "key_points": [
+            "1,108,093 downloads",
+            "506 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "FPGA Tetris Does It All Without a CPU",
+          "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-31T00:00:21+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "ff7a24639a5cae730ab38935cc4067d2dd47e682",
+          "summary": "Dilshan’s FPGA Tetris runs entirely in hardwired digital logic on an FPGA, eliminating the need for a CPU.",
+          "detail": "The implementation follows the tradition of early games like Pong that were built without a processor, showcasing the capability of modern FPGAs to host complete game logic in hardware.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Wednesday",
+          "url": "https://lwn.net/Articles/1117027/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-30T13:50:41+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "67dfd47584c7bee70fdd26b4ae88188ee9bee042",
+          "summary": "LWN reports security updates for Debian, Fedora, Gentoo, Mageia, Slackware, SUSE, and Ubuntu covering dozens of packages.",
+          "detail": "Updates include critical fixes for components such as glibc, openssh, and kernel packages across the listed distributions, reflecting coordinated vulnerability remediation efforts.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Three stable kernels for Wednesday",
+          "url": "https://lwn.net/Articles/1117028/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-30T13:59:55+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "6ab2a532154ad16a772e344865030bd268f25f23",
+          "summary": "Greg Kroah-Hartman released Linux stable kernels 6.12.124, 6.6.167, and 6.1.197, backporting recent bug fixes for older LTS users.",
+          "detail": "These kernels incorporate a handful of bug fixes already present in newer releases (6.18.y and later). The updates address CVE concerns for users who remain on older LTS branches, though many older CVEs remain unfixed.",
+          "key_points": [
+            "6.12.124",
+            "6.6.167",
+            "6.1.197"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Stable kernels for Saturday",
+            "url": "https://lwn.net/Articles/1115166/",
+            "date": "2026-12-20",
+            "id": "4cbe7e07ab28cee306c92b875212a83a5bb3dc13"
+          }
+        },
+        {
+          "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+          "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-30T21:00:37+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "69057fff72f8a4d0eee47da4349ac92f6e3d87c1",
+          "summary": "A Hackaday piece notes that Windows NT has historically run on non‑x86 platforms, predating modern Windows‑on‑ARM efforts.",
+          "detail": "The article contrasts long‑standing Windows support for alternative architectures with the perception of an x86‑only monopoly, highlighting early cross‑platform experiments.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg",
+          "related": {}
+        },
+        {
+          "title": "[$] Paperless-ngx: a document-management system",
+          "url": "https://lwn.net/Articles/1107829/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-30T14:55:28+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "b8e7a23e2247b2e03b759245ea1b29f94c1c2c7a",
+          "summary": "Paperless‑ngx is an open‑source document‑management system offering OCR, tagging, full‑text search, and event‑driven automation for bulk document ingestion.",
+          "detail": "Evolved from Paperless and Paperless‑ng, the tool aims to streamline scanned‑document workflows but is not yet a complete paperless‑office solution.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Even a Pile of Matchboxes Can Learn",
+          "url": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-30T15:00:18+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "dfaa9c5576073fb29eb960414c10e48c21bdba73",
+          "summary": "Hackaday argues that current large language models cannot acquire new knowledge after training, limiting their ability to learn.",
+          "detail": "The piece explains that model weights embed information permanently, so updating models requires retraining rather than incremental learning.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2021/07/the-thinker-featured.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "url": "https://arxiv.org/abs/2612.42643",
+          "source": "Hacker News",
+          "section": "cs-research",
+          "published": "2026-12-30T07:55:12+00:00",
+          "points": 206,
+          "score": 4.0,
+          "id": "7d4fd351974252ae5dfce1df69eb08489d239794",
+          "summary": "A new WebAssembly compiler is claimed to be both fast and formally verified, providing trustworthy code generation.",
+          "detail": "The announcement highlights formal verification of the compilation pipeline, aiming to eliminate bugs that could affect security or correctness.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "related": {}
+        },
+        {
+          "title": "Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware",
+          "url": "https://arxiv.org/abs/2612.48525v1",
+          "source": "arXiv cs.PL",
+          "section": "cs-research",
+          "published": "2026-12-30T14:24:30+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "00fd9e7181b4c1e59b3326e5cd3b6f3e37a87c09",
+          "summary": "An arXiv paper introduces compositional semantics and verified compilation for finite‑buffer dynamic dataflow hardware, handling FIFO capacities of two or more.",
+          "detail": "The work separates subcircuit semantics despite back‑pressure and stateful control, enabling modular verification of HLS‑generated accelerators while preserving asynchronous behavior.",
+          "key_points": [
+            "FIFO capacity ≥2"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Failure Semantics for Disaggregated Shared Memory: Modeling Partial Failures on TSO Architectures",
+            "url": "https://arxiv.org/abs/2612.40331v1",
+            "date": "2026-12-25",
+            "id": "8aab53e0da88961892502a00854e751bac424b04"
+          }
+        },
+        {
+          "title": "GhostCake: Your GPU Doesn't Need the Recurrent State",
+          "url": "https://arxiv.org/abs/2612.47987v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-30T08:20:17+00:00",
+          "points": null,
+          "score": 4.0,
+          "id": "e948dae75feaca49fb699866d6f18ece00ccb7d1",
+          "summary": "GhostCake is a serving system and compiler that offloads most LLM decode state to host memory while keeping a small portion on the GPU, allowing all requests to share a single decode step.",
+          "detail": "By using pinned CPU threads to update host rows in place, GhostCake reduces GPU memory pressure caused by gigabyte‑scale Sparse Delta Memory, enabling higher batch sizes and better compute utilization without changing the model kernel.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis",
+          "url": "https://arxiv.org/abs/2612.47733v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-30T04:30:54+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "f94caa075e436bcc30b94861c161333cc3e1213b",
+          "summary": "The paper argues that EDA systems should predict the analyst's investigation destination rather than the next immediate step, requiring implicit interest inference over the whole query trajectory.",
+          "detail": "Four shifts are proposed: infer interest implicitly, condition on the full exploration path, recognize multiple forms of analytical interest, and evaluate with benchmarks that embed destination ground truth, moving beyond next‑action prediction.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "GenNova: Compute--State Disaggregation for Efficient LLM Serving",
+          "url": "https://arxiv.org/abs/2612.47964v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-30T08:03:20+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "d881a7005a2c14d51e9bafc1e5c13a3e697fb498",
+          "summary": "GenNova implements compute‑state disaggregation for LLM serving, boosting throughput by up to 33% at 64 concurrent sessions.",
+          "detail": "The system separates computation from state maintenance, allocating state only while accessed. Tests on Ascend hardware showed consistent throughput gains across four models, and GenNova outperformed vLLM and SGLang in all concurrency settings.",
+          "key_points": [
+            "1.33× throughput @64 sessions",
+            "1.18× throughput @96 sessions",
+            "Met latency target in 9/9 runs"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "SwizzleFFT: Reusable HLS Memory-Partitioning Library for Butterfly Transforms with Linear Layouts",
+          "url": "https://arxiv.org/abs/2612.48024v1",
+          "source": "arXiv cs.AR",
+          "section": "cs-research",
+          "published": "2026-12-30T08:50:49+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "a8d53c20d3f8982ba530904124c285bc530c390c",
+          "summary": "SwizzleFFT is an HLS library that applies linear memory layouts to butterfly transforms, guaranteeing conflict‑free bank accesses with a proven minimum of two XOR operations.",
+          "detail": "The library performs compile‑time rank checks to ensure distinct read and write banks, and it can be reused across signal processing, machine‑learning, and cryptographic kernels, simplifying HLS development.",
+          "key_points": [
+            "2‑input XOR bank address"
+          ],
+          "tag": "Research",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "GyulyVGC/sniffnet",
+          "url": "https://github.com/GyulyVGC/sniffnet",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 44493,
+          "score": 2.0,
+          "id": "2b8190a9070079d78bfa3534753d449c4aeade20",
+          "summary": "sniffnet is a Rust‑based tool that monitors network traffic in real time.",
+          "detail": "The GitHub project provides a command‑line interface with visualizations, allowing users to track bandwidth usage per application and detect unusual activity without requiring elevated privileges.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/519895363/53b57d97-a36d-4095-8ac7-700361dbd6fb",
+          "related": {}
+        },
+        {
+          "title": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 31306,
+          "score": 2.0,
+          "id": "e30f8dee0b0bb108c2cf44a554cfd974a5900266",
+          "summary": "SkillSpector is a Python security scanner that analyzes AI agent skills for vulnerabilities such as prompt injection and data exfiltration.",
+          "detail": "It supports Claude Code, Codex, and MCP skill formats, checking for malicious patterns and supply‑chain risks before deployment, helping developers harden AI‑driven applications.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/6f512396d5e9b11c3faf96355c5521aab1614e73106daa867ec5581ef4972d69/NVIDIA/SkillSpector",
+          "related": {}
+        },
+        {
+          "title": "OpenBoard-org/OpenBoard",
+          "url": "https://github.com/OpenBoard-org/OpenBoard",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 3191,
+          "score": 2.0,
+          "id": "e52130a70fa89fe4137f18502701faf3da9642f2",
+          "summary": "OpenBoard is a cross‑platform interactive whiteboard application designed for classroom use.",
+          "detail": "The software runs on Windows, macOS, and Linux, offering tools for drawing, annotation, and multimedia integration. It targets educators who need a free, open‑source alternative to commercial whiteboard solutions. The project is maintained on GitHub and accepts contributions from the community.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/d7cab419cb5da4f0ad1d454c1585d5ec2075e5a763bfa869a692a8bf57e3153d/OpenBoard-org/OpenBoard",
+          "related": {}
+        },
+        {
+          "title": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 87976,
+          "score": 2.0,
+          "id": "ab15f474a2763269ec4e90c6123dcec8d5ee3dbf",
+          "summary": "Deer‑Flow is an open‑source Python framework that orchestrates long‑horizon autonomous agents for research, coding, and creation tasks.",
+          "detail": "It combines sandboxed execution, persistent memory, tool integration, skill modules, sub‑agents, and a message gateway to manage tasks ranging from minutes to hours. The system aims to emulate a SuperAgent capable of planning, iterating, and delegating work across multiple specialized components. The repository provides example agents and documentation for extending the architecture.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/d8b84830630f3baeea9ed590a2cc9dadf98c416d34a1668a4d2c4d618d30a4cc/bytedance/deer-flow",
+          "related": {}
+        },
+        {
+          "title": "earthtojake/text-to-cad",
+          "url": "https://github.com/earthtojake/text-to-cad",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 29654,
+          "score": 2.0,
+          "id": "2955e31aa2908643b48f2aab4ba35094fb5e9de1",
+          "summary": "text‑to‑cad is a Python project that uses AI to generate CAD models from textual descriptions.",
+          "detail": "The tool interprets natural‑language prompts and produces 3D geometry suitable for downstream CAD workflows. It targets designers who want rapid prototyping without manual modeling. The repository includes example prompts, model checkpoints, and integration scripts for common CAD formats.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/e727d58a0481bc4e482fd792d235a62e6e5ba2751cf38b231570f132a3297b67/earthtojake/text-to-cad",
+          "related": {}
+        },
+        {
+          "title": "huanfeng/WindInput",
+          "url": "https://github.com/huanfeng/WindInput",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 2282,
+          "score": 2.0,
+          "id": "e8c326ca1e5e1af3f85fede534ca603c738cf0d0",
+          "summary": "WindInput is a lightweight, fast, customizable open‑source Chinese input method focused on Wubi and custom code tables, supporting full‑pinyin and double‑pinyin on Windows, macOS, and Linux.",
+          "detail": "Implemented in Rust, the engine emphasizes low latency and minimal resource usage, making it suitable for both power users and developers who wish to tailor input schemes. It offers cross‑platform binaries and a plugin system for extending dictionaries or adding new layouts.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/f2738715617953c37a7e8978227b25b2baa1a9b460ebfac5c3921f650ec575e4/huanfeng/WindInput",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
