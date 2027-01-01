@@ -1,0 +1,669 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:02:16+00:00",
+  "stats": {
+    "fetched": 212,
+    "new_after_dedupe": 163,
+    "published": 24,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 13,
+      "supported": 12,
+      "dropped": 1,
+      "unverifiable": 4,
+      "summaries_reverted": 0,
+      "rate": 0.9231
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Your overnight reading list includes a memory that stores video with text, a model that could bench‑press a car, and a chip that’s literally two dice in one.",
+    "stories": [
+      {
+        "kicker": "AI Memory",
+        "headline": "SuperMem packs text and media together",
+        "body": "**One hypergraph, all media:** SuperMem stores raw text and native media in the same super‑hypergraph nodes, nesting them into episode edges so agents can recall cross‑modal info without extra LLM calls. The design eliminates a whole round‑trip to the model.",
+        "why": "Reduces latency and token cost for multimodal agents.",
+        "ids": [
+          "b728f37430aaa6e34975978a66c05c8a82b74093"
+        ]
+      },
+      {
+        "kicker": "Huge Model",
+        "headline": "River-1-Base tops 2.66‑trillion parameters",
+        "body": "**Scale meets openness:** River-1-Base arrives as a 2.66‑trillion‑parameter open‑weight model, announced on Hacker News and already drawing hundreds of up‑votes. It’s the biggest publicly listed checkpoint to date.",
+        "why": "Sets a new baseline for research on trillion‑scale inference.",
+        "ids": [
+          "90f724a692a382dd8272e65b809ca641883bb692"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "ESP32‑S3’s multi‑die package explained",
+        "body": "**Two dice, one chip:** Hackaday breaks down the ESP32‑S3’s multi‑die layout, showing how Wi‑Fi, Bluetooth LE, and dual‑core processing share a tiny package while keeping BOM costs low. The design lets hobbyists get cellular‑grade connectivity in a pocket‑size board.",
+        "why": "Helps you size power and thermal budgets for IoT projects.",
+        "ids": [
+          "7f525735c32e77321e736f6f2b31dfb923b3b431"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**Omni‑RL:** OmniPlex‑RL adds context‑compacting segments to an omni‑modal hypergraph memory for single‑rollout RL agents.",
+        "id": "2244dbfc3b155de1ea66e37dc0e86f955683de53"
+      },
+      {
+        "text": "**Inference hack:** A new study pinpoints the CPU‑GPU handoff threshold that cuts LLM latency during prefill vs. decoding.",
+        "id": "e96b8594efbde51a6ef9ed6883c781d31c8574cf"
+      },
+      {
+        "text": "**Proof bots:** Tagides uses AI agents to auto‑generate machine‑checked safety proofs for distributed‑system papers.",
+        "id": "ecbe927a7ecf4e4785326d3bb4bb6440e689c3de"
+      },
+      {
+        "text": "**Security patch day:** Debian, Fedora, Ubuntu and others pushed dozens of updates across the Linux ecosystem.",
+        "id": "61af9fc29cd0748de89a2eb9225295c2a8110e38"
+      }
+    ],
+    "number": {
+      "value": "2.66T",
+      "label": "parameter count of River-1-Base",
+      "id": "90f724a692a382dd8272e65b809ca641883bb692"
+    },
+    "sign_off": "That’s your two‑minute sprint. Catch you tomorrow",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "82f4542942f8183c5d709e8851e858776234fdc0",
+      "title": "Hello 2027",
+      "url": "https://codeforces.com/contests/2306",
+      "source": "Codeforces",
+      "starts": "2027-01-05T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 05 Jan 14:35 UTC"
+    },
+    {
+      "id": "d13145eb9c8dbb36406efb76dfd4dd4130e2d4eb",
+      "title": "Codeforces Round 1145 (Div. 2)",
+      "url": "https://codeforces.com/contests/2307",
+      "source": "Codeforces",
+      "starts": "2027-01-07T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Thu 07 Jan 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.51000v1",
+      "source": "arXiv cs.AI",
+      "section": "ai-ml",
+      "published": "2026-12-31T17:52:14+00:00",
+      "points": null,
+      "score": 9.0,
+      "id": "b728f37430aaa6e34975978a66c05c8a82b74093",
+      "summary": "SuperMem introduces an omni-native super-hypergraph memory that stores each unit's text and native media together and nests them into episode hyperedges, enabling cross-modal recall without extra LLM calls.",
+      "detail": "Previous hypergraph memories indexed only text, while all-modal memories remained flat or pairwise, causing modality collapse and update issues. SuperMem's design credits each modality above its per-query median and merges repeats conservatively, improving recall fidelity.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.50992v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-31T17:49:27+00:00",
+      "points": null,
+      "score": 8.5,
+      "id": "2244dbfc3b155de1ea66e37dc0e86f955683de53",
+      "summary": "OmniPlex-RL trains a native omni-modal agent with single-rollout RL, adding context-compacting segments and storing observations in an omni-modal hypergraph memory.",
+      "detail": "The approach addresses window saturation, evidence loss, and credit assignment by re-opening raw media via calls and using per-modality moving batch baselines. It reports results across twelve text, multimodal, and omni-modal benchmarks.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+        "url": "https://arxiv.org/abs/2612.35149v1",
+        "date": "2026-12-22",
+        "id": "3496bc5fc03b39dbd9daf10a5300f16b579d07eb"
+      }
+    },
+    {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "url": "https://arxiv.org/abs/2612.51084v1",
+      "source": "arXiv cs.LG",
+      "section": "ai-ml",
+      "published": "2026-12-31T18:28:11+00:00",
+      "points": null,
+      "score": 8.5,
+      "id": "e96b8594efbde51a6ef9ed6883c781d31c8574cf",
+      "summary": "The paper analyzes LLM inference across CPUs, GPUs, and heterogeneous systems, identifying a handoff threshold where switching processors between prefill and decoding reduces latency.",
+      "detail": "It derives the prompt length range favoring processor switching, bounds extra latency from output length prediction errors, and evaluates strategy robustness under throughput uncertainty with worst-case handoff analysis.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {
+        "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.34111v1",
+        "date": "2026-12-22",
+        "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+      }
+    },
+    {
+      "title": "Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs",
+      "url": "https://arxiv.org/abs/2612.50512v1",
+      "source": "arXiv cs.DC",
+      "section": "cs-research",
+      "published": "2026-12-31T13:52:39+00:00",
+      "points": null,
+      "score": 6.5,
+      "id": "ecbe927a7ecf4e4785326d3bb4bb6440e689c3de",
+      "summary": "Tagides is an end‑to‑end system that uses AI agents to generate a machine‑checked safety proof or a verified counterexample for a distributed‑protocol paper, limiting human effort to specification review.",
+      "detail": "The system combines PyDaf, a Python DSL that compiles to Dafny, with an orchestrator that freezes specifications extracted from the paper before proof search, preventing agents from altering protocol rules to force a proof. This approach aims to reduce the expertise and effort traditionally required for formal verification of consensus and other critical distributed protocols.",
+      "key_points": [],
+      "tag": "Research",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+      "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+      "source": "hackaday",
+      "section": "embedded",
+      "published": "2027-01-01T00:00:51+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "7f525735c32e77321e736f6f2b31dfb923b3b431",
+      "summary": "The article examines ESP32‑S3’s multi‑die package, detailing how the MCU combines Wi‑Fi, Bluetooth LE and processing cores in a cost‑effective form factor.",
+      "detail": "The analysis shows the internal layout of the die stack and how it enables higher integration without increasing board space. It compares the package to previous single‑die ESP32 variants, noting improvements in thermal performance and signal routing.",
+      "key_points": [],
+      "tag": "Analysis",
+      "highlight": true,
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+          "url": "https://arxiv.org/abs/2612.51000v1",
+          "source": "arXiv cs.AI",
+          "section": "ai-ml",
+          "published": "2026-12-31T17:52:14+00:00",
+          "points": null,
+          "score": 9.0,
+          "id": "b728f37430aaa6e34975978a66c05c8a82b74093",
+          "summary": "SuperMem introduces an omni-native super-hypergraph memory that stores each unit's text and native media together and nests them into episode hyperedges, enabling cross-modal recall without extra LLM calls.",
+          "detail": "Previous hypergraph memories indexed only text, while all-modal memories remained flat or pairwise, causing modality collapse and update issues. SuperMem's design credits each modality above its per-query median and merges repeats conservatively, improving recall fidelity.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.50992v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-31T17:49:27+00:00",
+          "points": null,
+          "score": 8.5,
+          "id": "2244dbfc3b155de1ea66e37dc0e86f955683de53",
+          "summary": "OmniPlex-RL trains a native omni-modal agent with single-rollout RL, adding context-compacting segments and storing observations in an omni-modal hypergraph memory.",
+          "detail": "The approach addresses window saturation, evidence loss, and credit assignment by re-opening raw media via calls and using per-modality moving batch baselines. It reports results across twelve text, multimodal, and omni-modal benchmarks.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+            "url": "https://arxiv.org/abs/2612.35149v1",
+            "date": "2026-12-22",
+            "id": "3496bc5fc03b39dbd9daf10a5300f16b579d07eb"
+          }
+        },
+        {
+          "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+          "url": "https://arxiv.org/abs/2612.51084v1",
+          "source": "arXiv cs.LG",
+          "section": "ai-ml",
+          "published": "2026-12-31T18:28:11+00:00",
+          "points": null,
+          "score": 8.5,
+          "id": "e96b8594efbde51a6ef9ed6883c781d31c8574cf",
+          "summary": "The paper analyzes LLM inference across CPUs, GPUs, and heterogeneous systems, identifying a handoff threshold where switching processors between prefill and decoding reduces latency.",
+          "detail": "It derives the prompt length range favoring processor switching, bounds extra latency from output length prediction errors, and evaluates strategy robustness under throughput uncertainty with worst-case handoff analysis.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {
+            "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+            "url": "https://arxiv.org/abs/2612.34111v1",
+            "date": "2026-12-22",
+            "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+          }
+        },
+        {
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "source": "Hacker News",
+          "section": "ai-ml",
+          "published": "2026-12-31T18:35:42+00:00",
+          "points": 857,
+          "score": 4.0,
+          "id": "90f724a692a382dd8272e65b809ca641883bb692",
+          "summary": "River-1-Base is announced as a 2.66‑trillion‑parameter open-weight model.",
+          "detail": "The announcement was posted on X (formerly Twitter) by River AI Inc., linking to a status update. No further technical details were provided in the source.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+          "related": {}
+        },
+        {
+          "title": "Model: facebook/stem-fission",
+          "url": "https://huggingface.co/facebook/stem-fission",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-24T07:45:33.000Z",
+          "points": 396,
+          "score": 1.5,
+          "id": "c23014ebce97ad70ae7b9fa8f4144928ff441849",
+          "summary": "The HF trending model facebook/stem-fission is an audio-to-audio model with 396 likes.",
+          "detail": "The model appears in the Hugging Face trending list, indicating community interest. Its primary function is to process and generate audio signals directly.",
+          "key_points": [
+            "audio-to-audio",
+            "396 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/facebook/stem-fission.png",
+          "related": {}
+        },
+        {
+          "title": "Model: riverai-org/River-1-Base",
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-31T02:52:44.000Z",
+          "points": 280,
+          "score": 1.5,
+          "id": "5249928fe810a3b71c540ea7d33750e1a651d8ef",
+          "summary": "The HF trending model riverai-org/River-1-Base is a text-generation model with 280 likes.",
+          "detail": "Listed among trending models on Hugging Face, it reflects user engagement. The model is positioned for generating textual content.",
+          "key_points": [
+            "text-generation",
+            "280 likes"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/riverai-org/River-1-Base.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+          "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-01T00:00:51+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "7f525735c32e77321e736f6f2b31dfb923b3b431",
+          "summary": "The article examines ESP32‑S3’s multi‑die package, detailing how the MCU combines Wi‑Fi, Bluetooth LE and processing cores in a cost‑effective form factor.",
+          "detail": "The analysis shows the internal layout of the die stack and how it enables higher integration without increasing board space. It compares the package to previous single‑die ESP32 variants, noting improvements in thermal performance and signal routing.",
+          "key_points": [],
+          "tag": "Analysis",
+          "highlight": true,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg",
+          "related": {}
+        },
+        {
+          "title": "DIY E-Paper Clamshell Typer",
+          "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-01T06:00:44+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "6f53e8e0274808e68306c72d8c3087e552451f71",
+          "summary": "A DIY 4.26‑inch e‑paper clamshell keyboard uses an ESP32‑S3 and 40 mechanical keys for a portable typing device.",
+          "detail": "The project combines 3D‑printed housing with a low‑power e‑ink screen, allowing the device to run for weeks on a small battery. Firmware runs on the ESP32‑S3, handling key scanning and display updates, and the design files are open‑source.",
+          "key_points": [
+            "4.26‑inch display",
+            "40‑key keyboard"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/e-inktyper-feature_fe7566.png",
+          "related": {}
+        },
+        {
+          "title": "Security updates for Thursday",
+          "url": "https://lwn.net/Articles/1117143/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-31T14:03:58+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "61af9fc29cd0748de89a2eb9225295c2a8110e38",
+          "summary": "Debian, Fedora, Gentoo, Mageia, Slackware, SUSE and Ubuntu released a batch of security updates covering dozens of packages on Thursday.",
+          "detail": "Updates address vulnerabilities in components such as the Linux kernel, OpenSSL‑related libraries, and various server daemons. Each distribution’s advisory lists the affected versions and provides patches or upgraded packages.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Niri 26.12 released",
+          "url": "https://lwn.net/Articles/1117144/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2026-12-31T14:17:58+00:00",
+          "points": null,
+          "score": 2.0,
+          "id": "e7fdec104e3c00cbfb76e649e10b08eab4602049",
+          "summary": "niri 26.12 scrollable‑tiling Wayland compositor released, adding new keybinding shortcuts, remote access, and ultra‑wide monitor enhancements.",
+          "detail": "The update also refines window snapping behavior and improves performance on high‑DPI displays. Remote access features allow control over networked sessions, expanding niri’s suitability for multi‑machine workflows.",
+          "key_points": [
+            "Version 26.12"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Blendy, CAD for Android",
+          "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-01T09:00:28+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "bffcddb27128ff8fd26cca00b443b71e76cf901f",
+          "summary": "Blendy is a free Android application that brings basic CAD capabilities to mobile devices.",
+          "detail": "The app supports sketching, extrusion, and simple assembly, enabling engineers to view and edit models on the go. It integrates with common file formats like STEP and STL, and runs without requiring a desktop connection.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/blendy_montage.png",
+          "related": {}
+        },
+        {
+          "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+          "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2026-12-31T18:00:07+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "10e1f5ec39f634a78adf9e6f87e21a9ef7e29544",
+          "summary": "A motorized Christmas tree robot protects the tree from a cat and can navigate autonomously using simultaneous localization.",
+          "detail": "Equipped with multiple drive motors and a SLAM algorithm, the robot moves around the room while avoiding obstacles. The project demonstrates a playful use of embedded control and sensor fusion for a household pet‑deterrent.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "cs-research",
+      "title": "CS research",
+      "tier": 4,
+      "items": [
+        {
+          "title": "Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs",
+          "url": "https://arxiv.org/abs/2612.50512v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-31T13:52:39+00:00",
+          "points": null,
+          "score": 6.5,
+          "id": "ecbe927a7ecf4e4785326d3bb4bb6440e689c3de",
+          "summary": "Tagides is an end‑to‑end system that uses AI agents to generate a machine‑checked safety proof or a verified counterexample for a distributed‑protocol paper, limiting human effort to specification review.",
+          "detail": "The system combines PyDaf, a Python DSL that compiles to Dafny, with an orchestrator that freezes specifications extracted from the paper before proof search, preventing agents from altering protocol rules to force a proof. This approach aims to reduce the expertise and effort traditionally required for formal verification of consensus and other critical distributed protocols.",
+          "key_points": [],
+          "tag": "Research",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving",
+          "url": "https://arxiv.org/abs/2612.50314v1",
+          "source": "arXiv cs.DC",
+          "section": "cs-research",
+          "published": "2026-12-31T11:56:59+00:00",
+          "points": null,
+          "score": 3.5,
+          "id": "e4e88969e67b7e3442fefac0a1dbe2af9d810f42",
+          "summary": "Interactive reasoning and agentic tool chains make single-stream decoding latency as decisive as cluster throughput, yet production deployments still split bare-metal single-stream runtimes from general-purpose serving e…",
+          "detail": "Interactive reasoning and agentic tool chains make single-stream decoding latency as decisive as cluster throughput, yet production deployments still split bare-metal single-stream runtimes from general-purpose serving engines. We close this divide directly atop vanilla upstream SGLang for sparse Mixture-of-Experts (MoE) DeepSeek-V4.1-Flash serving across two frozen checkpoints (1017 and 1214) without modifying any of the 40 base layers (Delta NLL = 0.0). Our unified zero-intrusion engine combines hardware Programmatic Dependent Launch (PDL) relays, five-branch Device Burst Graphs with frozen-…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+            "url": "https://arxiv.org/abs/2612.34111v1",
+            "date": "2026-12-22",
+            "id": "bc7fadd0ab36ee39d63edc3179e9ea45009c7e50"
+          }
+        },
+        {
+          "title": "COAT: Co-Optimizing Agent Trajectory Retrieval",
+          "url": "https://arxiv.org/abs/2612.50514v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-31T13:54:23+00:00",
+          "points": null,
+          "score": 3.0,
+          "id": "394eef89021f87868f6edc99b5cd5c9d4ce0a191",
+          "summary": "LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step rea- soning and avoid repeating earlier mistakes on new agent tasks. Unlike relational qu…",
+          "detail": "LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step rea- soning and avoid repeating earlier mistakes on new agent tasks. Unlike relational query optimization, where equivalent plans return the same answer, changing the query plan structure or parame- ters of a trajectory retrieval plan alters the retrieved memory and changes agent task quality, token consumption, and latency. Op- timizing these plans is challenging because evaluating candidates without an analytical cost model requires costly full-episode agent roll…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+            "url": "https://arxiv.org/abs/2612.37570v1",
+            "date": "2026-12-23",
+            "id": "397838f231dd4f7cf2862ce6047ef5f8fb15ded5"
+          }
+        },
+        {
+          "title": "How declarative is your query language?",
+          "url": "https://arxiv.org/abs/2612.50641v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-31T15:00:03+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "b22bd1455d7382820135befad84fa22265ea03f3",
+          "summary": "Is relational algebra declarative? A standard database textbook calls it conceptually procedural and essentially declarative in the same paragraph. What changes from one sentence to the next is the question. We define th…",
+          "detail": "Is relational algebra declarative? A standard database textbook calls it conceptually procedural and essentially declarative in the same paragraph. What changes from one sentence to the next is the question. We define three meanings of declarativity and trace it through the database literature. (1) Answer declarativity concerns whether a query directly characterizes each candidate answer. (2) Evaluation declarativity concerns how much freedom the implementation has in obtaining the result. (3) The level of abstraction determines how much detail the query author can leave implicit. The distinct…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization",
+          "url": "https://arxiv.org/abs/2612.50427v1",
+          "source": "arXiv cs.DB",
+          "section": "cs-research",
+          "published": "2026-12-31T13:03:22+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "dd551c912ae56365240d61633fd840b447e0c441",
+          "summary": "Multi-codebook quantization (MCQ) is widely used for approximate nearest neighbor search, enabling compact storage and fast asymmetric distance computation (ADC). However, conventional methods encode database vectors ind…",
+          "detail": "Multi-codebook quantization (MCQ) is widely used for approximate nearest neighbor search, enabling compact storage and fast asymmetric distance computation (ADC). However, conventional methods encode database vectors independently, ignoring spatial redundancy among nearby vectors and limiting accuracy under constrained bit budgets. Our previous method, Spatio-Topological Linkage Quantization (STLQ), exploits such cross-vector redundancy through a compact directed forest, but incurs heavy construction costs and introduces sequential traversal dependencies during retrieval. To address these limi…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Timetable: Serving LLM Agents with Efficiency Contexts",
+          "url": "https://arxiv.org/abs/2612.49771v1",
+          "source": "arXiv cs.OS",
+          "section": "cs-research",
+          "published": "2026-12-31T04:32:49+00:00",
+          "points": null,
+          "score": 2.5,
+          "id": "336bcc2806514c39e112e252d0383a67b83742e1",
+          "summary": "LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between turns, actions leave idle KV caches in GPU memory while other sessions wait…",
+          "detail": "LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between turns, actions leave idle KV caches in GPU memory while other sessions wait. This forces a hard trade-off between prefix hit rate and concurrency that depends on pause duration. Popular serving systems lack pause visibility and prioritize admitting waiting requests by evicting caches by recency, achieving high concurrency but sacrificing hit rate and latency. Action-aware systems estimate pauses by action type and pin or discard whole sessions at paus…",
+          "key_points": [],
+          "tag": "",
+          "highlight": false,
+          "image": "",
+          "related": {
+            "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+            "url": "https://arxiv.org/abs/2612.36815v1",
+            "date": "2026-12-23",
+            "id": "46585bf7700c983641fad785c2250b43225bcb0a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "7h30th3r0n3/Evil-M5Project",
+          "url": "https://github.com/7h30th3r0n3/Evil-M5Project",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 3178,
+          "score": 2.0,
+          "id": "f718787cf9fa1c526de4aceab722d83c13d97ad3",
+          "summary": "Open-source firmware for M5Stack and ESP32 boards provides modular offensive and defensive security capabilities across WiFi, BLE, NFC/RFID, Sub‑GHz, and network attacks.",
+          "detail": "The firmware supports a range of hardware variants such as Cardputer, Core2/S3, Tab5, StickC, CYD, and T‑Deck, making it useful for capture‑the‑flag events, lab environments, and authorized penetration testing. It is written in C++ and released under an open source license.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/734739273/177cb237-3508-462f-aba9-da81b31c75a2",
+          "related": {}
+        },
+        {
+          "title": "Akkudoktor-EOS/EOS",
+          "url": "https://github.com/Akkudoktor-EOS/EOS",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 2069,
+          "score": 2.0,
+          "id": "0718e5bfb1d8638bf182a705403464d9a2e20a2f",
+          "summary": "The EOS repository offers an Energy Optimization System that predicts electricity prices, forecasts load, and dynamically optimizes battery and heat‑pump usage to cut costs.",
+          "detail": "It combines predictive modeling with real‑time control to balance energy distribution across household devices. The system is authored by Dr. Andreas Schmitz, known as \"akkudoktor\" on YouTube, and targets both residential and small‑scale commercial settings.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/bbed837fbc672e39cf432e9c49ff98b7978706e029df0285bbe6d290bcd390ef/Akkudoktor-EOS/EOS",
+          "related": {}
+        },
+        {
+          "title": "LadybirdBrowser/ladybird",
+          "url": "https://github.com/LadybirdBrowser/ladybird",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 73370,
+          "score": 2.0,
+          "id": "1bc7f24b585cc8074e391310ca0dce0933423975",
+          "summary": "Ladybird is a web browser written in Rust that aims for full independence from external rendering engines.",
+          "detail": "The project emphasizes minimal dependencies and a self‑contained architecture, positioning itself as an alternative to mainstream browsers that rely on Chromium or WebKit. Development focuses on standards compliance and performance.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/43467368b682ed88655550ddeaeea66c389f658362c104b91e62cdb8abae9e75/LadybirdBrowser/ladybird",
+          "related": {}
+        },
+        {
+          "title": "MakazhanAlpamys/Soup",
+          "url": "https://github.com/MakazhanAlpamys/Soup",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 11504,
+          "score": 2.0,
+          "id": "100723b5206af42a260940ac0724800c08942ae2",
+          "summary": "Soup enables fine‑tuning of large language models from a single YAML file, training an 8‑billion‑parameter model on a laptop GPU with 4 GB memory.",
+          "detail": "The layer‑streaming technique streams model parameters during training, allowing large models to fit on limited hardware. This approach lowers the barrier for researchers and hobbyists to adapt LLMs without needing high‑end servers.",
+          "key_points": [
+            "8B model",
+            "4 GB GPU"
+          ],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/09f334ed827fe66922cc681b2f22eafbf03d66af8a84550b6686f64b34729fdc/MakazhanAlpamys/Soup",
+          "related": {}
+        },
+        {
+          "title": "OpenBMB/MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 28177,
+          "score": 2.0,
+          "id": "cff4856f78e71c5561ce1cc72f148088e347aa1f",
+          "summary": "MiniCPM‑o is an open‑source model that can see, listen, speak, and act while maintaining internal reasoning.",
+          "detail": "The system integrates multimodal perception with a planning loop, enabling interactive applications that require visual, auditory, and textual inputs. It is positioned as a lightweight alternative to larger multimodal agents.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/24a46ee3a938adc5d066a064462f645196b7e7d6b56c8c4741ce9f01c7df0057/OpenBMB/MiniCPM-o",
+          "related": {}
+        },
+        {
+          "title": "ZhuLinsen/daily_stock_analysis",
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 79263,
+          "score": 2.0,
+          "id": "ca7dd68b4ce7da30dca83743f05d5fe58b4ba324",
+          "summary": "A Python project provides an LLM‑driven multi‑market stock analysis system with real‑time data, news, dashboards, and automated notifications.",
+          "detail": "The platform aggregates market feeds from multiple sources, runs LLM inference to generate insights, and can be scheduled to run at no cost. It targets users who need continuous, low‑maintenance stock monitoring.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1131513930/2a028e99-3b90-4290-8381-d86fffbf3332",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
