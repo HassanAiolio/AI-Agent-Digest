@@ -1,0 +1,429 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T09:28:52+00:00",
+  "stats": {
+    "fetched": 129,
+    "new_after_dedupe": 77,
+    "published": 13,
+    "failed_sources": [],
+    "summarizer": "groq",
+    "faithfulness": {
+      "checked": 3,
+      "supported": 3,
+      "dropped": 0,
+      "unverifiable": 0,
+      "summaries_reverted": 0,
+      "rate": 1.0
+    },
+    "brief": "llm"
+  },
+  "brief": {
+    "greeting": "Good morning. Debian and friends patched dozens of packages while you were still dreaming about coffee.",
+    "stories": [
+      {
+        "kicker": "Security",
+        "headline": "Linux distros push Friday patch spree",
+        "body": "**Patch rush on Friday:** Debian, Fedora, SUSE, and Ubuntu all released security updates covering dozens of packages, tightening the attack surface overnight.",
+        "why": "Staying on the latest packages prevents known exploits from hitting your CI pipelines.",
+        "ids": [
+          "b10e3bf84aded3fd78f45f904f3d1e6c5c5ee51a"
+        ]
+      },
+      {
+        "kicker": "AI Model",
+        "headline": "Agnes‑3.1‑Flash hits Hugging Face",
+        "body": "**Tiny flash model drops:** Agnes‑AI released Agnes‑3.1‑Flash, a compact model that already logged 98 downloads and 344 likes on its first day.",
+        "why": "A lightweight model lets you run inference on edge devices without a GPU.",
+        "ids": [
+          "a1eb48b0f7eced81dc8d12b65d1f448ff4d5689e"
+        ]
+      },
+      {
+        "kicker": "Embedded",
+        "headline": "Eight‑bit, eight‑CPU mini‑mainframe revisited",
+        "body": "**Retro power pack:** Hackaday dug up a historic mini‑mainframe that jammed eight bits and eight CPUs into a single chassis, showing how much you can squeeze into tiny footprints.",
+        "why": "Understanding old architectures can inspire ultra‑compact designs for modern IoT.",
+        "ids": [
+          "e31f9219178be76e615f4a94d385316f21e8c3a6"
+        ]
+      }
+    ],
+    "quick_hits": [
+      {
+        "text": "**React bits:** A GitHub repo offers a huge library of animated React and Next.js components for quick UI builds.",
+        "id": "acc86ca587ec7607da4459ee356435245138844a"
+      },
+      {
+        "text": "**fframes:** Rust‑based video rendering framework promises speed‑first frame generation.",
+        "id": "16190b01d7691d9fa5c1d1f17c5d134048c0baa3"
+      },
+      {
+        "text": "**DSPy:** Stanford’s Python framework treats language models as programmable APIs, not just prompts.",
+        "id": "e6f38ed5179716bf44ce557098a56be1155e5bab"
+      },
+      {
+        "text": "**Piper TTS:** C++ engine delivers fast, locally runnable neural text‑to‑speech.",
+        "id": "0d50d509a429ac13199c362ec109b058c1ce5d52"
+      }
+    ],
+    "number": {
+      "value": "98",
+      "label": "downloads of Agnes‑3.1‑Flash on launch day",
+      "id": "a1eb48b0f7eced81dc8d12b65d1f448ff4d5689e"
+    },
+    "sign_off": "Catch you tomorrow—same time, same code.",
+    "generated": "llm"
+  },
+  "upcoming": [
+    {
+      "id": "82f4542942f8183c5d709e8851e858776234fdc0",
+      "title": "Hello 2027",
+      "url": "https://codeforces.com/contests/2306",
+      "source": "Codeforces",
+      "starts": "2027-01-05T14:35:00+00:00",
+      "detail": "CF contest, 3.0h, starts Tue 05 Jan 14:35 UTC"
+    },
+    {
+      "id": "d13145eb9c8dbb36406efb76dfd4dd4130e2d4eb",
+      "title": "Codeforces Round 1145 (Div. 2)",
+      "url": "https://codeforces.com/contests/2307",
+      "source": "Codeforces",
+      "starts": "2027-01-07T14:35:00+00:00",
+      "detail": "CF contest, 2.0h, starts Thu 07 Jan 14:35 UTC"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1117214/",
+      "source": "lwn",
+      "section": "embedded",
+      "published": "2027-01-01T14:09:11+00:00",
+      "points": null,
+      "score": 4.5,
+      "id": "b10e3bf84aded3fd78f45f904f3d1e6c5c5ee51a",
+      "summary": "Debian, Fedora, SUSE, and Ubuntu published security updates covering dozens of packages on Friday.",
+      "detail": "Updates span core components such as the Linux kernel, Python libraries, and various system services. The breadth of affected distributions highlights coordinated vulnerability remediation across major Linux ecosystems.",
+      "key_points": [],
+      "tag": "News",
+      "highlight": true,
+      "image": "",
+      "related": {}
+    },
+    {
+      "title": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "source": "GitHub trending",
+      "section": "repos",
+      "published": null,
+      "points": 57017,
+      "score": 2.5,
+      "id": "acc86ca587ec7607da4459ee356435245138844a",
+      "summary": "The GitHub repo DavidHDev/react-bits provides a large collection of animated, interactive, and customizable React and Next.js components for web development.",
+      "detail": "The library targets both human developers and AI agents, aiming for ease of integration and visual appeal. Components cover common UI patterns and are designed for performance. It is positioned as the most extensive open‑source set of such components.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://repository-images.githubusercontent.com/838695230/158ba734-1983-47e7-b33b-d50767eb3e2d",
+      "related": {}
+    },
+    {
+      "title": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "source": "GitHub trending · rust",
+      "section": "repos",
+      "published": null,
+      "points": 9042,
+      "score": 2.5,
+      "id": "16190b01d7691d9fa5c1d1f17c5d134048c0baa3",
+      "summary": "The Rust project dmtrKovalenko/fframes offers a programmatic video rendering framework that emphasizes speed.",
+      "detail": "fframes enables developers to generate video frames via code rather than manual editing, supporting high‑performance pipelines. It integrates with Rust's ecosystem, allowing low‑level control and efficient memory usage, making it suitable for real‑time or batch video generation tasks.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/993e6cc3f4f764c04d8898de79cd923794e17c779af2c0721915c48db9029840/dmtrKovalenko/fframes",
+      "related": {}
+    },
+    {
+      "title": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "source": "GitHub trending · python",
+      "section": "repos",
+      "published": null,
+      "points": 40192,
+      "score": 2.5,
+      "id": "e6f38ed5179716bf44ce557098a56be1155e5bab",
+      "summary": "StanfordNLP's DSPy is a Python framework that focuses on programming language models instead of prompting them.",
+      "detail": "DSPy provides abstractions for defining model behavior, composing modules, and testing outputs, aiming to make model development more systematic. It supports integration with various LLM providers and includes utilities for debugging and evaluation, encouraging reproducible research.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/d249791f2da1ccbe43e91ce1d2464545b4e949ba0f08d9c2c7f8a3d441b82117/stanfordnlp/dspy",
+      "related": {}
+    },
+    {
+      "title": "OHF-Voice/piper1-gpl",
+      "url": "https://github.com/OHF-Voice/piper1-gpl",
+      "source": "GitHub trending · c++",
+      "section": "repos",
+      "published": null,
+      "points": 6883,
+      "score": 2.0,
+      "id": "0d50d509a429ac13199c362ec109b058c1ce5d52",
+      "summary": "The C++ project OHF-Voice/piper1-gpl delivers a fast, locally runnable neural text‑to‑speech engine.",
+      "detail": "Piper1 operates without cloud services, offering low latency synthesis on consumer hardware. It uses a compact neural model optimized for speed, making it suitable for offline applications such as embedded devices or privacy‑sensitive environments.",
+      "key_points": [],
+      "tag": "Repo",
+      "highlight": true,
+      "image": "https://opengraph.githubassets.com/292bf3c8d810bc7e172caf480f673df63f7ada485da27b900ab3c0ed9a9400de/OHF-Voice/piper1-gpl",
+      "related": {}
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-ml",
+      "title": "AI & ML",
+      "tier": 1,
+      "items": [
+        {
+          "title": "Model: Agnes-AI/Agnes-3.1-Flash",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+          "source": "HF trending",
+          "section": "ai-ml",
+          "published": "2026-12-31T09:49:16.000Z",
+          "points": 344,
+          "score": 1.5,
+          "id": "a1eb48b0f7eced81dc8d12b65d1f448ff4d5689e",
+          "summary": "Agnes-AI released the Agnes-3.1-Flash model on Hugging Face, receiving 98 downloads and 344 likes.",
+          "detail": "The model is positioned for image-to-text and text-to-text tasks and has quickly gathered community interest, as reflected in its like count. It joins the HF trending list, indicating visibility among AI practitioners.",
+          "key_points": [
+            "98 downloads",
+            "344 likes"
+          ],
+          "tag": "Release",
+          "highlight": false,
+          "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Agnes-AI/Agnes-3.1-Flash.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded & systems",
+      "tier": 2,
+      "items": [
+        {
+          "title": "Security updates for Friday",
+          "url": "https://lwn.net/Articles/1117214/",
+          "source": "lwn",
+          "section": "embedded",
+          "published": "2027-01-01T14:09:11+00:00",
+          "points": null,
+          "score": 4.5,
+          "id": "b10e3bf84aded3fd78f45f904f3d1e6c5c5ee51a",
+          "summary": "Debian, Fedora, SUSE, and Ubuntu published security updates covering dozens of packages on Friday.",
+          "detail": "Updates span core components such as the Linux kernel, Python libraries, and various system services. The breadth of affected distributions highlights coordinated vulnerability remediation across major Linux ecosystems.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": true,
+          "image": "",
+          "related": {}
+        },
+        {
+          "title": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+          "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-02T06:00:28+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "e31f9219178be76e615f4a94d385316f21e8c3a6",
+          "summary": "Hackaday revisits historic mini‑mainframes that combined eight bits and eight CPUs in a compact chassis.",
+          "detail": "The piece contrasts early multi‑CPU designs with modern server consolidation, noting how physical size and cost constraints shaped architecture. It serves as a nostalgic look at early computing hardware.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg",
+          "related": {}
+        },
+        {
+          "title": "HENON – A CubeSat In Harm’s Way",
+          "url": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-01T21:00:20+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "725ffbe0292656ba1c3b12d60ad02bac35414e30",
+          "summary": "ESA's HENON CubeSat is designed to operate independently rather than as a secondary payload.",
+          "detail": "The article highlights HENON's autonomous capabilities and mission profile, distinguishing it from typical ride‑share CubeSats. It underscores a shift toward more self‑sufficient small satellites.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp",
+          "related": {}
+        },
+        {
+          "title": "Old School No Code Animated LED Sign",
+          "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-02T00:00:21+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "4248904d0ae8f8e51281093de3d095e95c729c69",
+          "summary": "A hackathon project demonstrates an animated LED sign built without modern microcontrollers, using only through‑hole components.",
+          "detail": "The design emphasizes classic soldering techniques and discrete logic, appealing to hobbyists who prefer hands‑on hardware over programmable boards. It showcases creative LED animation using minimal parts.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png",
+          "related": {}
+        },
+        {
+          "title": "Open Source DIY Smart Candle",
+          "url": "https://hackaday.com/2027/01/02/open-source-diy-smart-candle/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-02T09:00:59+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "1c1fdccd5d428d09ea44f9b2e29727d91101fbb7",
+          "summary": "An open‑source DIY smart candle integrates LED lighting with Home Assistant control.",
+          "detail": "The project provides schematics and firmware to enable remote dimming and scheduling via Home Assistant, filling a niche for customizable ambient lighting in smart homes.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png",
+          "related": {}
+        },
+        {
+          "title": "Passively Detecting Airplanes with Weather Radar",
+          "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+          "source": "hackaday",
+          "section": "embedded",
+          "published": "2027-01-02T03:00:56+00:00",
+          "points": null,
+          "score": 1.5,
+          "id": "b430d965bcbecb4a9c3d8debcdc5c1179015b4fd",
+          "summary": "A hackaday article explains how passive radar can detect aircraft by repurposing existing radio transmissions such as TV, cellular, and GPS signals.",
+          "detail": "Passive radar requires no dedicated transmitter, making it low‑cost and covert. The technique leverages reflections of ambient signals, offering flexibility across frequency bands. It can be implemented with modest hardware and software processing, extending surveillance capabilities without new spectrum allocation.",
+          "key_points": [],
+          "tag": "News",
+          "highlight": false,
+          "image": "https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png",
+          "related": {}
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "title": "Trending repos",
+      "tier": 5,
+      "items": [
+        {
+          "title": "DavidHDev/react-bits",
+          "url": "https://github.com/DavidHDev/react-bits",
+          "source": "GitHub trending",
+          "section": "repos",
+          "published": null,
+          "points": 57017,
+          "score": 2.5,
+          "id": "acc86ca587ec7607da4459ee356435245138844a",
+          "summary": "The GitHub repo DavidHDev/react-bits provides a large collection of animated, interactive, and customizable React and Next.js components for web development.",
+          "detail": "The library targets both human developers and AI agents, aiming for ease of integration and visual appeal. Components cover common UI patterns and are designed for performance. It is positioned as the most extensive open‑source set of such components.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://repository-images.githubusercontent.com/838695230/158ba734-1983-47e7-b33b-d50767eb3e2d",
+          "related": {}
+        },
+        {
+          "title": "dmtrKovalenko/fframes",
+          "url": "https://github.com/dmtrKovalenko/fframes",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 9042,
+          "score": 2.5,
+          "id": "16190b01d7691d9fa5c1d1f17c5d134048c0baa3",
+          "summary": "The Rust project dmtrKovalenko/fframes offers a programmatic video rendering framework that emphasizes speed.",
+          "detail": "fframes enables developers to generate video frames via code rather than manual editing, supporting high‑performance pipelines. It integrates with Rust's ecosystem, allowing low‑level control and efficient memory usage, making it suitable for real‑time or batch video generation tasks.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/993e6cc3f4f764c04d8898de79cd923794e17c779af2c0721915c48db9029840/dmtrKovalenko/fframes",
+          "related": {}
+        },
+        {
+          "title": "stanfordnlp/dspy",
+          "url": "https://github.com/stanfordnlp/dspy",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 40192,
+          "score": 2.5,
+          "id": "e6f38ed5179716bf44ce557098a56be1155e5bab",
+          "summary": "StanfordNLP's DSPy is a Python framework that focuses on programming language models instead of prompting them.",
+          "detail": "DSPy provides abstractions for defining model behavior, composing modules, and testing outputs, aiming to make model development more systematic. It supports integration with various LLM providers and includes utilities for debugging and evaluation, encouraging reproducible research.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/d249791f2da1ccbe43e91ce1d2464545b4e949ba0f08d9c2c7f8a3d441b82117/stanfordnlp/dspy",
+          "related": {}
+        },
+        {
+          "title": "OHF-Voice/piper1-gpl",
+          "url": "https://github.com/OHF-Voice/piper1-gpl",
+          "source": "GitHub trending · c++",
+          "section": "repos",
+          "published": null,
+          "points": 6883,
+          "score": 2.0,
+          "id": "0d50d509a429ac13199c362ec109b058c1ce5d52",
+          "summary": "The C++ project OHF-Voice/piper1-gpl delivers a fast, locally runnable neural text‑to‑speech engine.",
+          "detail": "Piper1 operates without cloud services, offering low latency synthesis on consumer hardware. It uses a compact neural model optimized for speed, making it suitable for offline applications such as embedded devices or privacy‑sensitive environments.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": true,
+          "image": "https://opengraph.githubassets.com/292bf3c8d810bc7e172caf480f673df63f7ada485da27b900ab3c0ed9a9400de/OHF-Voice/piper1-gpl",
+          "related": {}
+        },
+        {
+          "title": "antithesishq/bombadil",
+          "url": "https://github.com/antithesishq/bombadil",
+          "source": "GitHub trending · rust",
+          "section": "repos",
+          "published": null,
+          "points": 5045,
+          "score": 2.0,
+          "id": "8c16d293906fb049b84630ce90cb6f35fe60d58f",
+          "summary": "antithesishq/bombadil is a Rust library that provides property‑based testing tools for web and terminal user interfaces.",
+          "detail": "Bombadil generates random UI states and interactions to uncover edge cases, integrating with common Rust UI frameworks. It aims to improve reliability of interactive applications by automating exhaustive scenario coverage.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://opengraph.githubassets.com/89557ccfcd76c118d12de7032579409421f2d0b43380154ca92531da117d0b19/antithesishq/bombadil",
+          "related": {}
+        },
+        {
+          "title": "awarexone/Agentic-Bug-Hunter",
+          "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+          "source": "GitHub trending · python",
+          "section": "repos",
+          "published": null,
+          "points": 6476,
+          "score": 2.0,
+          "id": "955f24f841e72bb257175fe116a55529612c6440",
+          "summary": "awarexone/Agentic-Bug-Hunter is an AI-powered bug bounty hunting toolkit that operates with or without a subscription.",
+          "detail": "The toolkit integrates AI models to automate vulnerability discovery and reporting, aiming to streamline the bug bounty workflow. It supports multiple platforms and can be customized for different testing scopes. The repository is open-source and available on GitHub, encouraging community contributions.",
+          "key_points": [],
+          "tag": "Repo",
+          "highlight": false,
+          "image": "https://repository-images.githubusercontent.com/1175748759/956cbde4-a254-4ae0-9af4-da8423fa263c",
+          "related": {}
+        }
+      ]
+    }
+  ]
+}
